@@ -1,0 +1,53 @@
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<mujoco model="ZM-01 D03 guided foot">
+  <compiler angle="radian"/>
+  <option timestep="0.0005" integrator="implicitfast" cone="elliptic"/>
+  <default>
+    <geom friction="0.75 0.004 0.0001" solref="0.004 1" solimp="0.95 0.99 0.001" contype="0" conaffinity="0" rgba=".91 .85 .76 1"/>
+  </default>
+  <worldbody>
+    <light pos="0 -.3 .5"/>
+    <geom name="floor" type="plane" size=".34 .14 .01" rgba=".2 .24 .27 1" contype="1" conaffinity="2"/>
+    <!-- Test fixture carries ballast. Guide allows only x and z translation. -->
+    <body name="fixture" pos="0 0 .003">
+      <joint name="travel" type="slide" axis="1 0 0"/>
+      <joint name="height" type="slide" axis="0 0 1" damping=".45"/>
+      <inertial pos="0 0 .033" mass=".58" diaginertia=".0006 .0008 .001"/>
+      <geom type="box" pos="0 0 .0325" size=".056 .04 .0035"/>
+      <geom type="box" pos="-.034 -.010 .012" size=".005 .013 .006" rgba=".25 .32 .34 1"/>
+      <geom type="box" pos="-.034 -.010 .0235" size=".008 .012 .0055"/>
+      <geom type="cylinder" pos=".037 .008 .029" size=".004 .002" rgba=".15 .23 .24 1"/>
+      <body name="sole">
+        <joint name="lift" type="slide" axis="0 0 1" range="0 .006" damping="7" armature=".03"/>
+        <inertial pos="0 0 .007" mass=".070" diaginertia=".00008 .00008 .00012"/>
+        <geom type="box" pos="0 0 .003" size=".009 .03 .004" rgba="1 .39 .06 1"/>
+        <geom type="box" pos="0 .033 .003" size=".052 .006 .004" rgba="1 .39 .06 1"/>
+        <geom type="box" pos="0 -.033 .003" size=".052 .006 .004" rgba="1 .39 .06 1"/>
+        <geom type="cylinder" pos="0 0 .0245" size=".003 .0175"/>
+        <geom name="padL" type="box" pos="0 .033 -.002" size=".05 .005 .001" contype="2" conaffinity="1" rgba=".08 .13 .15 1"/>
+        <geom name="padR" type="box" pos="0 -.033 -.002" size=".05 .005 .001" contype="2" conaffinity="1" rgba=".08 .13 .15 1"/>
+      </body>
+      <body name="wheel" pos="-.034 .008 .012">
+        <joint name="axle" axis="0 1 0" armature=".00001" damping=".00004"/>
+        <inertial pos="0 0 0" mass=".014" diaginertia=".0000006 .000001 .0000006"/>
+        <geom type="cylinder" name="drive" zaxis="0 1 0" size=".012 .0035" contype="2" conaffinity="1" rgba=".08 .13 .15 1"/>
+        <geom type="cylinder" zaxis="0 1 0" size=".010 .0036" rgba="1 .4 .08 1"/>
+      </body>
+      <body name="fork" pos=".037 .008 .022">
+        <joint name="swivel" axis="0 0 1" damping=".0001" armature=".000001"/>
+        <inertial pos="-.002 0 -.004" mass=".026" diaginertia=".000002 .000003 .000002"/>
+        <geom type="box" pos="-.0015 0 .0025" size=".0095 .0095 .0025" rgba="1 .4 .08 1"/>
+        <geom type="box" pos="-.003 .007 -.0095" size=".006 .0025 .0095"/>
+        <geom type="box" pos="-.003 -.007 -.0095" size=".006 .0025 .0095"/>
+        <body name="roller" pos="-.003 0 -.014">
+          <joint name="free" axis="0 1 0" damping=".000005" armature=".000001"/>
+          <geom type="cylinder" name="caster" zaxis="0 1 0" size=".008 .0025" mass=".010" contype="2" conaffinity="1" rgba=".32 .39 .42 1"/>
+        </body>
+      </body>
+    </body>
+  </worldbody>
+  <actuator>
+    <position joint="lift" kp="48000" kv="75" ctrlrange="0 .006" forcerange="-25 25"/>
+    <velocity joint="axle" kv=".012" forcerange="-.020 .020"/>
+  </actuator>
+</mujoco>

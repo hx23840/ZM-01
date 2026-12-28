@@ -1,0 +1,5 @@
+cadquery==2.8.0
+trimesh==5.2.6
+numpy==2.5.5
+pillow==13.0.0
+scipy==1.18.1

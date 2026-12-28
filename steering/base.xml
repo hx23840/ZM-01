@@ -1,0 +1,360 @@
+<mujoco model="ZM-01 printed frame study">
+  <compiler angle="degree" inertiafromgeom="true" />
+  <option timestep="0.001" gravity="0 0 -9.81" integrator="implicitfast" cone="elliptic" iterations="60" />
+  <default>
+    <geom friction=".75 .005 .0001" solref=".005 1" solimp=".96 .99 .001" />
+    <joint damping=".018" armature=".00032" />
+  </default>
+  <worldbody>
+    <geom type="plane" name="floor" size="0 0 .1" rgba=".23 .26 .28 1" />
+    <body name="pelvis" pos="0 0 0.223">
+      <freejoint />
+      <geom type="box" pos="0 0 0.011" size="0.0185 0.0515 0.008" mass="0.039" rgba="0.30588235 0.38823529 0.34117647 1" />
+      <geom type="box" pos="0 0 0.025" size="0.0165 0.031 0.008" mass="0.028" rgba="0.20392157 0.21960784 0.23137255 1" />
+      <geom type="box" pos="-0.005 0 0.047" size="0.02 0.0305 0.019" mass="0.145" rgba="0.14117647 0.14901961 0.15294118 1" />
+      <geom type="box" pos="0.014 0 0.068" size="0.008 0.034 0.0295" mass="0.039" rgba="0.81176471 0.4745098 0.1372549 1" />
+      <geom type="box" pos="-0.019 0 0.078" size="0.0065 0.0325 0.0205" mass="0.023" rgba="0.30588235 0.38823529 0.34117647 1" />
+      <geom type="box" pos="0 0 0.102" size="0.016 0.056 0.0055" mass="0.028" rgba="0.83529412 0.8 0.6745098 1" />
+      <geom type="box" pos="-0.002 -0.036 0.061" size="0.013 0.0035 0.0425" mass="0.013000000000000001" rgba="0.83529412 0.8 0.6745098 1" />
+      <geom type="box" pos="0 -0.04 0.052" size="0.0055 0.00125 0.026" mass="0.0" rgba="0.30588235 0.38823529 0.34117647 1" contype="0" conaffinity="0" group="2" />
+      <geom type="cylinder" pos="0.0222 -0.028 0.044" size="0.00175 0.00075" mass="0.0" rgba="0.20392157 0.21960784 0.23137255 1" zaxis="1 0 0" contype="0" conaffinity="0" group="2" />
+      <geom type="cylinder" pos="0.0222 -0.028 0.092" size="0.00175 0.00075" mass="0.0" rgba="0.20392157 0.21960784 0.23137255 1" zaxis="1 0 0" contype="0" conaffinity="0" group="2" />
+      <geom type="box" pos="-0.002 0.036 0.061" size="0.013 0.0035 0.0425" mass="0.013000000000000001" rgba="0.83529412 0.8 0.6745098 1" />
+      <geom type="box" pos="0 0.04 0.052" size="0.0055 0.00125 0.026" mass="0.0" rgba="0.30588235 0.38823529 0.34117647 1" contype="0" conaffinity="0" group="2" />
+      <geom type="cylinder" pos="0.0222 0.028 0.044" size="0.00175 0.00075" mass="0.0" rgba="0.20392157 0.21960784 0.23137255 1" zaxis="1 0 0" contype="0" conaffinity="0" group="2" />
+      <geom type="cylinder" pos="0.0222 0.028 0.092" size="0.00175 0.00075" mass="0.0" rgba="0.20392157 0.21960784 0.23137255 1" zaxis="1 0 0" contype="0" conaffinity="0" group="2" />
+      <geom type="box" pos="0.022 -0.014 0.076" size="0.001 0.011 0.0014" mass="0.0" rgba="0.14117647 0.14901961 0.15294118 1" contype="0" conaffinity="0" group="2" />
+      <geom type="box" pos="0.022 -0.014 0.082" size="0.001 0.011 0.0014" mass="0.0" rgba="0.14117647 0.14901961 0.15294118 1" contype="0" conaffinity="0" group="2" />
+      <geom type="box" pos="0.022 -0.014 0.088" size="0.001 0.011 0.0014" mass="0.0" rgba="0.14117647 0.14901961 0.15294118 1" contype="0" conaffinity="0" group="2" />
+      <geom type="cylinder" pos="0.022 0.005 0.053" size="0.00095 0.0006" mass="0.0" rgba="0.14117647 0.14901961 0.15294118 1" zaxis="1 0 0" contype="0" conaffinity="0" group="2" />
+      <geom type="cylinder" pos="0.022 0.005 0.056" size="0.00095 0.0006" mass="0.0" rgba="0.14117647 0.14901961 0.15294118 1" zaxis="1 0 0" contype="0" conaffinity="0" group="2" />
+      <geom type="cylinder" pos="0.022 0.005 0.059" size="0.00095 0.0006" mass="0.0" rgba="0.14117647 0.14901961 0.15294118 1" zaxis="1 0 0" contype="0" conaffinity="0" group="2" />
+      <geom type="cylinder" pos="0.022 0.008 0.05" size="0.00095 0.0006" mass="0.0" rgba="0.14117647 0.14901961 0.15294118 1" zaxis="1 0 0" contype="0" conaffinity="0" group="2" />
+      <geom type="cylinder" pos="0.022 0.008 0.053" size="0.00095 0.0006" mass="0.0" rgba="0.14117647 0.14901961 0.15294118 1" zaxis="1 0 0" contype="0" conaffinity="0" group="2" />
+      <geom type="cylinder" pos="0.022 0.008 0.056" size="0.00095 0.0006" mass="0.0" rgba="0.14117647 0.14901961 0.15294118 1" zaxis="1 0 0" contype="0" conaffinity="0" group="2" />
+      <geom type="cylinder" pos="0.022 0.008 0.059" size="0.00095 0.0006" mass="0.0" rgba="0.14117647 0.14901961 0.15294118 1" zaxis="1 0 0" contype="0" conaffinity="0" group="2" />
+      <geom type="cylinder" pos="0.022 0.008 0.062" size="0.00095 0.0006" mass="0.0" rgba="0.14117647 0.14901961 0.15294118 1" zaxis="1 0 0" contype="0" conaffinity="0" group="2" />
+      <geom type="cylinder" pos="0.022 0.011 0.047" size="0.00095 0.0006" mass="0.0" rgba="0.14117647 0.14901961 0.15294118 1" zaxis="1 0 0" contype="0" conaffinity="0" group="2" />
+      <geom type="cylinder" pos="0.022 0.011 0.05" size="0.00095 0.0006" mass="0.0" rgba="0.14117647 0.14901961 0.15294118 1" zaxis="1 0 0" contype="0" conaffinity="0" group="2" />
+      <geom type="cylinder" pos="0.022 0.011 0.053" size="0.00095 0.0006" mass="0.0" rgba="0.14117647 0.14901961 0.15294118 1" zaxis="1 0 0" contype="0" conaffinity="0" group="2" />
+      <geom type="cylinder" pos="0.022 0.011 0.056" size="0.00095 0.0006" mass="0.0" rgba="0.14117647 0.14901961 0.15294118 1" zaxis="1 0 0" contype="0" conaffinity="0" group="2" />
+      <geom type="cylinder" pos="0.022 0.011 0.059" size="0.00095 0.0006" mass="0.0" rgba="0.14117647 0.14901961 0.15294118 1" zaxis="1 0 0" contype="0" conaffinity="0" group="2" />
+      <geom type="cylinder" pos="0.022 0.011 0.062" size="0.00095 0.0006" mass="0.0" rgba="0.14117647 0.14901961 0.15294118 1" zaxis="1 0 0" contype="0" conaffinity="0" group="2" />
+      <geom type="cylinder" pos="0.022 0.011 0.065" size="0.00095 0.0006" mass="0.0" rgba="0.14117647 0.14901961 0.15294118 1" zaxis="1 0 0" contype="0" conaffinity="0" group="2" />
+      <geom type="cylinder" pos="0.022 0.014 0.047" size="0.00095 0.0006" mass="0.0" rgba="0.14117647 0.14901961 0.15294118 1" zaxis="1 0 0" contype="0" conaffinity="0" group="2" />
+      <geom type="cylinder" pos="0.022 0.014 0.05" size="0.00095 0.0006" mass="0.0" rgba="0.14117647 0.14901961 0.15294118 1" zaxis="1 0 0" contype="0" conaffinity="0" group="2" />
+      <geom type="cylinder" pos="0.022 0.014 0.053" size="0.00095 0.0006" mass="0.0" rgba="0.14117647 0.14901961 0.15294118 1" zaxis="1 0 0" contype="0" conaffinity="0" group="2" />
+      <geom type="cylinder" pos="0.022 0.014 0.056" size="0.00095 0.0006" mass="0.0" rgba="0.14117647 0.14901961 0.15294118 1" zaxis="1 0 0" contype="0" conaffinity="0" group="2" />
+      <geom type="cylinder" pos="0.022 0.014 0.059" size="0.00095 0.0006" mass="0.0" rgba="0.14117647 0.14901961 0.15294118 1" zaxis="1 0 0" contype="0" conaffinity="0" group="2" />
+      <geom type="cylinder" pos="0.022 0.014 0.062" size="0.00095 0.0006" mass="0.0" rgba="0.14117647 0.14901961 0.15294118 1" zaxis="1 0 0" contype="0" conaffinity="0" group="2" />
+      <geom type="cylinder" pos="0.022 0.014 0.065" size="0.00095 0.0006" mass="0.0" rgba="0.14117647 0.14901961 0.15294118 1" zaxis="1 0 0" contype="0" conaffinity="0" group="2" />
+      <geom type="cylinder" pos="0.022 0.017 0.047" size="0.00095 0.0006" mass="0.0" rgba="0.14117647 0.14901961 0.15294118 1" zaxis="1 0 0" contype="0" conaffinity="0" group="2" />
+      <geom type="cylinder" pos="0.022 0.017 0.05" size="0.00095 0.0006" mass="0.0" rgba="0.14117647 0.14901961 0.15294118 1" zaxis="1 0 0" contype="0" conaffinity="0" group="2" />
+      <geom type="cylinder" pos="0.022 0.017 0.053" size="0.00095 0.0006" mass="0.0" rgba="0.14117647 0.14901961 0.15294118 1" zaxis="1 0 0" contype="0" conaffinity="0" group="2" />
+      <geom type="cylinder" pos="0.022 0.017 0.056" size="0.00095 0.0006" mass="0.0" rgba="0.14117647 0.14901961 0.15294118 1" zaxis="1 0 0" contype="0" conaffinity="0" group="2" />
+      <geom type="cylinder" pos="0.022 0.017 0.059" size="0.00095 0.0006" mass="0.0" rgba="0.14117647 0.14901961 0.15294118 1" zaxis="1 0 0" contype="0" conaffinity="0" group="2" />
+      <geom type="cylinder" pos="0.022 0.017 0.062" size="0.00095 0.0006" mass="0.0" rgba="0.14117647 0.14901961 0.15294118 1" zaxis="1 0 0" contype="0" conaffinity="0" group="2" />
+      <geom type="cylinder" pos="0.022 0.017 0.065" size="0.00095 0.0006" mass="0.0" rgba="0.14117647 0.14901961 0.15294118 1" zaxis="1 0 0" contype="0" conaffinity="0" group="2" />
+      <geom type="cylinder" pos="0.022 0.02 0.05" size="0.00095 0.0006" mass="0.0" rgba="0.14117647 0.14901961 0.15294118 1" zaxis="1 0 0" contype="0" conaffinity="0" group="2" />
+      <geom type="cylinder" pos="0.022 0.02 0.053" size="0.00095 0.0006" mass="0.0" rgba="0.14117647 0.14901961 0.15294118 1" zaxis="1 0 0" contype="0" conaffinity="0" group="2" />
+      <geom type="cylinder" pos="0.022 0.02 0.056" size="0.00095 0.0006" mass="0.0" rgba="0.14117647 0.14901961 0.15294118 1" zaxis="1 0 0" contype="0" conaffinity="0" group="2" />
+      <geom type="cylinder" pos="0.022 0.02 0.059" size="0.00095 0.0006" mass="0.0" rgba="0.14117647 0.14901961 0.15294118 1" zaxis="1 0 0" contype="0" conaffinity="0" group="2" />
+      <geom type="cylinder" pos="0.022 0.02 0.062" size="0.00095 0.0006" mass="0.0" rgba="0.14117647 0.14901961 0.15294118 1" zaxis="1 0 0" contype="0" conaffinity="0" group="2" />
+      <geom type="cylinder" pos="0.022 0.023 0.053" size="0.00095 0.0006" mass="0.0" rgba="0.14117647 0.14901961 0.15294118 1" zaxis="1 0 0" contype="0" conaffinity="0" group="2" />
+      <geom type="cylinder" pos="0.022 0.023 0.056" size="0.00095 0.0006" mass="0.0" rgba="0.14117647 0.14901961 0.15294118 1" zaxis="1 0 0" contype="0" conaffinity="0" group="2" />
+      <geom type="cylinder" pos="0.022 0.023 0.059" size="0.00095 0.0006" mass="0.0" rgba="0.14117647 0.14901961 0.15294118 1" zaxis="1 0 0" contype="0" conaffinity="0" group="2" />
+      <geom type="box" pos="0 0 0.116" size="0.0115 0.015 0.01" mass="0.032" rgba="0.14117647 0.14901961 0.15294118 1" />
+      <body name="sensor_head" pos="0 0 0.128" euler="6 -4 -5">
+        <geom type="box" pos="-0.006 0 0.024" size="0.0205 0.0365 0.0235" mass="0.066" rgba="0.30588235 0.38823529 0.34117647 1" />
+        <geom type="box" pos="0.015 0 0.024" size="0.0035 0.0395 0.025" mass="0.015" rgba="0.83529412 0.8 0.6745098 1" />
+        <geom type="box" pos="-0.004 0 0.048" size="0.026 0.04 0.003" mass="0.011" rgba="0.83529412 0.8 0.6745098 1" />
+        <geom type="box" pos="-0.002 0 0" size="0.012 0.022 0.004" mass="0.007" rgba="0.20392157 0.21960784 0.23137255 1" />
+        <geom type="cylinder" pos="0.019 -0.018 0.026" size="0.013 0.003" mass="0.0" rgba="0.20392157 0.21960784 0.23137255 1" zaxis="1 0 0" contype="0" conaffinity="0" group="2" />
+        <geom type="cylinder" pos="0.022 -0.018 0.026" size="0.011 0.0025" mass="0.0" rgba="0.14117647 0.14901961 0.15294118 1" zaxis="1 0 0" contype="0" conaffinity="0" group="2" />
+        <geom type="cylinder" pos="0.025 -0.018 0.026" size="0.009 0.001" mass="0.0" rgba="0.55294118 0.2745098 0.12941176 1" zaxis="1 0 0" contype="0" conaffinity="0" group="2" />
+        <geom type="cylinder" pos="0.026 -0.018 0.026" size="0.0075 0.00085" mass="0.0" rgba="0.070588235 0.082352941 0.098039216 1" zaxis="1 0 0" contype="0" conaffinity="0" group="2" />
+        <geom type="cylinder" pos="0.027 -0.018 0.026" size="0.0045 0.0005" mass="0.0" rgba="0.57254902 0.2745098 0.14117647 1" zaxis="1 0 0" contype="0" conaffinity="0" group="2" />
+        <geom type="cylinder" pos="0.0276 -0.018 0.026" size="0.003 0.0005" mass="0.0" rgba="0.14117647 0.14901961 0.15294118 1" zaxis="1 0 0" contype="0" conaffinity="0" group="2" />
+        <geom type="cylinder" pos="0.0283 -0.02 0.029" size="0.00125 0.0005" mass="0.0" rgba="0.92156863 0.89411765 0.83137255 1" zaxis="1 0 0" contype="0" conaffinity="0" group="2" />
+        <geom type="cylinder" pos="0.019 -0.034 0.006" size="0.0015 0.0007" mass="0.0" rgba="0.34117647 0.34901961 0.32941176 1" zaxis="1 0 0" contype="0" conaffinity="0" group="2" />
+        <geom type="cylinder" pos="0.019 -0.034 0.042" size="0.0015 0.0007" mass="0.0" rgba="0.34117647 0.34901961 0.32941176 1" zaxis="1 0 0" contype="0" conaffinity="0" group="2" />
+        <geom type="box" pos="-0.018 -0.0367 0.017" size="0.0015 0.0005 0.007" mass="0.0" rgba="0.14117647 0.14901961 0.15294118 1" contype="0" conaffinity="0" group="2" />
+        <geom type="box" pos="-0.012 -0.0367 0.017" size="0.0015 0.0005 0.007" mass="0.0" rgba="0.14117647 0.14901961 0.15294118 1" contype="0" conaffinity="0" group="2" />
+        <geom type="box" pos="-0.006 -0.0367 0.017" size="0.0015 0.0005 0.007" mass="0.0" rgba="0.14117647 0.14901961 0.15294118 1" contype="0" conaffinity="0" group="2" />
+        <geom type="cylinder" pos="0.019 0.018 0.026" size="0.013 0.003" mass="0.0" rgba="0.20392157 0.21960784 0.23137255 1" zaxis="1 0 0" contype="0" conaffinity="0" group="2" />
+        <geom type="cylinder" pos="0.022 0.018 0.026" size="0.011 0.0025" mass="0.0" rgba="0.14117647 0.14901961 0.15294118 1" zaxis="1 0 0" contype="0" conaffinity="0" group="2" />
+        <geom type="cylinder" pos="0.025 0.018 0.026" size="0.009 0.001" mass="0.0" rgba="0.55294118 0.2745098 0.12941176 1" zaxis="1 0 0" contype="0" conaffinity="0" group="2" />
+        <geom type="cylinder" pos="0.026 0.018 0.026" size="0.0075 0.00085" mass="0.0" rgba="0.070588235 0.082352941 0.098039216 1" zaxis="1 0 0" contype="0" conaffinity="0" group="2" />
+        <geom type="cylinder" pos="0.027 0.018 0.026" size="0.0045 0.0005" mass="0.0" rgba="0.57254902 0.2745098 0.14117647 1" zaxis="1 0 0" contype="0" conaffinity="0" group="2" />
+        <geom type="cylinder" pos="0.0276 0.018 0.026" size="0.003 0.0005" mass="0.0" rgba="0.14117647 0.14901961 0.15294118 1" zaxis="1 0 0" contype="0" conaffinity="0" group="2" />
+        <geom type="cylinder" pos="0.0283 0.016 0.029" size="0.00125 0.0005" mass="0.0" rgba="0.92156863 0.89411765 0.83137255 1" zaxis="1 0 0" contype="0" conaffinity="0" group="2" />
+        <geom type="cylinder" pos="0.019 0.034 0.006" size="0.0015 0.0007" mass="0.0" rgba="0.34117647 0.34901961 0.32941176 1" zaxis="1 0 0" contype="0" conaffinity="0" group="2" />
+        <geom type="cylinder" pos="0.019 0.034 0.042" size="0.0015 0.0007" mass="0.0" rgba="0.34117647 0.34901961 0.32941176 1" zaxis="1 0 0" contype="0" conaffinity="0" group="2" />
+        <geom type="box" pos="-0.018 0.0367 0.017" size="0.0015 0.0005 0.007" mass="0.0" rgba="0.14117647 0.14901961 0.15294118 1" contype="0" conaffinity="0" group="2" />
+        <geom type="box" pos="-0.012 0.0367 0.017" size="0.0015 0.0005 0.007" mass="0.0" rgba="0.14117647 0.14901961 0.15294118 1" contype="0" conaffinity="0" group="2" />
+        <geom type="box" pos="-0.006 0.0367 0.017" size="0.0015 0.0005 0.007" mass="0.0" rgba="0.14117647 0.14901961 0.15294118 1" contype="0" conaffinity="0" group="2" />
+        <geom type="cylinder" pos="0.019 0.017 0.007" size="0.0009 0.0005" mass="0.0" rgba="0.070588235 0.082352941 0.098039216 1" zaxis="1 0 0" contype="0" conaffinity="0" group="2" />
+        <geom type="cylinder" pos="0.019 0.021 0.007" size="0.0009 0.0005" mass="0.0" rgba="0.070588235 0.082352941 0.098039216 1" zaxis="1 0 0" contype="0" conaffinity="0" group="2" />
+        <geom type="cylinder" pos="0.019 0.025 0.007" size="0.0009 0.0005" mass="0.0" rgba="0.070588235 0.082352941 0.098039216 1" zaxis="1 0 0" contype="0" conaffinity="0" group="2" />
+      </body>
+      <body name="Larm" pos="0 0.066 0.094" euler="10 -5 0">
+        <geom type="box" pos="0 0 -0.005" size="0.012 0.0115 0.016" mass="0.034" rgba="0.20392157 0.21960784 0.23137255 1" />
+        <geom type="cylinder" pos="0 0.012 0" size="0.01 0.0015" mass="0.0" rgba="0.14117647 0.14901961 0.15294118 1" zaxis="0 1 0" contype="0" conaffinity="0" group="2" />
+        <geom type="cylinder" pos="0 0.014 0" size="0.0078 0.001" mass="0.0" rgba="0.34117647 0.34901961 0.32941176 1" zaxis="0 1 0" contype="0" conaffinity="0" group="2" />
+        <geom type="cylinder" pos="0 0.01535 0" size="0.00325 0.0005" mass="0.0" rgba="0.14117647 0.14901961 0.15294118 1" zaxis="0 1 0" contype="0" conaffinity="0" group="2" />
+        <geom type="cylinder" pos="0 0.01508 0.0055" size="0.00095 0.0003" mass="0.0" rgba="0.070588235 0.082352941 0.098039216 1" zaxis="0 1 0" contype="0" conaffinity="0" group="2" />
+        <geom type="cylinder" pos="0.0047631397 0.01508 0.00275" size="0.00095 0.0003" mass="0.0" rgba="0.070588235 0.082352941 0.098039216 1" zaxis="0 1 0" contype="0" conaffinity="0" group="2" />
+        <geom type="cylinder" pos="0.0047631397 0.01508 -0.00275" size="0.00095 0.0003" mass="0.0" rgba="0.070588235 0.082352941 0.098039216 1" zaxis="0 1 0" contype="0" conaffinity="0" group="2" />
+        <geom type="cylinder" pos="6.7355574e-19 0.01508 -0.0055" size="0.00095 0.0003" mass="0.0" rgba="0.070588235 0.082352941 0.098039216 1" zaxis="0 1 0" contype="0" conaffinity="0" group="2" />
+        <geom type="cylinder" pos="-0.0047631397 0.01508 -0.00275" size="0.00095 0.0003" mass="0.0" rgba="0.070588235 0.082352941 0.098039216 1" zaxis="0 1 0" contype="0" conaffinity="0" group="2" />
+        <geom type="cylinder" pos="-0.0047631397 0.01508 0.00275" size="0.00095 0.0003" mass="0.0" rgba="0.070588235 0.082352941 0.098039216 1" zaxis="0 1 0" contype="0" conaffinity="0" group="2" />
+        <geom type="box" pos="0 0 0.012" size="0.0145 0.014 0.0035" mass="0.006" rgba="0.30588235 0.38823529 0.34117647 1" />
+        <geom type="box" pos="0 0 -0.036" size="0.0095 0.0105 0.018" mass="0.01" rgba="0.83529412 0.8 0.6745098 1" />
+        <geom type="box" pos="0.01 0 -0.035" size="0.001 0.0045 0.0115" mass="0.0" rgba="0.30588235 0.38823529 0.34117647 1" contype="0" conaffinity="0" group="2" />
+        <body name="Lelbow" pos="0 0 -0.064" euler="0 -20 0">
+          <geom type="box" pos="0 0 0" size="0.012 0.011 0.012" mass="0.026000000000000002" rgba="0.20392157 0.21960784 0.23137255 1" />
+          <geom type="cylinder" pos="0 0.011 0" size="0.01 0.0015" mass="0.0" rgba="0.14117647 0.14901961 0.15294118 1" zaxis="0 1 0" contype="0" conaffinity="0" group="2" />
+          <geom type="cylinder" pos="0 0.013 0" size="0.0078 0.001" mass="0.0" rgba="0.34117647 0.34901961 0.32941176 1" zaxis="0 1 0" contype="0" conaffinity="0" group="2" />
+          <geom type="cylinder" pos="0 0.01435 0" size="0.00325 0.0005" mass="0.0" rgba="0.14117647 0.14901961 0.15294118 1" zaxis="0 1 0" contype="0" conaffinity="0" group="2" />
+          <geom type="cylinder" pos="0 0.01408 0.0055" size="0.00095 0.0003" mass="0.0" rgba="0.070588235 0.082352941 0.098039216 1" zaxis="0 1 0" contype="0" conaffinity="0" group="2" />
+          <geom type="cylinder" pos="0.0047631397 0.01408 0.00275" size="0.00095 0.0003" mass="0.0" rgba="0.070588235 0.082352941 0.098039216 1" zaxis="0 1 0" contype="0" conaffinity="0" group="2" />
+          <geom type="cylinder" pos="0.0047631397 0.01408 -0.00275" size="0.00095 0.0003" mass="0.0" rgba="0.070588235 0.082352941 0.098039216 1" zaxis="0 1 0" contype="0" conaffinity="0" group="2" />
+          <geom type="cylinder" pos="6.7355574e-19 0.01408 -0.0055" size="0.00095 0.0003" mass="0.0" rgba="0.070588235 0.082352941 0.098039216 1" zaxis="0 1 0" contype="0" conaffinity="0" group="2" />
+          <geom type="cylinder" pos="-0.0047631397 0.01408 -0.00275" size="0.00095 0.0003" mass="0.0" rgba="0.070588235 0.082352941 0.098039216 1" zaxis="0 1 0" contype="0" conaffinity="0" group="2" />
+          <geom type="cylinder" pos="-0.0047631397 0.01408 0.00275" size="0.00095 0.0003" mass="0.0" rgba="0.070588235 0.082352941 0.098039216 1" zaxis="0 1 0" contype="0" conaffinity="0" group="2" />
+          <geom type="box" pos="0 0 -0.033" size="0.0115 0.0115 0.023" mass="0.014" rgba="0.30588235 0.38823529 0.34117647 1" />
+          <geom type="box" pos="0 0 -0.055" size="0.0085 0.0085 0.005" mass="0.004" rgba="0.83529412 0.8 0.6745098 1" />
+          <geom type="box" pos="-0.008 0 -0.067" size="0.0025 0.0055 0.0105" mass="0.003" rgba="0.14117647 0.14901961 0.15294118 1" euler="0 -9 0" />
+          <geom type="box" pos="0.008 0 -0.067" size="0.0025 0.0055 0.0105" mass="0.003" rgba="0.14117647 0.14901961 0.15294118 1" euler="0 9 0" />
+        </body>
+      </body>
+      <body name="LHipRoll" pos="0 0.033 0">
+        <joint name="LHipRoll" axis="1 0 0" range="-28 28" />
+        <geom type="box" pos="0 0 -0.003" size="0.013 0.013 0.0125" mass="0.032" rgba="0.20392157 0.21960784 0.23137255 1" />
+        <geom type="cylinder" pos="0.014 0 0" size="0.01 0.0015" mass="0.0" rgba="0.14117647 0.14901961 0.15294118 1" zaxis="1 0 0" contype="0" conaffinity="0" group="2" />
+        <geom type="cylinder" pos="0.016 0 0" size="0.0078 0.001" mass="0.0" rgba="0.34117647 0.34901961 0.32941176 1" zaxis="1 0 0" contype="0" conaffinity="0" group="2" />
+        <geom type="cylinder" pos="0.01735 0 0" size="0.00325 0.0005" mass="0.0" rgba="0.14117647 0.14901961 0.15294118 1" zaxis="1 0 0" contype="0" conaffinity="0" group="2" />
+        <geom type="cylinder" pos="0.01708 0 0.0055" size="0.00095 0.0003" mass="0.0" rgba="0.070588235 0.082352941 0.098039216 1" zaxis="1 0 0" contype="0" conaffinity="0" group="2" />
+        <geom type="cylinder" pos="0.01708 0.0047631397 0.00275" size="0.00095 0.0003" mass="0.0" rgba="0.070588235 0.082352941 0.098039216 1" zaxis="1 0 0" contype="0" conaffinity="0" group="2" />
+        <geom type="cylinder" pos="0.01708 0.0047631397 -0.00275" size="0.00095 0.0003" mass="0.0" rgba="0.070588235 0.082352941 0.098039216 1" zaxis="1 0 0" contype="0" conaffinity="0" group="2" />
+        <geom type="cylinder" pos="0.01708 6.7355574e-19 -0.0055" size="0.00095 0.0003" mass="0.0" rgba="0.070588235 0.082352941 0.098039216 1" zaxis="1 0 0" contype="0" conaffinity="0" group="2" />
+        <geom type="cylinder" pos="0.01708 -0.0047631397 -0.00275" size="0.00095 0.0003" mass="0.0" rgba="0.070588235 0.082352941 0.098039216 1" zaxis="1 0 0" contype="0" conaffinity="0" group="2" />
+        <geom type="cylinder" pos="0.01708 -0.0047631397 0.00275" size="0.00095 0.0003" mass="0.0" rgba="0.070588235 0.082352941 0.098039216 1" zaxis="1 0 0" contype="0" conaffinity="0" group="2" />
+        <geom type="box" pos="0 0 -0.018" size="0.0135 0.0135 0.0055" mass="0.01" rgba="0.30588235 0.38823529 0.34117647 1" />
+        <body name="LHipPitch" pos="0 0 -0.032">
+          <joint name="LHipPitch" axis="0 1 0" range="-72 36" />
+          <body name="LKnee" pos="0 0 -0.073">
+            <joint name="LKnee" axis="0 1 0" range="0 105" />
+            <geom type="box" pos="0 0 -0.002" size="0.013 0.013 0.014" mass="0.034" rgba="0.20392157 0.21960784 0.23137255 1" />
+            <geom type="cylinder" pos="0 0.015 0" size="0.01 0.0015" mass="0.0" rgba="0.14117647 0.14901961 0.15294118 1" zaxis="0 1 0" contype="0" conaffinity="0" group="2" />
+            <geom type="cylinder" pos="0 0.017 0" size="0.0078 0.001" mass="0.0" rgba="0.34117647 0.34901961 0.32941176 1" zaxis="0 1 0" contype="0" conaffinity="0" group="2" />
+            <geom type="cylinder" pos="0 0.01835 0" size="0.00325 0.0005" mass="0.0" rgba="0.14117647 0.14901961 0.15294118 1" zaxis="0 1 0" contype="0" conaffinity="0" group="2" />
+            <geom type="cylinder" pos="0 0.01808 0.0055" size="0.00095 0.0003" mass="0.0" rgba="0.070588235 0.082352941 0.098039216 1" zaxis="0 1 0" contype="0" conaffinity="0" group="2" />
+            <geom type="cylinder" pos="0.0047631397 0.01808 0.00275" size="0.00095 0.0003" mass="0.0" rgba="0.070588235 0.082352941 0.098039216 1" zaxis="0 1 0" contype="0" conaffinity="0" group="2" />
+            <geom type="cylinder" pos="0.0047631397 0.01808 -0.00275" size="0.00095 0.0003" mass="0.0" rgba="0.070588235 0.082352941 0.098039216 1" zaxis="0 1 0" contype="0" conaffinity="0" group="2" />
+            <geom type="cylinder" pos="6.7355574e-19 0.01808 -0.0055" size="0.00095 0.0003" mass="0.0" rgba="0.070588235 0.082352941 0.098039216 1" zaxis="0 1 0" contype="0" conaffinity="0" group="2" />
+            <geom type="cylinder" pos="-0.0047631397 0.01808 -0.00275" size="0.00095 0.0003" mass="0.0" rgba="0.070588235 0.082352941 0.098039216 1" zaxis="0 1 0" contype="0" conaffinity="0" group="2" />
+            <geom type="cylinder" pos="-0.0047631397 0.01808 0.00275" size="0.00095 0.0003" mass="0.0" rgba="0.070588235 0.082352941 0.098039216 1" zaxis="0 1 0" contype="0" conaffinity="0" group="2" />
+            <geom type="box" pos="0 0 -0.037" size="0.013 0.0145 0.022" mass="0.021" rgba="0.30588235 0.38823529 0.34117647 1" />
+            <geom type="box" pos="0 -0.015 -0.038" size="0.0125 0.002 0.0255" mass="0.0" rgba="0.83529412 0.8 0.6745098 1" contype="0" conaffinity="0" group="2" />
+            <geom type="box" pos="0 -0.017 -0.038" size="0.006 0.00075 0.0165" mass="0.0" rgba="0.30588235 0.38823529 0.34117647 1" contype="0" conaffinity="0" group="2" />
+            <geom type="box" pos="0 -0.016 -0.066" size="0.0105 0.002 0.0085" mass="0.0" rgba="0.83529412 0.8 0.6745098 1" contype="0" conaffinity="0" group="2" />
+            <geom type="box" pos="0 0.015 -0.038" size="0.0125 0.002 0.0255" mass="0.0" rgba="0.83529412 0.8 0.6745098 1" contype="0" conaffinity="0" group="2" />
+            <geom type="box" pos="0 0.017 -0.038" size="0.006 0.00075 0.0165" mass="0.0" rgba="0.30588235 0.38823529 0.34117647 1" contype="0" conaffinity="0" group="2" />
+            <geom type="box" pos="0 0.016 -0.066" size="0.0105 0.002 0.0085" mass="0.0" rgba="0.83529412 0.8 0.6745098 1" contype="0" conaffinity="0" group="2" />
+            <geom type="box" pos="0.013 0 -0.037" size="0.0006 0.007 0.0155" mass="0.0" rgba="0.20392157 0.21960784 0.23137255 1" contype="0" conaffinity="0" group="2" />
+            <geom type="box" pos="0.014 -0.009 -0.037" size="0.0015 0.002 0.0205" mass="0.0" rgba="0.30588235 0.38823529 0.34117647 1" contype="0" conaffinity="0" group="2" />
+            <geom type="box" pos="0.014 0.009 -0.037" size="0.0015 0.002 0.0205" mass="0.0" rgba="0.30588235 0.38823529 0.34117647 1" contype="0" conaffinity="0" group="2" />
+            <body name="LAnklePitch" pos="0 0 -0.073">
+              <joint name="LAnklePitch" axis="0 1 0" range="-72 36" />
+              <geom type="box" pos="0 0 -0.002" size="0.013 0.013 0.0125" mass="0.032" rgba="0.20392157 0.21960784 0.23137255 1" />
+              <geom type="cylinder" pos="0 0.018 0" size="0.01 0.0015" mass="0.0" rgba="0.14117647 0.14901961 0.15294118 1" zaxis="0 1 0" contype="0" conaffinity="0" group="2" />
+              <geom type="cylinder" pos="0 0.02 0" size="0.0078 0.001" mass="0.0" rgba="0.34117647 0.34901961 0.32941176 1" zaxis="0 1 0" contype="0" conaffinity="0" group="2" />
+              <geom type="cylinder" pos="0 0.02135 0" size="0.00325 0.0005" mass="0.0" rgba="0.14117647 0.14901961 0.15294118 1" zaxis="0 1 0" contype="0" conaffinity="0" group="2" />
+              <geom type="cylinder" pos="0 0.02108 0.0055" size="0.00095 0.0003" mass="0.0" rgba="0.070588235 0.082352941 0.098039216 1" zaxis="0 1 0" contype="0" conaffinity="0" group="2" />
+              <geom type="cylinder" pos="0.0047631397 0.02108 0.00275" size="0.00095 0.0003" mass="0.0" rgba="0.070588235 0.082352941 0.098039216 1" zaxis="0 1 0" contype="0" conaffinity="0" group="2" />
+              <geom type="cylinder" pos="0.0047631397 0.02108 -0.00275" size="0.00095 0.0003" mass="0.0" rgba="0.070588235 0.082352941 0.098039216 1" zaxis="0 1 0" contype="0" conaffinity="0" group="2" />
+              <geom type="cylinder" pos="6.7355574e-19 0.02108 -0.0055" size="0.00095 0.0003" mass="0.0" rgba="0.070588235 0.082352941 0.098039216 1" zaxis="0 1 0" contype="0" conaffinity="0" group="2" />
+              <geom type="cylinder" pos="-0.0047631397 0.02108 -0.00275" size="0.00095 0.0003" mass="0.0" rgba="0.070588235 0.082352941 0.098039216 1" zaxis="0 1 0" contype="0" conaffinity="0" group="2" />
+              <geom type="cylinder" pos="-0.0047631397 0.02108 0.00275" size="0.00095 0.0003" mass="0.0" rgba="0.070588235 0.082352941 0.098039216 1" zaxis="0 1 0" contype="0" conaffinity="0" group="2" />
+              <geom type="box" pos="0 0 -0.016" size="0.0135 0.014 0.0045" mass="0.008" rgba="0.30588235 0.38823529 0.34117647 1" />
+              <body name="LFoot" pos="0 0 -0.03">
+                <joint name="LFoot" axis="1 0 0" range="-28 28" />
+                <geom type="box" pos="0 0 0" size="0.013 0.012 0.012" mass="0.032" rgba="0.20392157 0.21960784 0.23137255 1" />
+                <geom type="cylinder" pos="0.014 0 0" size="0.01 0.0015" mass="0.0" rgba="0.14117647 0.14901961 0.15294118 1" zaxis="1 0 0" contype="0" conaffinity="0" group="2" />
+                <geom type="cylinder" pos="0.016 0 0" size="0.0078 0.001" mass="0.0" rgba="0.34117647 0.34901961 0.32941176 1" zaxis="1 0 0" contype="0" conaffinity="0" group="2" />
+                <geom type="cylinder" pos="0.01735 0 0" size="0.00325 0.0005" mass="0.0" rgba="0.14117647 0.14901961 0.15294118 1" zaxis="1 0 0" contype="0" conaffinity="0" group="2" />
+                <geom type="cylinder" pos="0.01708 0 0.0055" size="0.00095 0.0003" mass="0.0" rgba="0.070588235 0.082352941 0.098039216 1" zaxis="1 0 0" contype="0" conaffinity="0" group="2" />
+                <geom type="cylinder" pos="0.01708 0.0047631397 0.00275" size="0.00095 0.0003" mass="0.0" rgba="0.070588235 0.082352941 0.098039216 1" zaxis="1 0 0" contype="0" conaffinity="0" group="2" />
+                <geom type="cylinder" pos="0.01708 0.0047631397 -0.00275" size="0.00095 0.0003" mass="0.0" rgba="0.070588235 0.082352941 0.098039216 1" zaxis="1 0 0" contype="0" conaffinity="0" group="2" />
+                <geom type="cylinder" pos="0.01708 6.7355574e-19 -0.0055" size="0.00095 0.0003" mass="0.0" rgba="0.070588235 0.082352941 0.098039216 1" zaxis="1 0 0" contype="0" conaffinity="0" group="2" />
+                <geom type="cylinder" pos="0.01708 -0.0047631397 -0.00275" size="0.00095 0.0003" mass="0.0" rgba="0.070588235 0.082352941 0.098039216 1" zaxis="1 0 0" contype="0" conaffinity="0" group="2" />
+                <geom type="cylinder" pos="0.01708 -0.0047631397 0.00275" size="0.00095 0.0003" mass="0.0" rgba="0.070588235 0.082352941 0.098039216 1" zaxis="1 0 0" contype="0" conaffinity="0" group="2" />
+                <geom type="box" pos="0.006 0 -0.014" size="0.042 0.026 0.005" mass="0.032" rgba="0.30588235 0.38823529 0.34117647 1" />
+                <geom type="box" pos="0.006 0 -0.0205" size="0.048 0.029 0.0015" mass="0.011" rgba="0.14117647 0.14901961 0.15294118 1" name="Lsole" />
+                <geom type="box" pos="0.036 0 -0.011" size="0.012 0.028 0.0055" mass="0.0" rgba="0.83529412 0.8 0.6745098 1" contype="0" conaffinity="0" group="2" />
+                <geom type="box" pos="0 -0.014 -0.005" size="0.018 0.0025 0.014" mass="0.0" rgba="0.30588235 0.38823529 0.34117647 1" contype="0" conaffinity="0" group="2" />
+                <geom type="box" pos="0 0.014 -0.005" size="0.018 0.0025 0.014" mass="0.0" rgba="0.30588235 0.38823529 0.34117647 1" contype="0" conaffinity="0" group="2" />
+              </body>
+            </body>
+          </body>
+          <geom type="box" pos="0 0 -0.002" size="0.013 0.013 0.014" mass="0.034" rgba="0.20392157 0.21960784 0.23137255 1" />
+          <geom type="cylinder" pos="0 0.015 0" size="0.01 0.0015" mass="0.0" rgba="0.14117647 0.14901961 0.15294118 1" zaxis="0 1 0" contype="0" conaffinity="0" group="2" />
+          <geom type="cylinder" pos="0 0.017 0" size="0.0078 0.001" mass="0.0" rgba="0.34117647 0.34901961 0.32941176 1" zaxis="0 1 0" contype="0" conaffinity="0" group="2" />
+          <geom type="cylinder" pos="0 0.01835 0" size="0.00325 0.0005" mass="0.0" rgba="0.14117647 0.14901961 0.15294118 1" zaxis="0 1 0" contype="0" conaffinity="0" group="2" />
+          <geom type="cylinder" pos="0 0.01808 0.0055" size="0.00095 0.0003" mass="0.0" rgba="0.070588235 0.082352941 0.098039216 1" zaxis="0 1 0" contype="0" conaffinity="0" group="2" />
+          <geom type="cylinder" pos="0.0047631397 0.01808 0.00275" size="0.00095 0.0003" mass="0.0" rgba="0.070588235 0.082352941 0.098039216 1" zaxis="0 1 0" contype="0" conaffinity="0" group="2" />
+          <geom type="cylinder" pos="0.0047631397 0.01808 -0.00275" size="0.00095 0.0003" mass="0.0" rgba="0.070588235 0.082352941 0.098039216 1" zaxis="0 1 0" contype="0" conaffinity="0" group="2" />
+          <geom type="cylinder" pos="6.7355574e-19 0.01808 -0.0055" size="0.00095 0.0003" mass="0.0" rgba="0.070588235 0.082352941 0.098039216 1" zaxis="0 1 0" contype="0" conaffinity="0" group="2" />
+          <geom type="cylinder" pos="-0.0047631397 0.01808 -0.00275" size="0.00095 0.0003" mass="0.0" rgba="0.070588235 0.082352941 0.098039216 1" zaxis="0 1 0" contype="0" conaffinity="0" group="2" />
+          <geom type="cylinder" pos="-0.0047631397 0.01808 0.00275" size="0.00095 0.0003" mass="0.0" rgba="0.070588235 0.082352941 0.098039216 1" zaxis="0 1 0" contype="0" conaffinity="0" group="2" />
+          <geom type="box" pos="0 0 -0.037" size="0.013 0.0145 0.022" mass="0.021" rgba="0.30588235 0.38823529 0.34117647 1" />
+          <geom type="box" pos="0 -0.015 -0.038" size="0.0125 0.002 0.0255" mass="0.0" rgba="0.83529412 0.8 0.6745098 1" contype="0" conaffinity="0" group="2" />
+          <geom type="box" pos="0 -0.017 -0.038" size="0.006 0.00075 0.0165" mass="0.0" rgba="0.30588235 0.38823529 0.34117647 1" contype="0" conaffinity="0" group="2" />
+          <geom type="box" pos="0 -0.016 -0.066" size="0.0105 0.002 0.0085" mass="0.0" rgba="0.83529412 0.8 0.6745098 1" contype="0" conaffinity="0" group="2" />
+          <geom type="box" pos="0 0.015 -0.038" size="0.0125 0.002 0.0255" mass="0.0" rgba="0.83529412 0.8 0.6745098 1" contype="0" conaffinity="0" group="2" />
+          <geom type="box" pos="0 0.017 -0.038" size="0.006 0.00075 0.0165" mass="0.0" rgba="0.30588235 0.38823529 0.34117647 1" contype="0" conaffinity="0" group="2" />
+          <geom type="box" pos="0 0.016 -0.066" size="0.0105 0.002 0.0085" mass="0.0" rgba="0.83529412 0.8 0.6745098 1" contype="0" conaffinity="0" group="2" />
+          <geom type="box" pos="0.013 0 -0.037" size="0.0006 0.007 0.0155" mass="0.0" rgba="0.20392157 0.21960784 0.23137255 1" contype="0" conaffinity="0" group="2" />
+          <geom type="box" pos="0.014 -0.009 -0.037" size="0.0015 0.002 0.0205" mass="0.0" rgba="0.30588235 0.38823529 0.34117647 1" contype="0" conaffinity="0" group="2" />
+          <geom type="box" pos="0.014 0.009 -0.037" size="0.0015 0.002 0.0205" mass="0.0" rgba="0.30588235 0.38823529 0.34117647 1" contype="0" conaffinity="0" group="2" />
+        </body>
+      </body>
+      <body name="Rarm" pos="0 -0.066 0.094" euler="-10 -5 0">
+        <geom type="box" pos="0 0 -0.005" size="0.012 0.0115 0.016" mass="0.034" rgba="0.20392157 0.21960784 0.23137255 1" />
+        <geom type="cylinder" pos="0 -0.012 0" size="0.01 0.0015" mass="0.0" rgba="0.14117647 0.14901961 0.15294118 1" zaxis="0 1 0" contype="0" conaffinity="0" group="2" />
+        <geom type="cylinder" pos="0 -0.014 0" size="0.0078 0.001" mass="0.0" rgba="0.34117647 0.34901961 0.32941176 1" zaxis="0 1 0" contype="0" conaffinity="0" group="2" />
+        <geom type="cylinder" pos="0 -0.01535 0" size="0.00325 0.0005" mass="0.0" rgba="0.14117647 0.14901961 0.15294118 1" zaxis="0 1 0" contype="0" conaffinity="0" group="2" />
+        <geom type="cylinder" pos="0 -0.01508 0.0055" size="0.00095 0.0003" mass="0.0" rgba="0.070588235 0.082352941 0.098039216 1" zaxis="0 1 0" contype="0" conaffinity="0" group="2" />
+        <geom type="cylinder" pos="0.0047631397 -0.01508 0.00275" size="0.00095 0.0003" mass="0.0" rgba="0.070588235 0.082352941 0.098039216 1" zaxis="0 1 0" contype="0" conaffinity="0" group="2" />
+        <geom type="cylinder" pos="0.0047631397 -0.01508 -0.00275" size="0.00095 0.0003" mass="0.0" rgba="0.070588235 0.082352941 0.098039216 1" zaxis="0 1 0" contype="0" conaffinity="0" group="2" />
+        <geom type="cylinder" pos="6.7355574e-19 -0.01508 -0.0055" size="0.00095 0.0003" mass="0.0" rgba="0.070588235 0.082352941 0.098039216 1" zaxis="0 1 0" contype="0" conaffinity="0" group="2" />
+        <geom type="cylinder" pos="-0.0047631397 -0.01508 -0.00275" size="0.00095 0.0003" mass="0.0" rgba="0.070588235 0.082352941 0.098039216 1" zaxis="0 1 0" contype="0" conaffinity="0" group="2" />
+        <geom type="cylinder" pos="-0.0047631397 -0.01508 0.00275" size="0.00095 0.0003" mass="0.0" rgba="0.070588235 0.082352941 0.098039216 1" zaxis="0 1 0" contype="0" conaffinity="0" group="2" />
+        <geom type="box" pos="0 0 0.012" size="0.0145 0.014 0.0035" mass="0.006" rgba="0.30588235 0.38823529 0.34117647 1" />
+        <geom type="box" pos="0 0 -0.036" size="0.0095 0.0105 0.018" mass="0.01" rgba="0.83529412 0.8 0.6745098 1" />
+        <geom type="box" pos="0.01 0 -0.035" size="0.001 0.0045 0.0115" mass="0.0" rgba="0.30588235 0.38823529 0.34117647 1" contype="0" conaffinity="0" group="2" />
+        <body name="Relbow" pos="0 0 -0.064" euler="0 -20 0">
+          <geom type="box" pos="0 0 0" size="0.012 0.011 0.012" mass="0.026000000000000002" rgba="0.20392157 0.21960784 0.23137255 1" />
+          <geom type="cylinder" pos="0 -0.011 0" size="0.01 0.0015" mass="0.0" rgba="0.14117647 0.14901961 0.15294118 1" zaxis="0 1 0" contype="0" conaffinity="0" group="2" />
+          <geom type="cylinder" pos="0 -0.013 0" size="0.0078 0.001" mass="0.0" rgba="0.34117647 0.34901961 0.32941176 1" zaxis="0 1 0" contype="0" conaffinity="0" group="2" />
+          <geom type="cylinder" pos="0 -0.01435 0" size="0.00325 0.0005" mass="0.0" rgba="0.14117647 0.14901961 0.15294118 1" zaxis="0 1 0" contype="0" conaffinity="0" group="2" />
+          <geom type="cylinder" pos="0 -0.01408 0.0055" size="0.00095 0.0003" mass="0.0" rgba="0.070588235 0.082352941 0.098039216 1" zaxis="0 1 0" contype="0" conaffinity="0" group="2" />
+          <geom type="cylinder" pos="0.0047631397 -0.01408 0.00275" size="0.00095 0.0003" mass="0.0" rgba="0.070588235 0.082352941 0.098039216 1" zaxis="0 1 0" contype="0" conaffinity="0" group="2" />
+          <geom type="cylinder" pos="0.0047631397 -0.01408 -0.00275" size="0.00095 0.0003" mass="0.0" rgba="0.070588235 0.082352941 0.098039216 1" zaxis="0 1 0" contype="0" conaffinity="0" group="2" />
+          <geom type="cylinder" pos="6.7355574e-19 -0.01408 -0.0055" size="0.00095 0.0003" mass="0.0" rgba="0.070588235 0.082352941 0.098039216 1" zaxis="0 1 0" contype="0" conaffinity="0" group="2" />
+          <geom type="cylinder" pos="-0.0047631397 -0.01408 -0.00275" size="0.00095 0.0003" mass="0.0" rgba="0.070588235 0.082352941 0.098039216 1" zaxis="0 1 0" contype="0" conaffinity="0" group="2" />
+          <geom type="cylinder" pos="-0.0047631397 -0.01408 0.00275" size="0.00095 0.0003" mass="0.0" rgba="0.070588235 0.082352941 0.098039216 1" zaxis="0 1 0" contype="0" conaffinity="0" group="2" />
+          <geom type="box" pos="0 0 -0.033" size="0.0115 0.0115 0.023" mass="0.014" rgba="0.30588235 0.38823529 0.34117647 1" />
+          <geom type="box" pos="0 0 -0.055" size="0.0085 0.0085 0.005" mass="0.004" rgba="0.83529412 0.8 0.6745098 1" />
+          <geom type="box" pos="-0.008 0 -0.067" size="0.0025 0.0055 0.0105" mass="0.003" rgba="0.14117647 0.14901961 0.15294118 1" euler="0 -9 0" />
+          <geom type="box" pos="0.008 0 -0.067" size="0.0025 0.0055 0.0105" mass="0.003" rgba="0.14117647 0.14901961 0.15294118 1" euler="0 9 0" />
+        </body>
+      </body>
+      <body name="RHipRoll" pos="0 -0.033 0">
+        <joint name="RHipRoll" axis="1 0 0" range="-28 28" />
+        <geom type="box" pos="0 0 -0.003" size="0.013 0.013 0.0125" mass="0.032" rgba="0.20392157 0.21960784 0.23137255 1" />
+        <geom type="cylinder" pos="0.014 0 0" size="0.01 0.0015" mass="0.0" rgba="0.14117647 0.14901961 0.15294118 1" zaxis="1 0 0" contype="0" conaffinity="0" group="2" />
+        <geom type="cylinder" pos="0.016 0 0" size="0.0078 0.001" mass="0.0" rgba="0.34117647 0.34901961 0.32941176 1" zaxis="1 0 0" contype="0" conaffinity="0" group="2" />
+        <geom type="cylinder" pos="0.01735 0 0" size="0.00325 0.0005" mass="0.0" rgba="0.14117647 0.14901961 0.15294118 1" zaxis="1 0 0" contype="0" conaffinity="0" group="2" />
+        <geom type="cylinder" pos="0.01708 0 0.0055" size="0.00095 0.0003" mass="0.0" rgba="0.070588235 0.082352941 0.098039216 1" zaxis="1 0 0" contype="0" conaffinity="0" group="2" />
+        <geom type="cylinder" pos="0.01708 0.0047631397 0.00275" size="0.00095 0.0003" mass="0.0" rgba="0.070588235 0.082352941 0.098039216 1" zaxis="1 0 0" contype="0" conaffinity="0" group="2" />
+        <geom type="cylinder" pos="0.01708 0.0047631397 -0.00275" size="0.00095 0.0003" mass="0.0" rgba="0.070588235 0.082352941 0.098039216 1" zaxis="1 0 0" contype="0" conaffinity="0" group="2" />
+        <geom type="cylinder" pos="0.01708 6.7355574e-19 -0.0055" size="0.00095 0.0003" mass="0.0" rgba="0.070588235 0.082352941 0.098039216 1" zaxis="1 0 0" contype="0" conaffinity="0" group="2" />
+        <geom type="cylinder" pos="0.01708 -0.0047631397 -0.00275" size="0.00095 0.0003" mass="0.0" rgba="0.070588235 0.082352941 0.098039216 1" zaxis="1 0 0" contype="0" conaffinity="0" group="2" />
+        <geom type="cylinder" pos="0.01708 -0.0047631397 0.00275" size="0.00095 0.0003" mass="0.0" rgba="0.070588235 0.082352941 0.098039216 1" zaxis="1 0 0" contype="0" conaffinity="0" group="2" />
+        <geom type="box" pos="0 0 -0.018" size="0.0135 0.0135 0.0055" mass="0.01" rgba="0.30588235 0.38823529 0.34117647 1" />
+        <body name="RHipPitch" pos="0 0 -0.032">
+          <joint name="RHipPitch" axis="0 1 0" range="-72 36" />
+          <body name="RKnee" pos="0 0 -0.073">
+            <joint name="RKnee" axis="0 1 0" range="0 105" />
+            <geom type="box" pos="0 0 -0.002" size="0.013 0.013 0.014" mass="0.034" rgba="0.20392157 0.21960784 0.23137255 1" />
+            <geom type="cylinder" pos="0 -0.015 0" size="0.01 0.0015" mass="0.0" rgba="0.14117647 0.14901961 0.15294118 1" zaxis="0 1 0" contype="0" conaffinity="0" group="2" />
+            <geom type="cylinder" pos="0 -0.017 0" size="0.0078 0.001" mass="0.0" rgba="0.34117647 0.34901961 0.32941176 1" zaxis="0 1 0" contype="0" conaffinity="0" group="2" />
+            <geom type="cylinder" pos="0 -0.01835 0" size="0.00325 0.0005" mass="0.0" rgba="0.14117647 0.14901961 0.15294118 1" zaxis="0 1 0" contype="0" conaffinity="0" group="2" />
+            <geom type="cylinder" pos="0 -0.01808 0.0055" size="0.00095 0.0003" mass="0.0" rgba="0.070588235 0.082352941 0.098039216 1" zaxis="0 1 0" contype="0" conaffinity="0" group="2" />
+            <geom type="cylinder" pos="0.0047631397 -0.01808 0.00275" size="0.00095 0.0003" mass="0.0" rgba="0.070588235 0.082352941 0.098039216 1" zaxis="0 1 0" contype="0" conaffinity="0" group="2" />
+            <geom type="cylinder" pos="0.0047631397 -0.01808 -0.00275" size="0.00095 0.0003" mass="0.0" rgba="0.070588235 0.082352941 0.098039216 1" zaxis="0 1 0" contype="0" conaffinity="0" group="2" />
+            <geom type="cylinder" pos="6.7355574e-19 -0.01808 -0.0055" size="0.00095 0.0003" mass="0.0" rgba="0.070588235 0.082352941 0.098039216 1" zaxis="0 1 0" contype="0" conaffinity="0" group="2" />
+            <geom type="cylinder" pos="-0.0047631397 -0.01808 -0.00275" size="0.00095 0.0003" mass="0.0" rgba="0.070588235 0.082352941 0.098039216 1" zaxis="0 1 0" contype="0" conaffinity="0" group="2" />
+            <geom type="cylinder" pos="-0.0047631397 -0.01808 0.00275" size="0.00095 0.0003" mass="0.0" rgba="0.070588235 0.082352941 0.098039216 1" zaxis="0 1 0" contype="0" conaffinity="0" group="2" />
+            <geom type="box" pos="0 0 -0.037" size="0.013 0.0145 0.022" mass="0.021" rgba="0.30588235 0.38823529 0.34117647 1" />
+            <geom type="box" pos="0 -0.015 -0.038" size="0.0125 0.002 0.0255" mass="0.0" rgba="0.83529412 0.8 0.6745098 1" contype="0" conaffinity="0" group="2" />
+            <geom type="box" pos="0 -0.017 -0.038" size="0.006 0.00075 0.0165" mass="0.0" rgba="0.30588235 0.38823529 0.34117647 1" contype="0" conaffinity="0" group="2" />
+            <geom type="box" pos="0 -0.016 -0.066" size="0.0105 0.002 0.0085" mass="0.0" rgba="0.83529412 0.8 0.6745098 1" contype="0" conaffinity="0" group="2" />
+            <geom type="box" pos="0 0.015 -0.038" size="0.0125 0.002 0.0255" mass="0.0" rgba="0.83529412 0.8 0.6745098 1" contype="0" conaffinity="0" group="2" />
+            <geom type="box" pos="0 0.017 -0.038" size="0.006 0.00075 0.0165" mass="0.0" rgba="0.30588235 0.38823529 0.34117647 1" contype="0" conaffinity="0" group="2" />
+            <geom type="box" pos="0 0.016 -0.066" size="0.0105 0.002 0.0085" mass="0.0" rgba="0.83529412 0.8 0.6745098 1" contype="0" conaffinity="0" group="2" />
+            <geom type="box" pos="0.013 0 -0.037" size="0.0006 0.007 0.0155" mass="0.0" rgba="0.20392157 0.21960784 0.23137255 1" contype="0" conaffinity="0" group="2" />
+            <geom type="box" pos="0.014 -0.009 -0.037" size="0.0015 0.002 0.0205" mass="0.0" rgba="0.30588235 0.38823529 0.34117647 1" contype="0" conaffinity="0" group="2" />
+            <geom type="box" pos="0.014 0.009 -0.037" size="0.0015 0.002 0.0205" mass="0.0" rgba="0.30588235 0.38823529 0.34117647 1" contype="0" conaffinity="0" group="2" />
+            <body name="RAnklePitch" pos="0 0 -0.073">
+              <joint name="RAnklePitch" axis="0 1 0" range="-72 36" />
+              <geom type="box" pos="0 0 -0.002" size="0.013 0.013 0.0125" mass="0.032" rgba="0.20392157 0.21960784 0.23137255 1" />
+              <geom type="cylinder" pos="0 -0.018 0" size="0.01 0.0015" mass="0.0" rgba="0.14117647 0.14901961 0.15294118 1" zaxis="0 1 0" contype="0" conaffinity="0" group="2" />
+              <geom type="cylinder" pos="0 -0.02 0" size="0.0078 0.001" mass="0.0" rgba="0.34117647 0.34901961 0.32941176 1" zaxis="0 1 0" contype="0" conaffinity="0" group="2" />
+              <geom type="cylinder" pos="0 -0.02135 0" size="0.00325 0.0005" mass="0.0" rgba="0.14117647 0.14901961 0.15294118 1" zaxis="0 1 0" contype="0" conaffinity="0" group="2" />
+              <geom type="cylinder" pos="0 -0.02108 0.0055" size="0.00095 0.0003" mass="0.0" rgba="0.070588235 0.082352941 0.098039216 1" zaxis="0 1 0" contype="0" conaffinity="0" group="2" />
+              <geom type="cylinder" pos="0.0047631397 -0.02108 0.00275" size="0.00095 0.0003" mass="0.0" rgba="0.070588235 0.082352941 0.098039216 1" zaxis="0 1 0" contype="0" conaffinity="0" group="2" />
+              <geom type="cylinder" pos="0.0047631397 -0.02108 -0.00275" size="0.00095 0.0003" mass="0.0" rgba="0.070588235 0.082352941 0.098039216 1" zaxis="0 1 0" contype="0" conaffinity="0" group="2" />
+              <geom type="cylinder" pos="6.7355574e-19 -0.02108 -0.0055" size="0.00095 0.0003" mass="0.0" rgba="0.070588235 0.082352941 0.098039216 1" zaxis="0 1 0" contype="0" conaffinity="0" group="2" />
+              <geom type="cylinder" pos="-0.0047631397 -0.02108 -0.00275" size="0.00095 0.0003" mass="0.0" rgba="0.070588235 0.082352941 0.098039216 1" zaxis="0 1 0" contype="0" conaffinity="0" group="2" />
+              <geom type="cylinder" pos="-0.0047631397 -0.02108 0.00275" size="0.00095 0.0003" mass="0.0" rgba="0.070588235 0.082352941 0.098039216 1" zaxis="0 1 0" contype="0" conaffinity="0" group="2" />
+              <geom type="box" pos="0 0 -0.016" size="0.0135 0.014 0.0045" mass="0.008" rgba="0.30588235 0.38823529 0.34117647 1" />
+              <body name="RFoot" pos="0 0 -0.03">
+                <joint name="RFoot" axis="1 0 0" range="-28 28" />
+                <geom type="box" pos="0 0 0" size="0.013 0.012 0.012" mass="0.032" rgba="0.20392157 0.21960784 0.23137255 1" />
+                <geom type="cylinder" pos="0.014 0 0" size="0.01 0.0015" mass="0.0" rgba="0.14117647 0.14901961 0.15294118 1" zaxis="1 0 0" contype="0" conaffinity="0" group="2" />
+                <geom type="cylinder" pos="0.016 0 0" size="0.0078 0.001" mass="0.0" rgba="0.34117647 0.34901961 0.32941176 1" zaxis="1 0 0" contype="0" conaffinity="0" group="2" />
+                <geom type="cylinder" pos="0.01735 0 0" size="0.00325 0.0005" mass="0.0" rgba="0.14117647 0.14901961 0.15294118 1" zaxis="1 0 0" contype="0" conaffinity="0" group="2" />
+                <geom type="cylinder" pos="0.01708 0 0.0055" size="0.00095 0.0003" mass="0.0" rgba="0.070588235 0.082352941 0.098039216 1" zaxis="1 0 0" contype="0" conaffinity="0" group="2" />
+                <geom type="cylinder" pos="0.01708 0.0047631397 0.00275" size="0.00095 0.0003" mass="0.0" rgba="0.070588235 0.082352941 0.098039216 1" zaxis="1 0 0" contype="0" conaffinity="0" group="2" />
+                <geom type="cylinder" pos="0.01708 0.0047631397 -0.00275" size="0.00095 0.0003" mass="0.0" rgba="0.070588235 0.082352941 0.098039216 1" zaxis="1 0 0" contype="0" conaffinity="0" group="2" />
+                <geom type="cylinder" pos="0.01708 6.7355574e-19 -0.0055" size="0.00095 0.0003" mass="0.0" rgba="0.070588235 0.082352941 0.098039216 1" zaxis="1 0 0" contype="0" conaffinity="0" group="2" />
+                <geom type="cylinder" pos="0.01708 -0.0047631397 -0.00275" size="0.00095 0.0003" mass="0.0" rgba="0.070588235 0.082352941 0.098039216 1" zaxis="1 0 0" contype="0" conaffinity="0" group="2" />
+                <geom type="cylinder" pos="0.01708 -0.0047631397 0.00275" size="0.00095 0.0003" mass="0.0" rgba="0.070588235 0.082352941 0.098039216 1" zaxis="1 0 0" contype="0" conaffinity="0" group="2" />
+                <geom type="box" pos="0.006 0 -0.014" size="0.042 0.026 0.005" mass="0.032" rgba="0.30588235 0.38823529 0.34117647 1" />
+                <geom type="box" pos="0.006 0 -0.0205" size="0.048 0.029 0.0015" mass="0.011" rgba="0.14117647 0.14901961 0.15294118 1" name="Rsole" />
+                <geom type="box" pos="0.036 0 -0.011" size="0.012 0.028 0.0055" mass="0.0" rgba="0.83529412 0.8 0.6745098 1" contype="0" conaffinity="0" group="2" />
+                <geom type="box" pos="0 -0.014 -0.005" size="0.018 0.0025 0.014" mass="0.0" rgba="0.30588235 0.38823529 0.34117647 1" contype="0" conaffinity="0" group="2" />
+                <geom type="box" pos="0 0.014 -0.005" size="0.018 0.0025 0.014" mass="0.0" rgba="0.30588235 0.38823529 0.34117647 1" contype="0" conaffinity="0" group="2" />
+              </body>
+            </body>
+          </body>
+          <geom type="box" pos="0 0 -0.002" size="0.013 0.013 0.014" mass="0.034" rgba="0.20392157 0.21960784 0.23137255 1" />
+          <geom type="cylinder" pos="0 -0.015 0" size="0.01 0.0015" mass="0.0" rgba="0.14117647 0.14901961 0.15294118 1" zaxis="0 1 0" contype="0" conaffinity="0" group="2" />
+          <geom type="cylinder" pos="0 -0.017 0" size="0.0078 0.001" mass="0.0" rgba="0.34117647 0.34901961 0.32941176 1" zaxis="0 1 0" contype="0" conaffinity="0" group="2" />
+          <geom type="cylinder" pos="0 -0.01835 0" size="0.00325 0.0005" mass="0.0" rgba="0.14117647 0.14901961 0.15294118 1" zaxis="0 1 0" contype="0" conaffinity="0" group="2" />
+          <geom type="cylinder" pos="0 -0.01808 0.0055" size="0.00095 0.0003" mass="0.0" rgba="0.070588235 0.082352941 0.098039216 1" zaxis="0 1 0" contype="0" conaffinity="0" group="2" />
+          <geom type="cylinder" pos="0.0047631397 -0.01808 0.00275" size="0.00095 0.0003" mass="0.0" rgba="0.070588235 0.082352941 0.098039216 1" zaxis="0 1 0" contype="0" conaffinity="0" group="2" />
+          <geom type="cylinder" pos="0.0047631397 -0.01808 -0.00275" size="0.00095 0.0003" mass="0.0" rgba="0.070588235 0.082352941 0.098039216 1" zaxis="0 1 0" contype="0" conaffinity="0" group="2" />
+          <geom type="cylinder" pos="6.7355574e-19 -0.01808 -0.0055" size="0.00095 0.0003" mass="0.0" rgba="0.070588235 0.082352941 0.098039216 1" zaxis="0 1 0" contype="0" conaffinity="0" group="2" />
+          <geom type="cylinder" pos="-0.0047631397 -0.01808 -0.00275" size="0.00095 0.0003" mass="0.0" rgba="0.070588235 0.082352941 0.098039216 1" zaxis="0 1 0" contype="0" conaffinity="0" group="2" />
+          <geom type="cylinder" pos="-0.0047631397 -0.01808 0.00275" size="0.00095 0.0003" mass="0.0" rgba="0.070588235 0.082352941 0.098039216 1" zaxis="0 1 0" contype="0" conaffinity="0" group="2" />
+          <geom type="box" pos="0 0 -0.037" size="0.013 0.0145 0.022" mass="0.021" rgba="0.30588235 0.38823529 0.34117647 1" />
+          <geom type="box" pos="0 -0.015 -0.038" size="0.0125 0.002 0.0255" mass="0.0" rgba="0.83529412 0.8 0.6745098 1" contype="0" conaffinity="0" group="2" />
+          <geom type="box" pos="0 -0.017 -0.038" size="0.006 0.00075 0.0165" mass="0.0" rgba="0.30588235 0.38823529 0.34117647 1" contype="0" conaffinity="0" group="2" />
+          <geom type="box" pos="0 -0.016 -0.066" size="0.0105 0.002 0.0085" mass="0.0" rgba="0.83529412 0.8 0.6745098 1" contype="0" conaffinity="0" group="2" />
+          <geom type="box" pos="0 0.015 -0.038" size="0.0125 0.002 0.0255" mass="0.0" rgba="0.83529412 0.8 0.6745098 1" contype="0" conaffinity="0" group="2" />
+          <geom type="box" pos="0 0.017 -0.038" size="0.006 0.00075 0.0165" mass="0.0" rgba="0.30588235 0.38823529 0.34117647 1" contype="0" conaffinity="0" group="2" />
+          <geom type="box" pos="0 0.016 -0.066" size="0.0105 0.002 0.0085" mass="0.0" rgba="0.83529412 0.8 0.6745098 1" contype="0" conaffinity="0" group="2" />
+          <geom type="box" pos="0.013 0 -0.037" size="0.0006 0.007 0.0155" mass="0.0" rgba="0.20392157 0.21960784 0.23137255 1" contype="0" conaffinity="0" group="2" />
+          <geom type="box" pos="0.014 -0.009 -0.037" size="0.0015 0.002 0.0205" mass="0.0" rgba="0.30588235 0.38823529 0.34117647 1" contype="0" conaffinity="0" group="2" />
+          <geom type="box" pos="0.014 0.009 -0.037" size="0.0015 0.002 0.0205" mass="0.0" rgba="0.30588235 0.38823529 0.34117647 1" contype="0" conaffinity="0" group="2" />
+        </body>
+      </body>
+    </body>
+  </worldbody>
+  <actuator>
+    <position name="LHipRoll" joint="LHipRoll" kp="25" kv=".36" forcerange="-.55 .55" />
+    <position name="LHipPitch" joint="LHipPitch" kp="25" kv=".36" forcerange="-.55 .55" />
+    <position name="LKnee" joint="LKnee" kp="25" kv=".36" forcerange="-.55 .55" />
+    <position name="LAnklePitch" joint="LAnklePitch" kp="25" kv=".36" forcerange="-.55 .55" />
+    <position name="LFoot" joint="LFoot" kp="25" kv=".36" forcerange="-.55 .55" />
+    <position name="RHipRoll" joint="RHipRoll" kp="25" kv=".36" forcerange="-.55 .55" />
+    <position name="RHipPitch" joint="RHipPitch" kp="25" kv=".36" forcerange="-.55 .55" />
+    <position name="RKnee" joint="RKnee" kp="25" kv=".36" forcerange="-.55 .55" />
+    <position name="RAnklePitch" joint="RAnklePitch" kp="25" kv=".36" forcerange="-.55 .55" />
+    <position name="RFoot" joint="RFoot" kp="25" kv=".36" forcerange="-.55 .55" />
+  </actuator>
+</mujoco>

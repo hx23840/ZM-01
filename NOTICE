@@ -1,0 +1,9 @@
+ZM-01 — hx23840 / Peter
+Software, documentation and experiment logs (except hardware design
+materials) are available under Apache-2.0. See LICENSE.
+For the CAD and mechanical design see hardware/NOTICE and hardware/LICENSE.
+
+The older steering experiment uses the original simplified ZM-01
+primitive-based stance model. No third-party robot meshes, control
+policies, CAD downloads, music or social-media assets are distributed.
+Component names identify fit candidates. No endorsement is implied.

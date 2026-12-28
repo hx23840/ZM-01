@@ -1,0 +1,51 @@
+# ZM-01 · Open desktop humanoid
+
+I'm building a desktop robot with AI, starting with the part that touches the ground. My goal is a robot that can take steps, roll across a workbench and launch a small, independent drone. I want to share the drawings, tests and failed prints along the way.
+
+**Day 2 · D03 Rev A** is a single guided wheel-foot bench rig. Its motor drives the rear wheel. A hand screw changes the contact surface. The assembly is unprinted and untested in hardware. Walking, powered mode switching, autonomous balance and flight are future work.
+
+[中文装配说明](docs/assembly-zh.md) · [Assembly notes](docs/assembly.md) · [Parts list](hardware/BOM.csv) · [Test log](docs/checks.txt)
+
+![Exploded drawing with the two contact states](hardware/exploded.png)
+
+## Start on the bench
+
+1. Print the [fit coupon](hardware/print/00_coupon.stl) first. Check the actual 625 bearings and 3 mm D shaft. The three pairs of holes are ordered from tight to loose starting at the corner mark.
+2. Inspect the [standing](hardware/standing.step) and [rolling](hardware/rolling.step) assemblies in Fusion. Both use the same deck coordinate system. Screw heads, springs, ties and motor are simplified envelopes. The spring envelopes appear as teal tubes.
+3. Check the [rigid parts plate](hardware/rigid-plate.stl) in a slicer. It contains 14 separate solids. Print the [elastic tire](hardware/print/06_tread.stl) separately. [Individual parts](hardware/print/) and [STEP solids](hardware/step/) are also available.
+4. Constrain roll and pitch with an external guide before testing. The two wheels lie on one line. The single foot cannot balance on them unaided. Start unpowered. Record the [measurements](docs/measurements.csv).
+
+## Two separate experiments
+
+| Study | Method | What I learned |
+|---|---|---|
+| [D01 steering](steering/) | Two feet in a free-base MuJoCo model, identical wheel commands and fixed inertia | Changing all four contacts from cylinders to spheres changed simulated heading from 1.33° to 24.92°. A spherical contact still rotates around an axle. |
+| [D03 translation](sim/D03.xml) | One guided foot, 0.70 kg assumed total mass, ideal actuators | About 129.44 mm forward during one run. Both wheel and pad clearance exceed 2 mm during their respective steady phases. |
+
+![Steering contact sensitivity](steering/turn.png)
+
+These results describe different geometries. The 80 mm deck is wider than the original 66 mm track. Mounting two Rev A feet requires a wider fixture or narrower decks. The steering results cannot validate the new foot.
+
+## Reproduce
+
+Use Python 3.12 from a clean checkout. The scripts write generated files inside their respective folders. The two environments can be separate.
+
+```sh
+python3 -m venv .venv
+.venv/bin/python -m pip install -r requirements.txt
+.venv/bin/python steering/compare.py
+.venv/bin/python sim/run.py
+
+python3 -m venv .venv-cad
+.venv-cad/bin/python -m pip install -r requirements-cad.txt
+.venv-cad/bin/python hardware/design.py
+.venv-cad/bin/python tests/plate.py
+.venv-cad/bin/python tests/clearance.py
+.venv-cad/bin/python tests/illustrate.py
+```
+
+The CAD generator overwrites STEP and STL files. Keep local changes in source control. The drawing script accepts a bold TrueType path in FONT. Share issues with the revision, print settings, measured fits and a photo if possible.
+
+## Licenses
+
+[Apache-2.0](LICENSE) for software, documentation and experimental data. [CERN-OHL-W-2.0](hardware/LICENSE) for the open hardware design. Read the [hardware notice](hardware/NOTICE) for scope and source location.

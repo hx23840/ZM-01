@@ -1,0 +1,9 @@
+D03 Rev A / digital checks only / 2026-12-28
+Initial intersections []
+standing 50 valid solids
+rolling 50 valid solids
+CAD interference: 13 lift poses, 24 fork angles, 0 positive-volume pair overlaps above 0.0001 mm^3.
+Swept fork radius bound 17.33 mm; min rail gap bound 1.67 mm.
+step 0.0005 mass 0.7 travel mm 129.4362 wheel gap mm 2.8684 pad gap mm 2.9838 min rear/front N [4.4987 2.3683] peak lift N 10.5968
+step 0.00025 mass 0.7 travel mm 129.4362 wheel gap mm 2.8684 pad gap mm 2.9838 min rear/front N [4.4987 2.3683] peak lift N 9.958
+14 solids [172.5 167.   24. ] mm

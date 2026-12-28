@@ -1,0 +1,28 @@
+ID,Part / 名称,Qty,Specification / 规格,Procurement / 选型及检查
+00,Fit coupon 试配片,1,PETG,Print first / 先打此件
+01,Deck 顶板,1,PETG 112×80×7 mm,Print
+02,Sliding sole 升降底架,1,PETG 104×78×8 mm,Print
+03,Saddle 电机座,1,PETG 16×24×14 mm,Print
+04,Caster fork 前叉,1,PETG 19×19×24 mm,Print
+05,Hub 后轮毂,1,PETG 20×7 mm D bore,Print after fitting 00
+06,Tire 弹性胎,1,TPU 95A 23.7×19.6×7 mm free,Measure assembled OD and grip
+07,Guide stop 导柱限位套,4,PETG OD9 ID4.6 L12.8 mm,Print as matched set
+08,Jack stop 调节限位套,1,PETG OD12 ID6.5 L6 mm,Print
+09,Short bush 短隔套,3,OD8 ID5.3 L2 mm,Two axle + one pivot lower / print or POM
+10,Long bush 长隔套,1,OD8 ID5.3 L3 mm,Pivot upper / print or POM
+M1,Gearmotor 后轮减速电机,1,Pololu 2367 MP 6 V 100.37:1 3 mm D shaft,https://www.pololu.com/product/2367/specs
+M2,Driver 电机驱动板,1,DRV8833 carrier Pololu 2130 off-board,https://www.pololu.com/product/2130/specs
+M3,Motor ties 尼龙扎带,2,2.5 mm wide ≤1 mm thick length ≥120 mm,Trim tails and keep latches above deck
+B1,Bearing 前轮及回转轴承,2,625ZZ 5×16×5 mm,Check inner race and shoulder contact
+F1,Guide screws 导柱,4,M4×55 full thread ISO 4762 head Ø7×4 mm,Check thread reaches face of sole nut
+F2,Retaining nut 底架固定螺母,4,M4 AF7 thickness 3.2 mm,Use 3.2 mm version
+F3,Guide washer 弹簧垫片,4,M4 OD9 ID4.3 thickness 0.8 mm,Flat washer
+F4,Guide locknut 导柱防松螺母,4,M4 AF7 H5 mm,Check nylon engagement
+F5,Compression spring 回位弹簧,4,OD8 ID≥6.8 free length 23 mm closed height <14 mm,Match four springs target rate 0.15 to 0.30 N/mm subject to measurement
+F6,Jack screw 中心顶丝,1,M6×35 pitch 1.0 socket head Ø10×6 mm,Flat tip / hand adjustment
+F7,Jack nut 顶丝螺母,1,M6 AF10 H5 mm,Verify hex pocket fit
+F8,Kingpin and axle 转轴和轮轴,2,M5×25 ISO 7380-1 button head Ø9.5×2.75 mm,Measure shank fit in 5 mm bore
+F9,Axle locknuts 前叉防松螺母,2,M5 AF8 H5 mm,Do not preload outer race
+P1,Grip pad 防滑条,2,100×10×2 mm including adhesive,Removable rubber or silicone strip
+P2,Test fixture 台架约束,1,External anti-tip guide with free vertical motion,User fixture / 4 holes on 24×30 pattern
+P3,Test equipment 外接设备,1,Current-limited supply + logic controller + displacement gauge,Existing bench equipment

@@ -1,0 +1,25 @@
+# D03 Rev A · Bench assembly
+
+This guided test article has no ankle interface or automatic lift. A central M6 screw presses a common sole down. Four springs return it when the screw retracts. Both wheel contacts are on a single line. Restrain the fixture against tipping and leave it free to move vertically and along X. Establish fit without power or added ballast.
+
+## Fit first
+
+Use the [BOM](../hardware/BOM.csv) for quantities. Print 00 at 1:1 in millimetres. With the small marker hole at bottom left, the three bearing bores measure 16.05, 16.15 and 16.25 mm in CAD. The matching D bores use 0.025, 0.075 and 0.125 mm radial allowance on a nominal 3 mm shaft with a 2.5 mm flat-to-back dimension. The default is the middle column. Measure the actual shaft and bearings. Adjust seat and D_allowance in [geometry.json](../hardware/geometry.json) as needed and rebuild the CAD, plate and checks. The motor housing is a 26 mm envelope. Wiring, zip tie heads and thread details are omitted.
+
+The rigid plate groups 01–05 once each, four 07 stops, one 08 limit, three 09 short bushes and one 10 long bush. Starting settings for PETG on an X1C are a 0.4 mm nozzle, 0.2 mm layers, four walls and 35% infill. Check horizontal holes and bridges in the slicer. Inspect the small spacers for first-layer spread. TPU 95A tire 06 prints separately at 23.7 mm OD and 19.6 mm ID. The assembly assumes it stretches onto the 20 mm hub to reach 24 mm OD. Measure grip and diameter before a powered test. There is no positive axial retention. Stop if the hub or tire walks off.
+
+## Assembly order
+
+1. Seat the M6 nut in the underside of deck 01. Slip limit 08 under the head of the M6×35 screw and start it from above. Back it off to leave space for the carriage. The four 3.5 mm fixture holes span a 24 × 30 mm rectangle. Keep the screw accessible.
+2. Fit a 625ZZ in the bottom recess. Before installing the front roller, pass an M5×25 button head up from inside fork 04 through the crown, a 2 mm bush, bearing inner race, 3 mm bush and locknut. The crown includes 11.4 mm diameter head relief. Check free swivel.
+3. Put the other 625ZZ between the fork arms with one 2 mm bush on either side. Use the second M5×25 and locknut. Check that the spacers bear on inner races only. The exposed outer race rolls on the test surface. The straight-ahead axle trails the kingpin by 3 mm.
+4. Place saddle 03 groove down over the gearmotor, 10 mm across X and 12 mm high. Aim the shaft toward +Y. Secure both with two ties through the paired slots, latches on top, away from leads. Confirm axial retention. Stretch 06 onto hub 05 and fit it to the shaft, relief facing the motor. Check the boss, shaft fit and tire runout.
+5. Insert four fully threaded M4×55 screws up through the underside of sole 02. Secure each with a 3.2 mm thick M4 nut. Slide on four 07 stops and pass the screws through the deck. Fit matched compression springs, flat washers and locknuts above the deck. Teal sleeves in CAD are spring envelopes. Set the spring lengths to 15 mm with pads down and verify 21 mm with pads up. Match all four corners and check for binding.
+6. Add the two grip strips, 2 mm thick including adhesive. With the assembly held in the guide, turn the center screw clockwise until 08 just seats. The pads project 3 mm below the wheels. Back off approximately six turns until the four stops contact the underside. The pads should now clear the ground by 3 mm. Do not force the plastic stops.
+7. Check full caster swivel and push the guided unloaded rig by hand. Record actual clearances, contact forces, return and guide binding over ten manual cycles in [measurements.csv](measurements.csv). Check caster breakaway at a known lever arm. Inspect the jack contact surface for indentation.
+
+## Engineering limits
+
+[Pololu 2367](https://www.pololu.com/product/2367/specs) and [2130](https://www.pololu.com/product/2130/specs) are candidate parts. A 24 mm wheel needs about 79.6 rpm at 100 mm/s. The motor has no encoder. Speed under load and thermal limits are unverified. At an assumed 0.70 kg total mass the guided simulation puts about 4.50 N on the rear wheel, near the high end of the [manufacturer's rough shaft-load estimate](https://www.pololu.com/product/2367/faqs). This is not a payload rating. Use no added load for the initial fit check. Add outboard support or establish an allowable shaft load before heavier, impact or endurance tests. Stop if parts loosen, bind, heat up or deflect.
+
+The STEP models and images omit tie heads and wiring. The CAD check samples lift at 0.5 mm increments with the fork straight, then yaw at 15° increments with pads up, and bounds the fork footprint against the rails. This does not establish strength, print tolerances or friction. The [MJCF](../sim/D03.xml) represents nominal contact geometry and an external two-axis guide. The ideal lift servo replaces screw and spring mechanics. Actuator force is not a screw torque or motor sizing result. The external guide, control electronics and firmware remain separate work.

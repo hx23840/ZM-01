@@ -1,0 +1,8 @@
+__pycache__/
+.DS_Store
+*.log
+.env*
+.venv/
+.work/
+steering/auto_*.csv
+steering/fixed_*.csv

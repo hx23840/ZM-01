@@ -1,0 +1,10 @@
+ZM-01 D03 Rev A • hx23840 • 2026
+SPDX-License-Identifier: CERN-OHL-W-2.0
+Source location https://github.com/hx23840/ZM-01/tree/main/hardware
+
+The hardware design (including its parametric dimensions and design
+information embodied in design.py), CAD, mesh files, bill of materials
+and drawings are distributed under CERN-OHL-W-2.0. The program code
+itself is also available under Apache-2.0. See LICENSE in this folder.
+This notice covers the project's own contributions. It does not license
+third-party parts, catalog drawings or trademarks.
