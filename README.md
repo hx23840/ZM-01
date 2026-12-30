@@ -2,6 +2,12 @@
 
 I'm building a desktop robot with AI, starting with the part that touches the ground. My goal is a robot that can take steps, roll across a workbench and launch a small, independent drone. I want to share the drawings, tests and failed prints along the way.
 
+## Day 4 · W10 steering, mirrored pushes and continuous ramps
+
+[English report](experiments/W10/README.md) · [中文报告](experiments/W10/README.zh.md) · [127 trials](experiments/W10/results/summary.csv) · [Mirror pairs](experiments/W10/results/mirror.csv) · [Reproduce](experiments/W10/RUN.md)
+
+In MuJoCo, double-ridge drift fell from 46.33 to 2.73 mm. Both sides recovered in 16 mirrored 3 N lateral push pairs. All 12 continuous courses were walked, with two tracking failures. The 5 N outward pushes failed. Hardware validation is pending.
+
 ## Day 4 · W09 adaptive walking and push recovery
 
 [English report](experiments/W09/README.md) · [中文报告](experiments/W09/README.zh.md) · [97 trials](experiments/W09/results/summary.csv) · [Reproduce](experiments/W09/RUN.md)

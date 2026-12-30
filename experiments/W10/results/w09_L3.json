@@ -1,0 +1,308 @@
+{
+ "settings": {
+  "name": "w09_L3",
+  "arm": 8,
+  "bouts": [
+   6
+  ],
+  "pulse": [
+   "Swing",
+   2,
+   260,
+   0,
+   3,
+   80
+  ],
+  "group": "baseline",
+  "trace": true,
+  "old": true
+ },
+ "kg": 2.7686502735609593,
+ "stood": true,
+ "valid": 6,
+ "steps": [
+  {
+   "leg": "L",
+   "air_ms": 405,
+   "clearance_mm": 9.93,
+   "advance_mm": 30.437,
+   "slip_mm": 0.142,
+   "t": 2.68,
+   "ok": true
+  },
+  {
+   "leg": "R",
+   "air_ms": 380,
+   "clearance_mm": 9.799,
+   "advance_mm": 62.414,
+   "slip_mm": 0.152,
+   "t": 4.46,
+   "ok": true
+  },
+  {
+   "leg": "L",
+   "air_ms": 340,
+   "clearance_mm": 8.127,
+   "advance_mm": 60.101,
+   "slip_mm": 0.966,
+   "t": 6.24,
+   "ok": true
+  },
+  {
+   "leg": "R",
+   "air_ms": 380,
+   "clearance_mm": 9.347,
+   "advance_mm": 58.226,
+   "slip_mm": 0.161,
+   "t": 8.305,
+   "ok": true
+  },
+  {
+   "leg": "L",
+   "air_ms": 385,
+   "clearance_mm": 9.699,
+   "advance_mm": 54.68,
+   "slip_mm": 0.156,
+   "t": 10.195,
+   "ok": true
+  },
+  {
+   "leg": "R",
+   "air_ms": 385,
+   "clearance_mm": 9.614,
+   "advance_mm": 54.541,
+   "slip_mm": 0.159,
+   "t": 12.085,
+   "ok": true
+  }
+ ],
+ "stops": [
+  {
+   "request_ms": 11815,
+   "steps": 6,
+   "x_mm": 158.855,
+   "drift_mm": 0.042937,
+   "min_N": 13.0914,
+   "ok": true
+  }
+ ],
+ "x_mm": 158.855,
+ "fault": "",
+ "tilt_deg": 3.076,
+ "time_ms": 14815,
+ "invalid": 0,
+ "collision": null,
+ "peak_Nm": 1.27204,
+ "peak_axis": "R_hip_roll",
+ "limit_ms": 0,
+ "ridge_contact": false,
+ "ok": true,
+ "clean": true,
+ "torque": [
+  1.263075,
+  0.637994,
+  1.068068,
+  0.834032,
+  0.773837,
+  1.272042,
+  0.396466,
+  1.052193,
+  0.616377,
+  0.806737,
+  0.214179,
+  0.020843,
+  0.214654,
+  0.023706,
+  0.029181
+ ],
+ "rms": [
+  0.520587,
+  0.131387,
+  0.420117,
+  0.181829,
+  0.269707,
+  0.522894,
+  0.127073,
+  0.409842,
+  0.19698,
+  0.280526,
+  0.031834,
+  0.011131,
+  0.032132,
+  0.010748,
+  0.001677
+ ],
+ "max_rad_s": [
+  0.53646,
+  1.3174,
+  1.62974,
+  1.332,
+  0.5809,
+  0.54121,
+  1.31304,
+  1.62954,
+  1.3321,
+  0.54988,
+  0.68585,
+  0.00779,
+  0.68596,
+  0.01086,
+  0.02051
+ ],
+ "axis_ms": [
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "modes": [
+  {
+   "ms": 6525,
+   "step": 3,
+   "short": false,
+   "touch_ms": 675,
+   "settle_ms": 285,
+   "roll": 0.36595,
+   "pitch": 0.28892,
+   "alert": true,
+   "quiet": 0,
+   "to": "short"
+  }
+ ],
+ "history": [
+  {
+   "ms": 2780,
+   "step": 1,
+   "short": false,
+   "touch_ms": 700,
+   "settle_ms": 100,
+   "roll": 0.25809,
+   "pitch": 0.17474,
+   "alert": false,
+   "quiet": 1
+  },
+  {
+   "ms": 4560,
+   "step": 2,
+   "short": false,
+   "touch_ms": 715,
+   "settle_ms": 100,
+   "roll": 0.22524,
+   "pitch": 0.15301,
+   "alert": false,
+   "quiet": 2
+  },
+  {
+   "ms": 6525,
+   "step": 3,
+   "short": false,
+   "touch_ms": 675,
+   "settle_ms": 285,
+   "roll": 0.36595,
+   "pitch": 0.28892,
+   "alert": true,
+   "quiet": 0
+  },
+  {
+   "ms": 8415,
+   "step": 4,
+   "short": true,
+   "touch_ms": 710,
+   "settle_ms": 110,
+   "roll": 0.23982,
+   "pitch": 0.21815,
+   "alert": true,
+   "quiet": 0
+  },
+  {
+   "ms": 10305,
+   "step": 5,
+   "short": true,
+   "touch_ms": 715,
+   "settle_ms": 110,
+   "roll": 0.23532,
+   "pitch": 0.13568,
+   "alert": false,
+   "quiet": 1
+  },
+  {
+   "ms": 12195,
+   "step": 6,
+   "short": true,
+   "touch_ms": 710,
+   "settle_ms": 110,
+   "roll": 0.23699,
+   "pitch": 0.13961,
+   "alert": false,
+   "quiet": 2
+  }
+ ],
+ "landings": [
+  [
+   2685,
+   1,
+   0.0201,
+   -3.249,
+   14.695
+  ],
+  [
+   4465,
+   2,
+   0.2772,
+   -2.761,
+   28.73
+  ],
+  [
+   6245,
+   3,
+   -0.1085,
+   -4.177,
+   56.659
+  ],
+  [
+   8310,
+   4,
+   1.6504,
+   -0.049,
+   87.848
+  ],
+  [
+   10200,
+   5,
+   1.3003,
+   -0.203,
+   118.812
+  ],
+  [
+   12090,
+   6,
+   1.6184,
+   1.453,
+   144.451
+  ]
+ ],
+ "contacts": [],
+ "y_mm": 1.99,
+ "yaw_deg": 1.4133,
+ "peak_yaw_deg": 1.7352,
+ "max_mid_mm": 4.177,
+ "slip_mm": 0.966,
+ "relief_mm": 0.0,
+ "top_mm": 0.0,
+ "start_ms": 5720,
+ "force_ms": 80,
+ "recovery_ms": 1025,
+ "walk_ok": true,
+ "pass": true
+}
