@@ -2,6 +2,12 @@
 
 I'm building a desktop robot with AI, starting with the part that touches the ground. My goal is a robot that can take steps, roll across a workbench and launch a small, independent drone. I want to share the drawings, tests and failed prints along the way.
 
+## Day 4 · W11 push recovery, heading control and calibration
+
+[English report](experiments/W11/README.md) · [中文报告](experiments/W11/README.zh.md) · [Trials](experiments/W11/results/summary.csv) · [Reproduce](experiments/W11/RUN.md)
+
+In MuJoCo, ZM-01 recovered in all 28 nominal 5 N tests and met tracking limits on 12 continuous courses. The report includes failed controls, measured gyro noise from another device and simulated servo variation. Hardware testing is pending.
+
 ## Day 4 · W10 steering, mirrored pushes and continuous ramps
 
 [English report](experiments/W10/README.md) · [中文报告](experiments/W10/README.zh.md) · [127 trials](experiments/W10/results/summary.csv) · [Mirror pairs](experiments/W10/results/mirror.csv) · [Reproduce](experiments/W10/RUN.md)
