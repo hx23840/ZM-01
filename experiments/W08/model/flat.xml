@@ -1,0 +1,133 @@
+<mujoco model="ZM-01 • W08">
+  <compiler angle="degree" inertiafromgeom="false" autolimits="true" />
+  <option timestep=".001" integrator="implicitfast" cone="elliptic" gravity="0 0 -9.81" />
+  <default>
+    <joint damping=".07" armature=".003" />
+    <geom friction="0.8 .002 .0001" solref=".006 1" contype="1" conaffinity="3" group="3" />
+  </default>
+  <asset />
+  <worldbody>
+    <geom name="floor" type="plane" size="0 0 .1" contype="2" conaffinity="1" group="0" />
+    <body name="base" pos="0 0 .32">
+      <freejoint />
+      <site name="imu" size=".001" rgba="0 0 0 0" />
+      <body name="L_hip_roll" pos="0 0.033 0">
+        <joint name="L_hip_roll" axis="1 0 0" range="-18 18" />
+        <body name="L_hip_pitch" pos="0 0 -0.038">
+          <joint name="L_hip_pitch" axis="0 1 0" range="-60 20" />
+          <body name="L_knee" pos="0 0 -0.1">
+            <joint name="L_knee" axis="0 1 0" range="0 90" />
+            <body name="L_ankle_pitch" pos="0 0 -0.1">
+              <joint name="L_ankle_pitch" axis="0 1 0" range="-38 28" />
+              <body name="L_ankle_roll" pos="0 0 -0.038">
+                <joint name="L_ankle_roll" axis="1 0 0" range="-15 15" />
+                <inertial mass="0.17385138420089333" pos="0.0081252747936 -2.5366493458e-05 -0.031682749775" fullinertia="0.0001051359937 0.00020446842364 0.00015743319317 -1.3726246184e-07 1.932913951e-05 7.3570926509e-08" />
+                <geom type="box" name="L_sole" pos="0.016 0 -0.06" size="0.056 0.028 0.004" rgba=".12 .6 .63 .7" />
+                <geom type="box" name="L_shoe" pos="0.016 0 -0.042" size="0.056 0.0275 0.014" rgba=".12 .6 .63 .7" />
+                <geom type="box" name="L_toe" pos="0.046 0 -0.026" size="0.023 0.0245 0.004" rgba=".12 .6 .63 .7" />
+                <site name="L" type="box" size=".057 .029 .005" pos=".016 0 -.064" rgba="0 0 0 0" />
+              </body>
+              <inertial mass="0.04098954280985179" pos="0.00049852702402 0.0004933267893 -0.0190928624" fullinertia="1.728663189e-05 1.7293007769e-05 1.6426202696e-05 1.0080834374e-08 4.1679593654e-07 -4.1832805375e-07" />
+              <geom type="box" name="L_yoke" pos="0 0 -0.019" size="0.0225 0.0225 0.0105" rgba=".12 .6 .63 .7" />
+            </body>
+            <inertial mass="0.14419816187183668" pos="-5.4650884973e-05 -0.00014381258097 -0.066140509868" fullinertia="0.00014888624795 0.00013560128181 4.1759718002e-05 1.9046378279e-08 1.4609097877e-07 -3.3670330401e-06" />
+            <geom type="box" name="L_shin" pos="0 0 -0.051" size="0.024 0.026 0.026" rgba=".12 .6 .63 .7" />
+            <geom type="box" name="L_ankle_motor" pos="0 0 -0.0875" size="0.0125 0.019 0.022615" rgba=".12 .6 .63 .7" />
+          </body>
+          <inertial mass="0.20166582984714204" pos="-4.0576695083e-05 -0.00041606999182 -0.050142093838" fullinertia="0.00027408382539 0.00026778423881 4.3445533215e-05 1.0397215529e-08 9.1893585097e-08 7.4446662267e-08" />
+          <geom type="box" name="L_thigh" pos="0 0 -0.051" size="0.024 0.026 0.0275" rgba=".12 .6 .63 .7" />
+          <geom type="box" name="L_knee_motor" pos="0 0 -0.0875" size="0.0125 0.019 0.022615" rgba=".12 .6 .63 .7" />
+        </body>
+        <inertial mass="0.1027700932161718" pos="-0.00064453162786 0.00022696778653 0.005822678719" fullinertia="5.4122206016e-05 5.0472437176e-05 2.1615038435e-05 5.7415977141e-08 8.5849452659e-08 8.8629302161e-07" />
+        <geom type="box" name="L_hip" pos="0 0 0.0125" size="0.019 0.0225 0.022615" rgba=".12 .6 .63 .7" />
+      </body>
+      <body name="R_hip_roll" pos="0 -0.033 0">
+        <joint name="R_hip_roll" axis="1 0 0" range="-18 18" />
+        <body name="R_hip_pitch" pos="0 0 -0.038">
+          <joint name="R_hip_pitch" axis="0 1 0" range="-60 20" />
+          <body name="R_knee" pos="0 0 -0.1">
+            <joint name="R_knee" axis="0 1 0" range="0 90" />
+            <body name="R_ankle_pitch" pos="0 0 -0.1">
+              <joint name="R_ankle_pitch" axis="0 1 0" range="-38 28" />
+              <body name="R_ankle_roll" pos="0 0 -0.038">
+                <joint name="R_ankle_roll" axis="1 0 0" range="-15 15" />
+                <inertial mass="0.17385138420089333" pos="0.0081252747936 -2.5366493458e-05 -0.031682749775" fullinertia="0.0001051359937 0.00020446842364 0.00015743319317 -1.3726246184e-07 1.932913951e-05 7.3570926509e-08" />
+                <geom type="box" name="R_sole" pos="0.016 0 -0.06" size="0.056 0.028 0.004" rgba=".12 .6 .63 .7" />
+                <geom type="box" name="R_shoe" pos="0.016 0 -0.042" size="0.056 0.0275 0.014" rgba=".12 .6 .63 .7" />
+                <geom type="box" name="R_toe" pos="0.046 0 -0.026" size="0.023 0.0245 0.004" rgba=".12 .6 .63 .7" />
+                <site name="R" type="box" size=".057 .029 .005" pos=".016 0 -.064" rgba="0 0 0 0" />
+              </body>
+              <inertial mass="0.04098954280985179" pos="0.00049852702402 0.0004933267893 -0.0190928624" fullinertia="1.728663189e-05 1.7293007769e-05 1.6426202696e-05 1.0080834374e-08 4.1679593654e-07 -4.1832805375e-07" />
+              <geom type="box" name="R_yoke" pos="0 0 -0.019" size="0.0225 0.0225 0.0105" rgba=".12 .6 .63 .7" />
+            </body>
+            <inertial mass="0.14419816187183668" pos="-5.4650884973e-05 -0.00014381258097 -0.066140509868" fullinertia="0.00014888624795 0.00013560128181 4.1759718002e-05 1.9046378279e-08 1.4609097877e-07 -3.3670330401e-06" />
+            <geom type="box" name="R_shin" pos="0 0 -0.051" size="0.024 0.026 0.026" rgba=".12 .6 .63 .7" />
+            <geom type="box" name="R_ankle_motor" pos="0 0 -0.0875" size="0.0125 0.019 0.022615" rgba=".12 .6 .63 .7" />
+          </body>
+          <inertial mass="0.20166582984714204" pos="-4.0576695083e-05 -0.00041606999182 -0.050142093838" fullinertia="0.00027408382539 0.00026778423881 4.3445533215e-05 1.0397215529e-08 9.1893585097e-08 7.4446662267e-08" />
+          <geom type="box" name="R_thigh" pos="0 0 -0.051" size="0.024 0.026 0.0275" rgba=".12 .6 .63 .7" />
+          <geom type="box" name="R_knee_motor" pos="0 0 -0.0875" size="0.0125 0.019 0.022615" rgba=".12 .6 .63 .7" />
+        </body>
+        <inertial mass="0.1027700932161718" pos="-0.00064453162786 0.00022696778653 0.005822678719" fullinertia="5.4122206016e-05 5.0472437176e-05 2.1615038435e-05 5.7415977141e-08 8.5849452659e-08 8.8629302161e-07" />
+        <geom type="box" name="R_hip" pos="0 0 0.0125" size="0.019 0.0225 0.022615" rgba=".12 .6 .63 .7" />
+      </body>
+      <body name="L_shoulder" pos="0 0.106 0.137">
+        <joint name="L_shoulder" axis="0 1 0" range="-50 45" />
+        <body name="L_elbow" pos="0 0 -0.09">
+          <joint name="L_elbow" axis="0 1 0" range="-85 0" />
+          <inertial mass="0.07677867554060677" pos="-0.00010497690276 0.00026265632477 -0.051627352308" fullinertia="0.00010119416009 9.378114058e-05 2.7031708175e-05 -2.1170067092e-09 2.9240285258e-08 -1.0722995002e-06" />
+          <geom type="box" name="L_forearm" pos="0 0 -0.059" size="0.022 0.025 0.065" rgba=".12 .6 .63 .7" />
+        </body>
+        <inertial mass="0.14824578562016205" pos="-2.8816337824e-05 -0.0005722186404 -0.044780432207" fullinertia="0.0001590660022 0.00015382304975 2.8668965488e-05 4.2291961176e-08 1.455370282e-07 7.3002428325e-07" />
+        <geom type="box" name="L_arm" pos="0 0 -0.044" size="0.021 0.023 0.0535" rgba=".12 .6 .63 .7" />
+      </body>
+      <body name="R_shoulder" pos="0 -0.106 0.137">
+        <joint name="R_shoulder" axis="0 1 0" range="-50 45" />
+        <body name="R_elbow" pos="0 0 -0.09">
+          <joint name="R_elbow" axis="0 1 0" range="-85 0" />
+          <inertial mass="0.07677867554060677" pos="-0.00010497690276 0.00026265632477 -0.051627352308" fullinertia="0.00010119416009 9.378114058e-05 2.7031708175e-05 -2.1170067092e-09 2.9240285258e-08 -1.0722995002e-06" />
+          <geom type="box" name="R_forearm" pos="0 0 -0.059" size="0.022 0.025 0.065" rgba=".12 .6 .63 .7" />
+        </body>
+        <inertial mass="0.14912078562016207" pos="-5.505202112e-05 -0.0007038187296 -0.044605688773" fullinertia="0.00016027851078 0.00015461540109 2.9127402538e-05 -4.4937070071e-08 2.6136294116e-07 1.3110154587e-06" />
+        <geom type="box" name="R_arm" pos="0 0 -0.044" size="0.021 0.023 0.0535" rgba=".12 .6 .63 .7" />
+      </body>
+      <body name="neck" pos="0 0 0.17">
+        <joint name="neck" axis="0 0 1" range="-45 45" />
+        <inertial mass="0.23432276839728647" pos="0.0076535507453 0.00021956774635 0.051739861295" fullinertia="0.00071683420189 0.00041971822059 0.00071742326493 6.796323773e-08 -7.3757499139e-06 -1.6207226749e-07" />
+        <geom type="box" name="head" pos="0.003 0 0.055" size="0.0475 0.086 0.046" rgba=".12 .6 .63 .7" />
+      </body>
+      <inertial mass="0.7564535589503439" pos="-0.0026980501745 1.3528470149e-06 0.098077699757" fullinertia="0.0026567454759 0.0016226118671 0.0017207231072 4.2512614987e-07 -3.0697172785e-05 -1.9487500951e-06" />
+      <geom type="box" name="pelvis" pos="0 0 0.047" size="0.031 0.0595 0.008" rgba=".12 .6 .63 .7" />
+      <geom type="box" name="skirt_-1" pos="-0.0329 0 0.031" size="0.0011 0.05 0.023" rgba=".12 .6 .63 .7" />
+      <geom type="box" name="shoulder_-1" pos="0 -0.105 0.161" size="0.017 0.028 0.006" rgba=".12 .6 .63 .7" />
+      <geom type="box" name="skirt_1" pos="0.0329 0 0.031" size="0.0011 0.05 0.023" rgba=".12 .6 .63 .7" />
+      <geom type="box" name="shoulder_1" pos="0 0.105 0.161" size="0.017 0.028 0.006" rgba=".12 .6 .63 .7" />
+      <geom type="box" name="chest" pos="0 0 0.11" size="0.043 0.075 0.045" rgba=".12 .6 .63 .7" />
+    </body>
+  </worldbody>
+  <actuator>
+    <position joint="L_hip_roll" name="L_hip_roll_drive" kp="55" kv="1.5" forcerange="-1.569064 1.569064" />
+    <position joint="L_hip_pitch" name="L_hip_pitch_drive" kp="55" kv="1.5" forcerange="-1.569064 1.569064" />
+    <position joint="L_knee" name="L_knee_drive" kp="55" kv="1.5" forcerange="-1.569064 1.569064" />
+    <position joint="L_ankle_pitch" name="L_ankle_pitch_drive" kp="55" kv="1.5" forcerange="-1.569064 1.569064" />
+    <position joint="L_ankle_roll" name="L_ankle_roll_drive" kp="55" kv="1.5" forcerange="-1.569064 1.569064" />
+    <position joint="R_hip_roll" name="R_hip_roll_drive" kp="55" kv="1.5" forcerange="-1.569064 1.569064" />
+    <position joint="R_hip_pitch" name="R_hip_pitch_drive" kp="55" kv="1.5" forcerange="-1.569064 1.569064" />
+    <position joint="R_knee" name="R_knee_drive" kp="55" kv="1.5" forcerange="-1.569064 1.569064" />
+    <position joint="R_ankle_pitch" name="R_ankle_pitch_drive" kp="55" kv="1.5" forcerange="-1.569064 1.569064" />
+    <position joint="R_ankle_roll" name="R_ankle_roll_drive" kp="55" kv="1.5" forcerange="-1.569064 1.569064" />
+    <position joint="L_shoulder" name="L_shoulder_drive" kp="55" kv="1.5" forcerange="-0.980665 0.980665" />
+    <position joint="L_elbow" name="L_elbow_drive" kp="55" kv="1.5" forcerange="-0.980665 0.980665" />
+    <position joint="R_shoulder" name="R_shoulder_drive" kp="55" kv="1.5" forcerange="-0.980665 0.980665" />
+    <position joint="R_elbow" name="R_elbow_drive" kp="55" kv="1.5" forcerange="-0.980665 0.980665" />
+    <position joint="neck" name="neck_drive" kp="55" kv="1.5" forcerange="-0.980665 0.980665" />
+  </actuator>
+  <sensor>
+    <touch site="L" name="L_load" />
+    <touch site="R" name="R_load" />
+    <gyro site="imu" />
+  </sensor>
+  <keyframe>
+    <key name="home" qpos="0 0 0.32 1 0 0 0 -0 -0.45102681174 0.90205362348 -0.45102681174 0 -0 -0.45102681174 0.90205362348 -0.45102681174 0 0.12217304764 -0.38397243544 0.12217304764 -0.38397243544 0" ctrl="-0 -0.45102681174 0.90205362348 -0.45102681174 0 -0 -0.45102681174 0.90205362348 -0.45102681174 0 0.12217304764 -0.38397243544 0.12217304764 -0.38397243544 0" />
+  </keyframe>
+</mujoco>

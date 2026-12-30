@@ -1,0 +1,309 @@
+{
+ "settings": {
+  "name": "ridge_110",
+  "gait": [
+   900,
+   780,
+   36,
+   32,
+   14
+  ],
+  "arm": 8,
+  "roll_damping": 0.05,
+  "bouts": [
+   10
+  ],
+  "mode": "ridge",
+  "ridge_x": 110
+ },
+ "kg": 2.7686502735609593,
+ "stood": true,
+ "valid": 10,
+ "steps": [
+  {
+   "leg": "L",
+   "air_ms": 395,
+   "clearance_mm": 9.907,
+   "advance_mm": 31.616,
+   "slip_mm": 0.076,
+   "t": 2.68,
+   "ok": true
+  },
+  {
+   "leg": "R",
+   "air_ms": 350,
+   "clearance_mm": 9.301,
+   "advance_mm": 63.16,
+   "slip_mm": 0.164,
+   "t": 4.465,
+   "ok": true
+  },
+  {
+   "leg": "L",
+   "air_ms": 355,
+   "clearance_mm": 9.268,
+   "advance_mm": 65.276,
+   "slip_mm": 0.116,
+   "t": 6.255,
+   "ok": true
+  },
+  {
+   "leg": "R",
+   "air_ms": 345,
+   "clearance_mm": 9.187,
+   "advance_mm": 63.858,
+   "slip_mm": 0.243,
+   "t": 8.035,
+   "ok": true
+  },
+  {
+   "leg": "L",
+   "air_ms": 400,
+   "clearance_mm": 10.076,
+   "advance_mm": 63.746,
+   "slip_mm": 0.425,
+   "t": 9.83,
+   "ok": true
+  },
+  {
+   "leg": "R",
+   "air_ms": 400,
+   "clearance_mm": 8.053,
+   "advance_mm": 64.725,
+   "slip_mm": 0.223,
+   "t": 11.56,
+   "ok": true
+  },
+  {
+   "leg": "L",
+   "air_ms": 355,
+   "clearance_mm": 9.355,
+   "advance_mm": 63.624,
+   "slip_mm": 0.086,
+   "t": 13.35,
+   "ok": true
+  },
+  {
+   "leg": "R",
+   "air_ms": 355,
+   "clearance_mm": 9.307,
+   "advance_mm": 63.332,
+   "slip_mm": 0.086,
+   "t": 15.14,
+   "ok": true
+  },
+  {
+   "leg": "L",
+   "air_ms": 355,
+   "clearance_mm": 9.34,
+   "advance_mm": 63.325,
+   "slip_mm": 0.085,
+   "t": 16.93,
+   "ok": true
+  },
+  {
+   "leg": "R",
+   "air_ms": 355,
+   "clearance_mm": 9.303,
+   "advance_mm": 63.323,
+   "slip_mm": 0.088,
+   "t": 18.72,
+   "ok": true
+  }
+ ],
+ "stops": [
+  {
+   "request_ms": 18450,
+   "steps": 10,
+   "x_mm": 299.967,
+   "drift_mm": 0.035399,
+   "min_N": 13.1952,
+   "ok": true
+  }
+ ],
+ "x_mm": 299.967,
+ "fault": "",
+ "tilt_deg": 3.947,
+ "time_ms": 21450,
+ "invalid": 0,
+ "collision": null,
+ "peak_Nm": 1.41661,
+ "peak_axis": "R_knee",
+ "limit_ms": 0,
+ "ridge_contact": true,
+ "ok": true,
+ "clean": true,
+ "torque": [
+  1.277045,
+  0.516995,
+  1.414368,
+  0.844156,
+  0.761723,
+  1.320861,
+  0.516986,
+  1.416612,
+  0.819702,
+  0.780174,
+  0.223187,
+  0.023296,
+  0.220745,
+  0.022601,
+  0.023911
+ ],
+ "rms": [
+  0.547063,
+  0.145045,
+  0.577074,
+  0.223677,
+  0.28552,
+  0.5456,
+  0.147749,
+  0.572544,
+  0.211107,
+  0.27365,
+  0.035322,
+  0.011717,
+  0.035637,
+  0.011137,
+  0.001505
+ ],
+ "max_rad_s": [
+  0.63624,
+  1.20538,
+  1.71721,
+  1.38941,
+  0.64852,
+  0.63738,
+  1.19626,
+  1.71897,
+  1.38971,
+  0.69891,
+  0.68808,
+  0.00556,
+  0.68645,
+  0.00974,
+  0.01525
+ ],
+ "axis_ms": [
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "settles": [
+  {
+   "step": 1,
+   "ms": 105,
+   "min_L": 1.886,
+   "min_R": 17.411,
+   "unloaded_ms": 0,
+   "max_roll_rate": 0.2297,
+   "last_min_N": 1.8857,
+   "last_abs_rate": 0.13385
+  },
+  {
+   "step": 2,
+   "ms": 110,
+   "min_L": 19.495,
+   "min_R": 3.702,
+   "unloaded_ms": 0,
+   "max_roll_rate": 0.2167,
+   "last_min_N": 3.8283,
+   "last_abs_rate": 0.13288
+  },
+  {
+   "step": 3,
+   "ms": 100,
+   "min_L": 2.943,
+   "min_R": 15.852,
+   "unloaded_ms": 0,
+   "max_roll_rate": 0.2067,
+   "last_min_N": 2.9434,
+   "last_abs_rate": 0.12846
+  },
+  {
+   "step": 4,
+   "ms": 115,
+   "min_L": 16.912,
+   "min_R": 2.475,
+   "unloaded_ms": 0,
+   "max_roll_rate": 0.2194,
+   "last_min_N": 2.4748,
+   "last_abs_rate": 0.12778
+  },
+  {
+   "step": 5,
+   "ms": 50,
+   "min_L": 5.951,
+   "min_R": 13.376,
+   "unloaded_ms": 0,
+   "max_roll_rate": 0.1567,
+   "last_min_N": 5.9514,
+   "last_abs_rate": 0.13824
+  },
+  {
+   "step": 6,
+   "ms": 110,
+   "min_L": 10.555,
+   "min_R": 4.531,
+   "unloaded_ms": 0,
+   "max_roll_rate": 0.1979,
+   "last_min_N": 4.5307,
+   "last_abs_rate": 0.13011
+  },
+  {
+   "step": 7,
+   "ms": 110,
+   "min_L": 2.924,
+   "min_R": 14.303,
+   "unloaded_ms": 0,
+   "max_roll_rate": 0.2174,
+   "last_min_N": 2.9239,
+   "last_abs_rate": 0.13344
+  },
+  {
+   "step": 8,
+   "ms": 110,
+   "min_L": 14.697,
+   "min_R": 2.859,
+   "unloaded_ms": 0,
+   "max_roll_rate": 0.2204,
+   "last_min_N": 2.8592,
+   "last_abs_rate": 0.13466
+  },
+  {
+   "step": 9,
+   "ms": 110,
+   "min_L": 2.835,
+   "min_R": 14.398,
+   "unloaded_ms": 0,
+   "max_roll_rate": 0.2187,
+   "last_min_N": 2.8354,
+   "last_abs_rate": 0.1345
+  },
+  {
+   "step": 10,
+   "ms": 110,
+   "min_L": 14.728,
+   "min_R": 2.848,
+   "unloaded_ms": 0,
+   "max_roll_rate": 0.22,
+   "last_min_N": 2.8477,
+   "last_abs_rate": 0.13474
+  }
+ ],
+ "max_slip_mm": 0.425,
+ "past_mm": 129.084,
+ "accepted": true
+}

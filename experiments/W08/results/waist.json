@@ -1,0 +1,73 @@
+{
+ "chest_frame": {
+  "overlaps": [],
+  "mm3": 106805.68263868512,
+  "g": 97.99853726619303,
+  "delta_g": 0.3285372661930239
+ },
+ "pelvis": {
+  "overlaps": [],
+  "mm3": 111601.8547570511,
+  "g": 51.76,
+  "delta_g": 0.0
+ },
+ "waist": {
+  "overlaps": [],
+  "mm3": 25695.494720755898,
+  "g": 14.347459614900732,
+  "delta_g": -0.2925403850992687
+ },
+ "waist_lock_b_b": {
+  "overlaps": [],
+  "mm3": 159.6273989764238,
+  "g": 1.2450937120161056,
+  "delta_g": 0.0,
+  "tool_blockers": [
+   "R_hip_fork_b"
+  ],
+  "insertion_blockers": [
+   "R_hip_fork_b"
+  ]
+ },
+ "waist_lock_b_a": {
+  "overlaps": [],
+  "mm3": 159.6273989764238,
+  "g": 1.2450937120161054,
+  "delta_g": -2.220446049250313e-16,
+  "tool_blockers": [
+   "L_hip_fork_b"
+  ],
+  "insertion_blockers": [
+   "L_hip_fork_b"
+  ]
+ },
+ "waist_lock_a_b": {
+  "overlaps": [],
+  "mm3": 159.62739897642382,
+  "g": 1.2450937120161059,
+  "delta_g": 2.220446049250313e-16,
+  "tool_blockers": [
+   "R_roll_cradle"
+  ],
+  "insertion_blockers": [
+   "R_roll_cradle"
+  ]
+ },
+ "waist_lock_a_a": {
+  "overlaps": [],
+  "mm3": 159.6273989764238,
+  "g": 1.2450937120161056,
+  "delta_g": 0.0,
+  "tool_blockers": [
+   "L_roll_cradle"
+  ],
+  "insertion_blockers": [
+   "L_roll_cradle"
+  ]
+ },
+ "pull_0": [],
+ "pull_1.5": [],
+ "pull_1.75": [
+  "chest_frame"
+ ]
+}

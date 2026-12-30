@@ -2,6 +2,16 @@
 
 I'm building a desktop robot with AI, starting with the part that touches the ground. My goal is a robot that can take steps, roll across a workbench and launch a small, independent drone. I want to share the drawings, tests and failed prints along the way.
 
+## Day 4 · W08 walking in MuJoCo
+
+[English report](experiments/W08/README.md) · [中文报告](experiments/W08/README.zh.md) · [Assembly STEP](experiments/W08/cad/ZM01-W08.step) · [Test results](experiments/W08/results/summary.csv) · [Reproduction](experiments/W08/RUN.md)
+
+W08 walked 50 steps, stopped, then took six more on level ground. It also crossed four 1 mm ridges, stopped and restarted. A separate short-stride profile crossed four 1.5 mm ridges. The 2 mm tests still include falls. The revised waist needs physical validation.
+
+![W08 ridge trials](experiments/W08/media/positions.svg)
+
+## Earlier bench study
+
 **Day 2 · D03 Rev A** is a single guided wheel-foot bench rig. Its motor drives the rear wheel. A hand screw changes the contact surface. The assembly is unprinted and untested in hardware. Walking, powered mode switching, autonomous balance and flight are future work.
 
 [中文装配说明](docs/assembly-zh.md) · [Assembly notes](docs/assembly.md) · [Parts list](hardware/BOM.csv) · [Test log](docs/checks.txt)

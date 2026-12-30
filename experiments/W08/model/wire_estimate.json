@@ -1,0 +1,116 @@
+{
+ "supply": {
+  "mm": 50,
+  "grams": 1.25,
+  "from_link": "base",
+  "to_link": "base"
+ },
+ "neck": {
+  "mm": 50,
+  "grams": 0.7,
+  "from_link": "base",
+  "to_link": "base"
+ },
+ "vision": {
+  "mm": 235,
+  "grams": 3.29,
+  "from_link": "base",
+  "to_link": "neck"
+ },
+ "L_eye": {
+  "mm": 80,
+  "grams": 0.56,
+  "from_link": "neck",
+  "to_link": "neck"
+ },
+ "L_torso_to_hip": {
+  "mm": 255,
+  "grams": 3.57,
+  "from_link": "base",
+  "to_link": "L_hip_roll"
+ },
+ "L_hip_axes": {
+  "mm": 155,
+  "grams": 2.17,
+  "from_link": "L_hip_roll",
+  "to_link": "L_hip_pitch"
+ },
+ "L_thigh": {
+  "mm": 115,
+  "grams": 1.61,
+  "from_link": "L_hip_pitch",
+  "to_link": "L_hip_pitch"
+ },
+ "L_knee": {
+  "mm": 165,
+  "grams": 2.31,
+  "from_link": "L_hip_pitch",
+  "to_link": "L_knee"
+ },
+ "L_ankle": {
+  "mm": 140,
+  "grams": 1.96,
+  "from_link": "L_knee",
+  "to_link": "L_ankle_roll"
+ },
+ "L_arm_feed": {
+  "mm": 155,
+  "grams": 2.17,
+  "from_link": "base",
+  "to_link": "L_shoulder"
+ },
+ "L_arm_link": {
+  "mm": 105,
+  "grams": 1.47,
+  "from_link": "L_shoulder",
+  "to_link": "L_shoulder"
+ },
+ "R_eye": {
+  "mm": 80,
+  "grams": 0.56,
+  "from_link": "neck",
+  "to_link": "neck"
+ },
+ "R_torso_to_hip": {
+  "mm": 255,
+  "grams": 3.57,
+  "from_link": "base",
+  "to_link": "R_hip_roll"
+ },
+ "R_hip_axes": {
+  "mm": 155,
+  "grams": 2.17,
+  "from_link": "R_hip_roll",
+  "to_link": "R_hip_pitch"
+ },
+ "R_thigh": {
+  "mm": 115,
+  "grams": 1.61,
+  "from_link": "R_hip_pitch",
+  "to_link": "R_hip_pitch"
+ },
+ "R_knee": {
+  "mm": 165,
+  "grams": 2.31,
+  "from_link": "R_hip_pitch",
+  "to_link": "R_knee"
+ },
+ "R_ankle": {
+  "mm": 140,
+  "grams": 1.96,
+  "from_link": "R_knee",
+  "to_link": "R_ankle_roll"
+ },
+ "R_arm_feed": {
+  "mm": 280,
+  "grams": 3.92,
+  "from_link": "base",
+  "to_link": "R_shoulder"
+ },
+ "R_arm_link": {
+  "mm": 105,
+  "grams": 1.47,
+  "from_link": "R_shoulder",
+  "to_link": "R_shoulder"
+ }
+}
