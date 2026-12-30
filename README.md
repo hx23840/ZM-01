@@ -2,6 +2,14 @@
 
 I'm building a desktop robot with AI, starting with the part that touches the ground. My goal is a robot that can take steps, roll across a workbench and launch a small, independent drone. I want to share the drawings, tests and failed prints along the way.
 
+## Day 4 · W09 adaptive walking and push recovery
+
+[English report](experiments/W09/README.md) · [中文报告](experiments/W09/README.zh.md) · [97 trials](experiments/W09/results/summary.csv) · [Reproduce](experiments/W09/RUN.md)
+
+W09 crossed 2 mm ridges at 13 positions in MuJoCo and switched stride using only sole loads and a gyro. It recovered in all 24 flat-ground 1–2 N pulse trials. A rightward 3 N push in right swing still failed. Physical validation is pending.
+
+![W09 results](experiments/W09/overview.svg)
+
 ## Day 4 · W08 walking in MuJoCo
 
 [English report](experiments/W08/README.md) · [中文报告](experiments/W08/README.zh.md) · [Assembly STEP](experiments/W08/cad/ZM01-W08.step) · [Test results](experiments/W08/results/summary.csv) · [Reproduction](experiments/W08/RUN.md)
