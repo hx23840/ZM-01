@@ -1,0 +1,46 @@
+{
+  "url": "https://robotopian.com/cdn/shop/files/st-3250m-20211119-B.stp?v=10063011385152634700",
+  "sha256": "4182ac210720ac5d0a0724aaf29d0d5fbfa58c98439a1431cbaabb80ac6ac201",
+  "header": "ST-3235M-20211119-A_ASM",
+  "solids": 13,
+  "shaft_x_mm": -25.5,
+  "relative_uv_mm": {
+    "drive": [
+      [
+        8.3,
+        -10.25
+      ],
+      [
+        8.3,
+        10.25
+      ],
+      [
+        29.0,
+        -10.25
+      ],
+      [
+        29.0,
+        10.25
+      ]
+    ],
+    "rear": [
+      [
+        8.3,
+        -10.25
+      ],
+      [
+        8.3,
+        10.25
+      ],
+      [
+        32.75,
+        -10.25
+      ],
+      [
+        32.75,
+        10.25
+      ]
+    ]
+  },
+  "status": "REFERENCE_ONLY_MODEL_MISMATCH"
+}

@@ -1,0 +1,48 @@
+force_Swing_2_B True 6  2.438 4.291 0 -3.483 -0.0581 0.5875 5.13 745
+RESULT force_Swing_2_B {'raise_mm': 7, 'bias_mm': 16} True 6  4.291 2.438 0 R_knee 1.495939 0.414218 1.49594
+force_Swing_2_B True 6  2.807 4.284 0 -3.632 0.015 0.8825 5.291 740
+RESULT force_Swing_2_B {'raise_mm': 5, 'bias_mm': 16} True 6  4.284 2.807 0 R_knee 1.564503 0.439177 1.5645
+force_Swing_2_B False 5  3.367 3.755 0 -4.413 0.1566 1.4988 7.002 765
+RESULT force_Swing_2_B {'raise_mm': 11, 'bias_mm': 16} False 5  3.755 3.367 0 R_hip_roll 1.268801 0.331342 1.35579
+force_Swing_2_B True 6  2.408 3.631 0 -3.844 0.3451 1.526 5.945 755
+RESULT force_Swing_2_B {'raise_mm': 9, 'bias_mm': 19} True 6  3.631 2.408 0 R_hip_roll 1.343789 0.34808 1.36696
+force_Swing_2_B True 6  2.848 4.082 0 -2.996 -0.0079 0.5661 5.055 735
+RESULT force_Swing_2_B {'raise_mm': 9, 'bias_mm': 16} True 6  4.082 2.848 0 L_ankle_pitch 1.400106 0.382902 1.43106
+force_Swing_2_B True 6  0.713 4.442 0 -3.147 -0.0983 0.7862 4.95 750
+RESULT force_Swing_2_B {'raise_mm': 9, 'bias_mm': 13} True 6  4.442 0.713 0 R_knee 1.377677 0.393371 1.37768
+stress_150_3_R_201 False 6  0.93 10.105 9 -10.948 -4.4736 5.4911 12.733 1255
+RESULT stress_150_3_R_201 {'raise_mm': 7, 'bias_mm': 16} False 6  10.105 0.93 9 R_knee 1.516233 0.441552 1.51623
+force_Swing_2_B True 6  2.182 3.7 0 -4.853 0.3764 1.3449 6.447 750
+RESULT force_Swing_2_B {'raise_mm': 7, 'bias_mm': 19} True 6  3.7 2.182 0 R_knee 1.437298 0.375417 1.4373
+force_Swing_2_B True 6  0.373 4.641 0 -3.75 -0.0717 0.9825 5.164 770
+RESULT force_Swing_2_B {'raise_mm': 7, 'bias_mm': 13} True 6  4.641 0.373 0 R_knee 1.46367 0.421154 1.46367
+stress_150_3_R_201 True 6  0.916 9.539 0 -5.183 -1.3217 2.1442 6.762 1345
+RESULT stress_150_3_R_201 {'raise_mm': 5, 'bias_mm': 16} True 6  9.539 0.916 0 R_knee 1.477761 0.45962 1.47776
+stress_150_3_R_201 True 6  0.908 9.911 0 -8.234 -2.361 4.989 10.295 1145
+RESULT stress_150_3_R_201 {'raise_mm': 9, 'bias_mm': 16} True 6  9.911 0.908 0 R_knee 1.480218 0.406216 1.48022
+stress_150_3_R_201 True 6  1.029 6.527 0 -0.096 0.0249 0.347 4.314 1025
+RESULT stress_150_3_R_201 {'raise_mm': 9, 'bias_mm': 19} True 6  6.527 1.029 0 L_hip_roll 0.964632 0.333515 1.40037
+stress_150_3_R_201 True 6  1.555 6.365 0 0.328 0.0592 0.3526 4.714 1015
+RESULT stress_150_3_R_201 {'raise_mm': 11, 'bias_mm': 16} True 6  6.365 1.555 0 L_hip_roll 0.938954 0.316265 1.42942
+stress_150_3_R_201 True 6  0.668 6.667 0 -0.577 0.0723 0.4065 4.031 1025
+RESULT stress_150_3_R_201 {'raise_mm': 7, 'bias_mm': 19} True 6  6.667 0.668 0 L_hip_roll 1.002831 0.363096 1.38611
+stress_150_3_R_201 False 6  0.92 10.034 0 -9.584 -2.5964 6.0619 11.676 1405
+RESULT stress_150_3_R_201 {'raise_mm': 9, 'bias_mm': 13} False 6  10.034 0.92 0 R_knee 1.427858 0.418516 1.42786
+stress_150_3_R_201 False 6  0.933 10.012 0 -10.61 -3.1294 6.7592 12.679 1385
+RESULT stress_150_3_R_201 {'raise_mm': 7, 'bias_mm': 13} False 6  10.012 0.933 0 R_knee 1.506918 0.445877 1.50692
+force_Swing_3_B True 6  2.567 4.371 0 -2.427 0.2877 0.8332 3.983 730
+RESULT force_Swing_3_B {'raise_mm': 5, 'bias_mm': 16} True 6  4.371 2.567 0 L_knee 1.557696 0.45065 1.5577
+force_Swing_3_B True 6  2.549 4.227 0 -2.748 0.1995 0.6129 4.386 730
+RESULT force_Swing_3_B {'raise_mm': 7, 'bias_mm': 16} True 6  4.227 2.549 0 L_knee 1.458194 0.424263 1.45819
+force_Swing_3_B False 5  3.091 4.11 0 -1.856 0.3308 0.5798 4.132 745
+RESULT force_Swing_3_B {'raise_mm': 9, 'bias_mm': 16} False 5  4.11 3.091 0 R_ankle_pitch 1.393732 0.396557 1.41614
+force_Swing_3_B False 5  3.118 3.692 0 -0.088 -0.1061 1.603 4.683 750
+RESULT force_Swing_3_B {'raise_mm': 11, 'bias_mm': 16} False 5  3.692 3.118 0 R_hip_roll 1.26691 0.338753 1.35579
+force_Swing_3_B True 6  2.085 3.484 0 -0.723 -0.5483 1.4441 4.238 745
+RESULT force_Swing_3_B {'raise_mm': 9, 'bias_mm': 19} True 6  3.484 2.085 0 R_hip_roll 1.340304 0.356934 1.36696
+force_Swing_3_B True 6  1.997 3.592 0 -0.457 -0.1904 1.4785 4.193 640
+RESULT force_Swing_3_B {'raise_mm': 7, 'bias_mm': 19} True 6  3.592 1.997 0 L_knee 1.419234 0.387389 1.41923
+force_Swing_3_B True 6  0.355 4.644 0 -3.508 0.5871 0.8161 4.935 775
+RESULT force_Swing_3_B {'raise_mm': 7, 'bias_mm': 13} True 6  4.644 0.355 0 L_knee 1.483505 0.436953 1.4835
+force_Swing_3_B True 6  0.614 4.431 0 -2.185 0.512 0.8368 4.235 750
+RESULT force_Swing_3_B {'raise_mm': 9, 'bias_mm': 13} True 6  4.431 0.614 0 L_knee 1.379589 0.403052 1.37959

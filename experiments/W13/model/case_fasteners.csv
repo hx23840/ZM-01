@@ -1,0 +1,31 @@
+axis,cad_id,model,support,face,thread,candidate_length_mm,grip_mm,projection_mm,head_OD_envelope_mm,head_height_envelope_mm,hole_mm,far_row_reference_mm,pitch_reference_mm,axial_shafts,release
+L_hip_roll,L_M1_M2_a,ST-3250-C001,L_roll_cradle,drive,M2.0,5.0,2.0,3.0,3.7,1.25,2.7,29,20.5,25T / rear 6,HOLD
+L_hip_roll,L_M1_M2_b,ST-3250-C001,L_roll_cradle,drive,M2.0,5.0,2.0,3.0,3.7,1.25,2.7,29,20.5,25T / rear 6,HOLD
+R_hip_roll,R_M1_M2_a,ST-3250-C001,R_roll_cradle,drive,M2.0,5.0,2.0,3.0,3.7,1.25,2.7,29,20.5,25T / rear 6,HOLD
+R_hip_roll,R_M1_M2_b,ST-3250-C001,R_roll_cradle,drive,M2.0,5.0,2.0,3.0,3.7,1.25,2.7,29,20.5,25T / rear 6,HOLD
+L_hip_pitch,L_M2_M2_a,ST-3250-C001,L_thigh_cradle,drive,M2.0,5.0,2.0,3.0,3.7,1.25,2.7,29,20.5,25T / rear 6,HOLD
+L_hip_pitch,L_M2_M2_b,ST-3250-C001,L_thigh_cradle,drive,M2.0,5.0,2.0,3.0,3.7,1.25,2.7,29,20.5,25T / rear 6,HOLD
+R_hip_pitch,R_M2_M2_a,ST-3250-C001,R_thigh_cradle,drive,M2.0,5.0,2.0,3.0,3.7,1.25,2.7,29,20.5,25T / rear 6,HOLD
+R_hip_pitch,R_M2_M2_b,ST-3250-C001,R_thigh_cradle,drive,M2.0,5.0,2.0,3.0,3.7,1.25,2.7,29,20.5,25T / rear 6,HOLD
+L_knee,L_M3_M2_a,ST-3250-C001,L_thigh_cradle,drive,M2.0,6.0,3.0,3.0,3.7,1.25,2.7,29,20.5,25T / rear 6,HOLD
+L_knee,L_M3_M2_b,ST-3250-C001,L_thigh_cradle,drive,M2.0,6.0,3.0,3.0,3.7,1.25,2.7,29,20.5,25T / rear 6,HOLD
+R_knee,R_M3_M2_a,ST-3250-C001,R_thigh_cradle,drive,M2.0,6.0,3.0,3.0,3.7,1.25,2.7,29,20.5,25T / rear 6,HOLD
+R_knee,R_M3_M2_b,ST-3250-C001,R_thigh_cradle,drive,M2.0,6.0,3.0,3.0,3.7,1.25,2.7,29,20.5,25T / rear 6,HOLD
+L_ankle_pitch,L_M4_M2_a,ST-3250-C001,L_shin_cradle,drive,M2.0,6.0,3.0,3.0,3.7,1.25,2.7,29,20.5,25T / rear 6,HOLD
+L_ankle_pitch,L_M4_M2_b,ST-3250-C001,L_shin_cradle,drive,M2.0,6.0,3.0,3.0,3.7,1.25,2.7,29,20.5,25T / rear 6,HOLD
+R_ankle_pitch,R_M4_M2_a,ST-3250-C001,R_shin_cradle,drive,M2.0,6.0,3.0,3.0,3.7,1.25,2.7,29,20.5,25T / rear 6,HOLD
+R_ankle_pitch,R_M4_M2_b,ST-3250-C001,R_shin_cradle,drive,M2.0,6.0,3.0,3.0,3.7,1.25,2.7,29,20.5,25T / rear 6,HOLD
+L_ankle_roll,L_M5_M2_a,ST-3250-C001,L_foot_cradle,drive,M2.0,5.0,2.0,3.0,3.7,1.25,2.7,29,20.5,25T / rear 6,HOLD
+L_ankle_roll,L_M5_M2_b,ST-3250-C001,L_foot_cradle,drive,M2.0,5.0,2.0,3.0,3.7,1.25,2.7,29,20.5,25T / rear 6,HOLD
+R_ankle_roll,R_M5_M2_a,ST-3250-C001,R_foot_cradle,drive,M2.0,5.0,2.0,3.0,3.7,1.25,2.7,29,20.5,25T / rear 6,HOLD
+R_ankle_roll,R_M5_M2_b,ST-3250-C001,R_foot_cradle,drive,M2.0,5.0,2.0,3.0,3.7,1.25,2.7,29,20.5,25T / rear 6,HOLD
+L_shoulder,L_shoulder_M2_a,ST-3215-C018,L_arm_cradle,drive,PA2.0,5.0,2.0,3.0,3.7,1.25,2.7,29,20.5,25T / rear 6,HOLD
+L_shoulder,L_shoulder_M2_b,ST-3215-C018,L_arm_cradle,drive,PA2.0,5.0,2.0,3.0,3.7,1.25,2.7,29,20.5,25T / rear 6,HOLD
+R_shoulder,R_shoulder_M2_a,ST-3215-C018,R_arm_cradle,drive,PA2.0,5.0,2.0,3.0,3.7,1.25,2.7,29,20.5,25T / rear 6,HOLD
+R_shoulder,R_shoulder_M2_b,ST-3215-C018,R_arm_cradle,drive,PA2.0,5.0,2.0,3.0,3.7,1.25,2.7,29,20.5,25T / rear 6,HOLD
+L_elbow,L_elbow_M2_a,ST-3215-C018,L_arm_cradle,drive,PA2.0,5.0,2.0,3.0,3.7,1.25,2.7,29,20.5,25T / rear 6,HOLD
+L_elbow,L_elbow_M2_b,ST-3215-C018,L_arm_cradle,drive,PA2.0,5.0,2.0,3.0,3.7,1.25,2.7,29,20.5,25T / rear 6,HOLD
+R_elbow,R_elbow_M2_a,ST-3215-C018,R_arm_cradle,drive,PA2.0,5.0,2.0,3.0,3.7,1.25,2.7,29,20.5,25T / rear 6,HOLD
+R_elbow,R_elbow_M2_b,ST-3215-C018,R_arm_cradle,drive,PA2.0,5.0,2.0,3.0,3.7,1.25,2.7,29,20.5,25T / rear 6,HOLD
+neck,neck_M2_a,ST-3215-C018,neck_mount,rear,PA2.0,5.0,2.0,3.0,3.7,1.25,2.7,32.75,20.5,25T only,HOLD
+neck,neck_M2_b,ST-3215-C018,neck_mount,rear,PA2.0,5.0,2.0,3.0,3.7,1.25,2.7,32.75,20.5,25T only,HOLD

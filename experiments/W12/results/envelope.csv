@@ -1,0 +1,16 @@
+axis,torque,torque_case,rms,rms_case,max_rad_s,max_rad_s_case
+L_hip_roll,1.463505,stress_390_3_R_307,0.610813,level,0.75152,stress_390_2_L_401
+L_hip_pitch,1.442786,stress_150_2_L_83,0.156895,four,2.7858,stress_150_2_L_289
+L_knee,1.557696,force_Swing_3_B,0.457725,stress_150_2_L_201,2.92943,stress_390_2_L_11
+L_ankle_pitch,1.457608,saw_95_40,0.240945,saw_120_45,2.88387,stress_150_2_L_289
+L_ankle_roll,1.129754,stress_390_3_R_307,0.313947,four,0.99739,stress_150_2_L_401
+R_hip_roll,1.463478,stress_390_2_L_307,0.608448,level,0.76791,stress_390_3_R_401
+R_hip_pitch,1.464952,stress_150_3_R_101,0.157949,four,2.7884,stress_150_3_R_137
+R_knee,1.564503,force_Swing_2_B,0.462126,stress_150_3_R_47,2.89502,stress_390_3_R_11
+R_ankle_pitch,1.500768,saw_120_45,0.243531,stress_150_3_R_47,2.80529,stress_150_3_R_23
+R_ankle_roll,1.141241,stress_390_2_L_201,0.310941,trimmed_combined_23_holdout_2,0.95677,stress_150_3_R_401
+L_shoulder,0.904316,stress_150_2_L_101,0.040921,stress_150_3_R_201,1.94607,stress_150_3_R_503
+L_elbow,0.048113,stress_150_3_R_11,0.01157,saw_130_35,0.02379,stress_150_2_L_101
+R_shoulder,0.920719,stress_150_2_L_83,0.040356,stress_150_3_R_201,1.94025,stress_150_3_R_201
+R_elbow,0.048404,stress_150_2_L_101,0.011039,saw_95_40,0.02362,stress_150_3_R_23
+neck,0.051361,stress_150_3_R_47,0.002124,stress_150_3_R_83,0.03547,stress_150_3_R_23

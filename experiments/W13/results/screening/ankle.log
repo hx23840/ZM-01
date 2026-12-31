@@ -1,0 +1,9 @@
+limit_2_R5 0.008 False Fall 30.077 0.691 0 1.36696 -212.986
+edge_150_2_R 0.008 False No touchdown 4.815 0.712 0 1.36696 -56.103
+edge_550_2_R 0.008 False No touchdown 5.193 0.725 0 1.36696 -70.402
+limit_2_R5 0.016 False Fall 30.095 0.691 0 1.36696 -213.299
+edge_550_2_R 0.016 False No touchdown 5.237 0.766 0 1.36696 -70.703
+edge_150_2_R 0.016 False No touchdown 4.871 0.725 0 1.36696 -58.129
+limit_2_R5 0.028 False Fall 30.077 0.691 0 1.36696 -213.457
+edge_150_2_R 0.028 False No touchdown 4.976 0.734 0 1.36696 -61.067
+edge_550_2_R 0.028 False No touchdown 5.304 0.833 0 1.36696 -71.169

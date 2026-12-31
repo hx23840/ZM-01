@@ -1,0 +1,6 @@
+ZM-01 W14 • hx23840
+Project https://github.com/hx23840/ZM-01
+Software, documentation, analysis and test records • Apache-2.0
+Hardware designs and dimensions • CERN-OHL-W-2.0
+License texts in ../W08/LICENSES/. Vendor data and trademarks belong to their respective owners.
+W14 changes the sensor-driven lateral response of W13 and adds bench test procedures and analysis tools. The W12 assembly mass and collision proxies are retained.

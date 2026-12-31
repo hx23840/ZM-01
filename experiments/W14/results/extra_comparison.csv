@@ -1,0 +1,9 @@
+case,B_pass,B_air_ms,B_clearance_mm,C_pass,C_air_ms,C_clearance_mm
+new_stress_150_2_L_1009,True,100,4.994,True,105,5.418
+new_stress_150_2_L_701,True,110,5.356,True,110,5.756
+new_stress_150_2_L_809,True,100,5.002,True,110,5.38
+new_stress_150_2_L_907,True,105,4.987,True,105,5.397
+new_stress_150_3_R_1009,True,100,4.808,True,105,5.219
+new_stress_150_3_R_701,True,105,5.176,True,110,5.597
+new_stress_150_3_R_809,False,95,4.61,True,100,5.033
+new_stress_150_3_R_907,True,105,5.182,True,115,5.601

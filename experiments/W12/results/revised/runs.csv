@@ -1,0 +1,8 @@
+case,exact_W11,pass,valid,x_mm,slip_mm,tilt_deg,limit_ms,peak_Nm
+level,False,True,56,1747.708,0.181,1.704,0,1.35614
+holdout_0,False,True,32,841.726,1.417,4.736,0,1.35614
+stress_150_3_R_201,False,True,6,166.791,0.916,9.539,0,1.47776
+stress_150_2_L_201,False,True,6,157.241,0.891,9.218,0,1.44121
+force_Swing_2_B,False,True,6,154.313,2.807,4.284,0,1.5645
+trimmed_combined_47_holdout_0,False,True,32,836.89,1.581,4.733,0,1.3439
+cap85_150_3_R_201,False,True,6,165.769,0.916,9.871,0,1.43673

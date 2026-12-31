@@ -1,0 +1,9 @@
+force_Swing_3_F {'impact': 0.03} False 0.928 L_ankle_pitch 1.56906 17 2.57
+force_Swing_3_F {'impact': 0.045} False 1.023 L_ankle_pitch 1.56906 32 2.562
+force_Swing_3_F {'impact': 0} False 1.075 L_ankle_pitch 1.56906 16 2.605
+force_Swing_2_F {'impact': 0} False 1.171 R_ankle_pitch 1.56906 13 2.54
+force_Swing_2_F {'impact': 0.03} False 1.151 R_ankle_pitch 1.56906 9 2.508
+force_Swing_2_F {'impact': 0.045} False 1.168 R_ankle_pitch 1.56906 14 2.498
+force_Swing_2_B {'impact': 0.045} True 2.142 R_hip_roll 1.36696 0 3.616
+force_Swing_2_B {'impact': 0} True 2.574 R_hip_roll 1.36696 0 3.63
+force_Swing_2_B {'impact': 0.03} True 2.338 R_hip_roll 1.36696 0 3.631

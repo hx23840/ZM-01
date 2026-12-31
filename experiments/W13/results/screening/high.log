@@ -1,0 +1,13 @@
+edge_150_2_L True 6  0.991 6.269 R_hip_roll 1.38837 0 0.3831 -4.692
+force_Swing_3_B True 6  2.085 3.484 R_hip_roll 1.36696 0 1.4441 -0.723
+stress_150_2_L_201 True 6  1.03 6.375 R_hip_roll 1.4236 0 0.347 -4.481
+stress_150_3_R_201 True 6  1.029 6.527 L_hip_roll 1.40037 0 0.347 -0.096
+force_Swing_2_B True 6  2.408 3.631 R_hip_roll 1.36696 0 1.526 -3.844
+force_Swing_3_F False 6  1.118 2.584 L_ankle_pitch 1.56906 12 0.4668 -2.499
+edge_390_3_R True 6  1.024 5.578 L_hip_roll 1.46799 0 0.3831 1.037
+limit_3_R5 True 6  0.866 3.251 R_hip_roll 1.36696 0 0.3831 -4.756
+holdout_1 True 32  1.982 4.202 R_hip_roll 1.36696 0 1.5678 -2.58
+saw_120_45 True 32  1.834 4.709 L_ankle_pitch 1.41869 0 3.1791 -4.005
+varied_95_40 True 32  2.604 4.38 R_hip_roll 1.36696 0 2.7585 -0.321
+trimmed_combined_83_holdout_0 True 32  1.132 4.996 R_hip_roll 1.35427 0 4.3563 9.623
+level True 56  0.866 1.538 R_hip_roll 1.36696 0 0.4312 -5.207

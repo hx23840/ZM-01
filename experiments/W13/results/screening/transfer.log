@@ -1,0 +1,8 @@
+force_Swing_2_B (0, 0, -10) False  4.155 2.655 36 R_knee 1.56906 1.569064
+force_Swing_2_B (10, 0, 0) False  4.73 3.204 0 R_knee 1.53909 1.539092
+force_Swing_2_B (0, 0, 10) True  4.461 2.915 0 R_knee 1.54626 1.546255
+force_Swing_2_B (8, -16, 8) False  4.244 2.37 47 R_knee 1.56906 1.569064
+force_Swing_2_B (-10, 0, 0) False  3.999 2.529 43 R_knee 1.56906 1.569064
+force_Swing_2_B (-8, 16, -8) True  4.315 2.991 0 R_knee 1.54643 1.546428
+force_Swing_2_B (-10, 0, 10) False  4.152 2.94 11 R_knee 1.56906 1.569064
+force_Swing_2_B (10, 0, -10) True  4.55 2.895 0 R_knee 1.56864 1.568636

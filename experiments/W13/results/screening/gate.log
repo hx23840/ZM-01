@@ -1,0 +1,4 @@
+force_Swing_3_F True 6  1.043 2.697 L_ankle_pitch 1.41315 0 0.4945 -2.83
+force_Swing_2_F True 6  1.15 2.631 R_ankle_pitch 1.39164 0 0.4233 -1.604
+force_Swing_2_B True 6  2.957 3.631 L_ankle_pitch 1.39306 0 1.13 -3.298
+force_Swing_3_B True 6  2.675 3.484 R_ankle_pitch 1.38914 0 1.2625 -1.466

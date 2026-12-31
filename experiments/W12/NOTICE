@@ -1,0 +1,7 @@
+ZM-01 W12 • hx23840
+Source location https://github.com/hx23840/ZM-01/tree/main/experiments/W12
+Hardware design, its parametric dimensions, mechanical drawings and CAD • CERN-OHL-W-2.0.
+Software, including generator code, documentation and experimental logs • Apache-2.0.
+Third-party products and trademarks remain with their owners. All component solids are approximations.
+W12 modifies the W08 ankle-pitch supports, mounting screws, inertial model and cable paths. The W11 controller is evaluated with a revised correction limit. 
+Licenses are included in ../W08/LICENSES/.
