@@ -2,6 +2,14 @@
 
 I'm building a desktop robot with AI, starting with the part that touches the ground. My goal is a robot that can take steps, roll across a workbench and launch a small, independent drone. I want to share the drawings, tests and failed prints along the way.
 
+## Day 5 · What a 1 ms gap revealed
+
+[Review](experiments/W15/README.md) · [中文评审](experiments/W15/README.zh.md) · [Video](experiments/W15/Day05.mp4) · [Reproduce](experiments/W15/RUN.md)
+
+All 100 main MuJoCo runs passed. Across 69 lateral pushes the worst right hip pitch reserve rose from 2.70% to 13.84%. One of 16 new trials left only 4.61% at the knee. Hardware validation is pending.
+
+[W12 ankle CAD](experiments/W12/README.md) · [W13 actuator interfaces](experiments/W13/INTERFACES.md) · [W14 lateral control](experiments/W14/README.md)
+
 ## Day 4 · W11 push recovery, heading control and calibration
 
 [English report](experiments/W11/README.md) · [中文报告](experiments/W11/README.zh.md) · [Trials](experiments/W11/results/summary.csv) · [Reproduce](experiments/W11/RUN.md)
