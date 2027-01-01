@@ -1,0 +1,4 @@
+trial,T02,T02_mesh_mm,all_case_gap_min_mm,case,screen,walk_failures,worst_all_pct,worst_axis,worst_case,worst_leg_pct,leg_axis,leg_case,physical,adoption
+balanced,PASS,4.310065397046474,3.6136681420868313,varied_120_45,PASS,3,1.77482260568046,R_hip_roll,stress_390_2_L_289,1.77482260568046,R_hip_roll,stress_390_2_L_289,UNKNOWN,HOLD
+candidate,PASS,3.781951605285691,3.111633100434001,test_stress_390_3_R_1367,PASS,4,0.3865982602181435,R_hip_roll,stress_390_2_L_289,0.3865982602181435,R_hip_roll,stress_390_2_L_289,UNKNOWN,HOLD
+midpoint,PASS,4.128684783956868,3.508862924011744,test_stress_390_3_R_1367,PASS,3,3.037967204665283,R_hip_roll,stress_390_2_L_307,3.037967204665283,R_hip_roll,stress_390_2_L_307,UNKNOWN,HOLD

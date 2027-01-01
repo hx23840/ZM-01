@@ -1,0 +1,6 @@
+case,joint,reserve_pct,walk,peak_Nm,clip_ms
+stress_390_3_R_401,L_hip_roll,4.029075178434693,True,1.474731,0
+stress_390_2_L_307,R_hip_roll,3.037967204665283,True,1.477045,0
+test_stress_390_2_L_1367,R_hip_roll,4.054229091473614,True,1.459816,0
+force_Swing_2_B,R_knee,4.99343413147922,True,1.490714,0
+saw_120_45,R_ankle_pitch,4.285619338159139,True,1.50182,0

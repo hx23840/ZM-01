@@ -1,0 +1,34 @@
+deliverable,assertion,status
+01,"40 unique CAD IDs, C001 only",PASS
+01,2 housing and 2 center retainers per axis,PASS
+01,10 rear lengths not asserted,PASS
+01,blind housing/retainer substitution excluded,PASS
+02,nominal and moved holes,PASS
+03,pose count and order,PASS
+03,joint IDs and ranges match W12,PASS
+03,MuJoCo vs independent FK max error below 1e-8 mm or matrix units,PASS
+03,pose timestamps and all 15 angles match T02,PASS
+03,mesh ring approximation below 0.00124 mm on 32 measured circles,PASS
+03,"66 mm, four sections and 327 pairs",PASS
+03,"66 mm, T02 screens and independent limit cases",PASS
+03,"66 mm, leg routes and archived worst overlaps",PASS
+03,"66 mm, access before and after staging",PASS
+03,"66 mm, signed bound vs triangle distance",PASS
+03,"66 mm, inward sole intersection on both sides",PASS
+03,"80 mm, four sections and 327 pairs",PASS
+03,"80 mm, T02 screens and independent limit cases",PASS
+03,"80 mm, leg routes and archived worst overlaps",PASS
+03,"80 mm, access before and after staging",PASS
+03,"80 mm, signed bound vs triangle distance",PASS
+03,"80 mm, inward sole intersection on both sides",PASS
+04,1240 unique joint/case combinations,PASS
+04,10 separate derating trials and one failure at 70 ms,PASS
+04,40 linked events,PASS
+04,knee speed and signed torque at 7811 ms,PASS
+05,bench-coverage.csv complete 25 bins x 4 quadrants,PASS
+05,bench-input.csv complete 25 bins x 4 quadrants,PASS
+05,synthetic rejection tests and empty input,PASS
+06,24 timings including bounds and timeout cases,PASS
+06,4 wire budgets recomputed,PASS
+07,5 SVG and PNG pairs readable,PASS
+07,"bilingual links, measurements and review row paths",PASS

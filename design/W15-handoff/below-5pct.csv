@@ -1,0 +1,4 @@
+axis,case_id,minimum_pct,walk_pass,scope
+R_hip_roll,stress_390_2_L_307,3.9285854603004515,True,advisory only
+R_knee,test_stress_390_3_R_1237,4.60511638557493,True,W15 holdout vs lateral screen
+R_ankle_pitch,saw_120_45,4.352643122917798,True,advisory only

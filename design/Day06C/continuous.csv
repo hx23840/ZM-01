@@ -1,0 +1,2 @@
+trial,samples,pairs,all_mm,hardware_to_opposite_mm,interval_start_ms,endpoint_min_mm,travel_bound_mm,linear_bound_mm,uncertified_intervals,goal_mm,decision
+final,43300,25,4.126175162542078,15.729482008570864,31131,4.126175162542078,0.7544969089443481,3.7489267080699045,0,3,CERTIFIED_LINEAR_ONLY

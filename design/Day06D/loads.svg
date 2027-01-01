@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="980" viewBox="0 0 1440 980"><rect width="1440" height="980" fill="#f7f8f4"/>
+<text x="60" y="55" font-size="20" font-weight="700" text-anchor="start" font-family="Arial,Hiragino Sans GB,sans-serif" fill="#007569">ZM-01     /     DAY 6D      •      MuJoCo     /     66 mm</text>
+<text x="60" y="120" font-size="44" font-weight="700" text-anchor="start" font-family="Arial,Hiragino Sans GB,sans-serif" fill="#163344">右膝和右踝的最小扭矩余量</text>
+<text x="60" y="164" font-size="23" font-weight="400" text-anchor="start" font-family="Arial,Hiragino Sans GB,sans-serif" fill="#526a78">Minimum torque reserve   /   Same 1 ms physics clock and directional limits</text>
+<rect x="1050" y="65" width="30" height="5" rx="3" fill="#ba4522"/>
+<text x="1090" y="75" font-size="21" font-weight="700" text-anchor="start" font-family="Arial,Hiragino Sans GB,sans-serif" fill="#ba4522">Day 6C</text>
+<rect x="1208" y="65" width="30" height="5" rx="3" fill="#007569"/>
+<text x="1248" y="75" font-size="21" font-weight="700" text-anchor="start" font-family="Arial,Hiragino Sans GB,sans-serif" fill="#007569">Day 6D</text>
+<text x="60" y="225" font-size="26" font-weight="700" text-anchor="start" font-family="Arial,Hiragino Sans GB,sans-serif" fill="#163344">01    右膝   /   Right knee</text>
+<polyline points="130.00,470.65 870.00,470.65" stroke="#163344" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="6 4" fill="none"/>
+<text x="110" y="476.6538461538462" font-size="18" font-weight="400" text-anchor="end" font-family="Arial,Hiragino Sans GB,sans-serif" fill="#163344">5%</text>
+<polyline points="130.00,428.92 870.00,428.92" stroke="#cbd5d4" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="" fill="none"/>
+<text x="110" y="434.92307692307696" font-size="18" font-weight="400" text-anchor="end" font-family="Arial,Hiragino Sans GB,sans-serif" fill="#526a78">5.5%</text>
+<polyline points="130.00,387.19 870.00,387.19" stroke="#cbd5d4" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="" fill="none"/>
+<text x="110" y="393.19230769230774" font-size="18" font-weight="400" text-anchor="end" font-family="Arial,Hiragino Sans GB,sans-serif" fill="#526a78">6%</text>
+<polyline points="130.00,345.46 870.00,345.46" stroke="#cbd5d4" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="" fill="none"/>
+<text x="110" y="351.46153846153845" font-size="18" font-weight="400" text-anchor="end" font-family="Arial,Hiragino Sans GB,sans-serif" fill="#526a78">6.5%</text>
+<polyline points="130.00,303.73 870.00,303.73" stroke="#cbd5d4" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="" fill="none"/>
+<text x="110" y="309.7307692307692" font-size="18" font-weight="400" text-anchor="end" font-family="Arial,Hiragino Sans GB,sans-serif" fill="#526a78">7%</text>
+<polyline points="130.00,262.00 870.00,262.00" stroke="#cbd5d4" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="" fill="none"/>
+<text x="110" y="268.0" font-size="18" font-weight="400" text-anchor="end" font-family="Arial,Hiragino Sans GB,sans-serif" fill="#526a78">7.5%</text>
+<text x="130.0" y="510" font-size="18" font-weight="400" text-anchor="middle" font-family="Arial,Hiragino Sans GB,sans-serif" fill="#526a78">5835</text>
+<text x="253.33333333333331" y="510" font-size="18" font-weight="400" text-anchor="middle" font-family="Arial,Hiragino Sans GB,sans-serif" fill="#526a78">5840</text>
+<text x="376.66666666666663" y="510" font-size="18" font-weight="400" text-anchor="middle" font-family="Arial,Hiragino Sans GB,sans-serif" fill="#526a78">5845</text>
+<text x="500.0" y="510" font-size="18" font-weight="400" text-anchor="middle" font-family="Arial,Hiragino Sans GB,sans-serif" fill="#526a78">5850</text>
+<text x="623.3333333333333" y="510" font-size="18" font-weight="400" text-anchor="middle" font-family="Arial,Hiragino Sans GB,sans-serif" fill="#526a78">5855</text>
+<text x="746.6666666666666" y="510" font-size="18" font-weight="400" text-anchor="middle" font-family="Arial,Hiragino Sans GB,sans-serif" fill="#526a78">5860</text>
+<text x="870.0" y="510" font-size="18" font-weight="400" text-anchor="middle" font-family="Arial,Hiragino Sans GB,sans-serif" fill="#526a78">5865</text>
+<text x="918" y="510" font-size="17" font-weight="400" text-anchor="start" font-family="Arial,Hiragino Sans GB,sans-serif" fill="#526a78">ms</text>
+<polyline points="130.00,277.46 154.67,287.31 179.33,354.33 204.00,395.68 228.67,420.79 253.33,436.14 278.00,446.14 302.67,459.38 327.33,464.99 352.00,466.62 376.67,466.76 401.33,467.00 426.00,471.20 450.67,469.43 475.33,464.66 500.00,458.94 524.67,453.65 549.33,451.84 574.00,446.70 598.67,440.38 623.33,434.33 648.00,429.48 672.67,433.36 697.33,431.83 722.00,427.59 746.67,422.49 771.33,417.75 796.00,410.72 820.67,401.76 845.33,392.35 870.00,383.51" stroke="#ba4522" stroke-width="3.5" stroke-linejoin="round" stroke-dasharray="" fill="none"/>
+<polyline points="130.00,275.69 154.67,285.17 179.33,351.81 204.00,392.80 228.67,417.57 253.33,432.59 278.00,442.26 302.67,455.18 327.33,460.48 352.00,461.81 376.67,461.65 401.33,461.62 426.00,465.53 450.67,463.47 475.33,458.44 500.00,452.46 524.67,446.92 549.33,444.86 574.00,439.48 598.67,432.92 623.33,426.65 648.00,421.59 672.67,425.25 697.33,423.51 722.00,419.07 746.67,413.78 771.33,408.86 796.00,401.64 820.67,392.50 845.33,382.92 870.00,373.93" stroke="#007569" stroke-width="3.5" stroke-linejoin="round" stroke-dasharray="" fill="none"/>
+<circle cx="426.0" cy="471.2018436419263" r="6" fill="#ba4522" stroke="white" stroke-width="2"/>
+<circle cx="426.0" cy="465.5250186643367" r="6" fill="#007569" stroke="white" stroke-width="2"/>
+<text x="972" y="288" font-size="20" font-weight="400" text-anchor="start" font-family="Arial,Hiragino Sans GB,sans-serif" fill="#526a78">后推恢复   ·   5 N, 80 ms</text>
+<text x="972" y="346" font-size="32" font-weight="700" text-anchor="start" font-family="Arial,Hiragino Sans GB,sans-serif" fill="#007569">4.9934%  →  5.0615%</text>
+<text x="972" y="396" font-size="22" font-weight="400" text-anchor="start" font-family="Arial,Hiragino Sans GB,sans-serif" fill="#163344">5,847 ms  →  5,847 ms</text>
+<text x="972" y="456" font-size="21" font-weight="400" text-anchor="start" font-family="Arial,Hiragino Sans GB,sans-serif" fill="#163344">比筛查线高 0.0615 个百分点</text>
+<text x="972" y="486" font-size="17" font-weight="400" text-anchor="start" font-family="Arial,Hiragino Sans GB,sans-serif" fill="#526a78">Above the simulation threshold</text>
+<rect x="60" y="551" width="1320" height="1" rx="3" fill="#cbd5d4"/>
+<text x="60" y="600" font-size="26" font-weight="700" text-anchor="start" font-family="Arial,Hiragino Sans GB,sans-serif" fill="#163344">02    右踝俯仰   /   Right ankle pitch</text>
+<polyline points="130.00,854.00 870.00,854.00" stroke="#cbd5d4" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="" fill="none"/>
+<text x="110" y="860.0" font-size="18" font-weight="400" text-anchor="end" font-family="Arial,Hiragino Sans GB,sans-serif" fill="#526a78">3%</text>
+<polyline points="130.00,823.00 870.00,823.00" stroke="#163344" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="6 4" fill="none"/>
+<text x="110" y="829.0" font-size="18" font-weight="400" text-anchor="end" font-family="Arial,Hiragino Sans GB,sans-serif" fill="#163344">5%</text>
+<polyline points="130.00,776.50 870.00,776.50" stroke="#cbd5d4" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="" fill="none"/>
+<text x="110" y="782.5" font-size="18" font-weight="400" text-anchor="end" font-family="Arial,Hiragino Sans GB,sans-serif" fill="#526a78">8%</text>
+<polyline points="130.00,730.00 870.00,730.00" stroke="#cbd5d4" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="" fill="none"/>
+<text x="110" y="736.0" font-size="18" font-weight="400" text-anchor="end" font-family="Arial,Hiragino Sans GB,sans-serif" fill="#526a78">11%</text>
+<polyline points="130.00,683.50 870.00,683.50" stroke="#cbd5d4" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="" fill="none"/>
+<text x="110" y="689.5" font-size="18" font-weight="400" text-anchor="end" font-family="Arial,Hiragino Sans GB,sans-serif" fill="#526a78">14%</text>
+<polyline points="130.00,637.00 870.00,637.00" stroke="#cbd5d4" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="" fill="none"/>
+<text x="110" y="643.0" font-size="18" font-weight="400" text-anchor="end" font-family="Arial,Hiragino Sans GB,sans-serif" fill="#526a78">17%</text>
+<text x="130.0" y="885" font-size="18" font-weight="400" text-anchor="middle" font-family="Arial,Hiragino Sans GB,sans-serif" fill="#526a78">27070</text>
+<text x="253.33333333333331" y="885" font-size="18" font-weight="400" text-anchor="middle" font-family="Arial,Hiragino Sans GB,sans-serif" fill="#526a78">27075</text>
+<text x="376.66666666666663" y="885" font-size="18" font-weight="400" text-anchor="middle" font-family="Arial,Hiragino Sans GB,sans-serif" fill="#526a78">27080</text>
+<text x="500.0" y="885" font-size="18" font-weight="400" text-anchor="middle" font-family="Arial,Hiragino Sans GB,sans-serif" fill="#526a78">27085</text>
+<text x="623.3333333333333" y="885" font-size="18" font-weight="400" text-anchor="middle" font-family="Arial,Hiragino Sans GB,sans-serif" fill="#526a78">27090</text>
+<text x="746.6666666666666" y="885" font-size="18" font-weight="400" text-anchor="middle" font-family="Arial,Hiragino Sans GB,sans-serif" fill="#526a78">27095</text>
+<text x="870.0" y="885" font-size="18" font-weight="400" text-anchor="middle" font-family="Arial,Hiragino Sans GB,sans-serif" fill="#526a78">27100</text>
+<text x="918" y="885" font-size="17" font-weight="400" text-anchor="start" font-family="Arial,Hiragino Sans GB,sans-serif" fill="#526a78">ms</text>
+<polyline points="130.00,690.70 154.67,781.19 179.33,760.70 204.00,748.21 228.67,741.30 253.33,738.23 278.00,737.75 302.67,730.68 327.33,727.77 352.00,727.66 376.67,729.39 401.33,732.28 426.00,735.75 450.67,739.45 475.33,743.24 500.00,747.01 524.67,834.07 549.33,818.41 574.00,807.50 598.67,800.03 623.33,779.52 648.00,762.54 672.67,744.53 697.33,730.87 722.00,720.38 746.67,712.22 771.33,705.76 796.00,707.21 820.67,709.14 845.33,711.30 870.00,713.54" stroke="#ba4522" stroke-width="3.5" stroke-linejoin="round" stroke-dasharray="" fill="none"/>
+<polyline points="130.00,690.70 154.67,697.83 179.33,690.91 204.00,689.38 228.67,691.41 253.33,695.70 278.00,701.35 302.67,699.46 327.33,700.96 352.00,704.65 376.67,709.68 401.33,798.83 426.00,791.32 450.67,786.37 475.33,783.28 500.00,781.54 524.67,780.76 549.33,774.96 574.00,771.93 598.67,755.18 623.33,741.46 648.00,730.18 672.67,716.98 697.33,707.35 722.00,700.26 746.67,694.96 771.33,690.91 796.00,694.11 820.67,697.57 845.33,701.09 870.00,704.54" stroke="#007569" stroke-width="3.5" stroke-linejoin="round" stroke-dasharray="" fill="none"/>
+<circle cx="524.6666666666667" cy="834.0729002585333" r="6" fill="#ba4522" stroke="white" stroke-width="2"/>
+<circle cx="401.3333333333333" cy="798.8328243641923" r="6" fill="#007569" stroke="white" stroke-width="2"/>
+<text x="972" y="663" font-size="20" font-weight="400" text-anchor="start" font-family="Arial,Hiragino Sans GB,sans-serif" fill="#526a78">锯齿路面   ·   ±2 mm</text>
+<text x="972" y="721" font-size="32" font-weight="700" text-anchor="start" font-family="Arial,Hiragino Sans GB,sans-serif" fill="#007569">4.2856%  →  6.5592%</text>
+<text x="972" y="771" font-size="22" font-weight="400" text-anchor="start" font-family="Arial,Hiragino Sans GB,sans-serif" fill="#163344">27,086 ms  →  27,081 ms</text>
+<text x="972" y="831" font-size="21" font-weight="400" text-anchor="start" font-family="Arial,Hiragino Sans GB,sans-serif" fill="#163344">比筛查线高 1.5592 个百分点</text>
+<text x="972" y="861" font-size="17" font-weight="400" text-anchor="start" font-family="Arial,Hiragino Sans GB,sans-serif" fill="#526a78">Above the simulation threshold</text>
+<text x="60" y="946" font-size="19" font-weight="400" text-anchor="start" font-family="Arial,Hiragino Sans GB,sans-serif" fill="#526a78">各图纵轴刻度不同，圆点表示各版本最低值。   /   Different scales. Dots mark minima. Simulation only.</text>
+</svg>

@@ -1,0 +1,2 @@
+final 4.126175162542078 31132 True 6 1.683 0 ['L_sole', 'R_sole']
+identical flat poses and telemetry True {'trial': 'final', 'samples': 43300, 'pairs': 25, 'all_mm': np.float64(4.126175162542078), 'hardware_to_opposite_mm': np.float64(15.729482008570864), 'interval_start_ms': 31131, 'endpoint_min_mm': np.float64(4.126175162542078), 'travel_bound_mm': np.float64(0.7544969089443481), 'linear_bound_mm': np.float64(3.7489267080699045), 'uncertified_intervals': 0, 'goal_mm': 3, 'decision': 'CERTIFIED_LINEAR_ONLY'}

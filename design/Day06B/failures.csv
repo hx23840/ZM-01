@@ -1,0 +1,50 @@
+trial,case,group,walk,valid,gap_mm,tick_ms,pair,x_mm,y_mm,yaw_deg,peak_yaw_deg,tilt_deg,slip_mm,recovery_ms,limit_ms,margin_axis,min_reserve_pct,flags
+results,wave_95_40,surface,False,32,1.646979040775486,40349,L_sole/R_sole,863.47,-3.763,-0.0704,5.8966,3.518,0.424,,0,R_hip_roll,14.090863437655196,peak_yaw_deg gap
+results,saw_120_45,surface,False,32,0.25565994824587174,27832,L_sole/R_sole,790.724,-3.514,-0.6992,8.714,4.609,1.326,,0,R_ankle_pitch,8.10984904183857,peak_yaw_deg gap
+results,saw_130_35,surface,False,31,1.5308092865704939,20557,L_sole/R_sole,805.945,-5.059,-0.0291,10.4075,6.393,3.472,,0,L_ankle_pitch,0.8057000369101799,slip_mm peak_yaw_deg step gap
+results,trimmed_combined_83_holdout_0,aligned,False,32,2.849756647519597,15819,L_sole/R_sole,878.153,12.773,0.0245,4.899,4.878,0.771,,0,R_hip_roll,11.812502504584863,y_mm gap
+results,trimmed_combined_83_holdout_2,aligned,False,32,1.695335430148925,22419,L_sole/R_sole,820.004,10.664,0.2437,3.0875,4.978,0.998,,0,R_hip_roll,11.812502504584863,y_mm gap
+stance,varied_95_40,surface,False,31,4.196739002782189,18791,L_footbed/R_sole,848.768,3.013,0.0671,3.0133,5.104,3.297,,0,R_hip_roll,14.170669036504751,slip_mm step
+stance,saw_95_40,surface,False,31,3.2641126751578557,31787,L_sole/R_sole,793.366,-9.361,0.0966,8.0748,5.329,4.663,,2,L_ankle_pitch,0.0,slip_mm limit_ms peak_yaw_deg step
+stance,limit_3_R5,limit,False,4,4.431473557305068,2132,L_sole/R_sole,75.891,1.126,-6.9193,6.9193,9.995,0.831,,0,R_knee,0.7575099872636637,collision_or_fault
+stance,edge_150_2_L,boundary,False,6,4.431473557305068,2132,L_sole/R_sole,155.56,-2.214,0.1762,2.451,10.01,0.9,1285,0,L_knee,7.973514640888907,tilt_deg
+stance,edge_150_3_R,boundary,False,6,4.148001319236745,11168,L_footbed/R_sole,166.974,-7.578,-3.1257,4.1162,10.543,0.922,1420,0,R_knee,1.7742275658606261,tilt_deg
+stance,stress_150_2_L_11,stress,False,6,4.48430368138405,2135,L_sole/R_sole,155.608,-1.285,0.2029,2.5626,10.02,0.885,1290,0,L_knee,8.210571100355118,tilt_deg
+stance,stress_150_2_L_47,stress,False,6,4.870798353966857,7320,L_sole/R_sole,156.038,-2.723,0.0715,2.7911,10.121,0.918,1290,0,L_knee,1.394662494245748,tilt_deg
+stance,stress_150_2_L_83,stress,False,5,4.389032710264623,2136,L_sole/R_sole,155.765,-2.298,0.2403,2.5628,10.111,0.911,1295,0,L_knee,1.9374010431067845,tilt_deg step
+stance,stress_150_2_L_201,stress,False,6,3.9158012901402417,9383,L_sole/R_footbed,157.046,1.719,0.8408,2.3686,10.216,0.899,1425,0,L_knee,0.009651053319668215,tilt_deg
+stance,stress_150_2_L_607,stress,False,5,4.184243240379363,9382,L_sole/R_footbed,156.69,2.657,1.3054,2.8234,10.205,0.9,1395,0,L_knee,0.8764959635786823,tilt_deg step
+stance,stress_150_3_R_11,stress,False,6,4.205666849509881,11173,L_footbed/R_sole,167.096,-5.062,-1.6276,2.5334,10.338,0.936,1430,4,R_knee,0.0,tilt_deg limit_ms
+stance,stress_150_3_R_23,stress,False,6,3.8673755667261513,11158,L_footbed/R_sole,166.883,-6.062,-2.5404,3.4239,10.371,0.9,1405,1,R_knee,0.0,tilt_deg limit_ms
+stance,stress_150_3_R_47,stress,False,6,4.3379509531149045,11155,L_footbed/R_sole,166.499,-6.982,-2.4719,3.4544,10.396,0.926,1410,2,R_knee,0.0,tilt_deg limit_ms
+stance,stress_150_3_R_83,stress,False,6,4.108881157987195,11281,L_footbed/R_sole,168.118,-5.594,-2.328,3.3731,10.784,0.922,1375,1,R_knee,0.0,tilt_deg limit_ms
+stance,stress_150_3_R_101,stress,False,6,4.088593232577387,2137,L_sole/R_sole,164.31,-1.599,-0.2662,2.3844,10.014,0.883,1290,0,R_knee,7.231669621650594,tilt_deg
+stance,stress_150_3_R_137,stress,False,6,4.338678212080791,2135,L_sole/R_sole,167.314,-9.149,-2.8091,3.8737,10.557,0.945,1425,2,R_knee,0.0,tilt_deg limit_ms
+stance,stress_150_3_R_201,stress,False,6,4.23217309350858,2133,L_sole/R_sole,166.058,-7.449,-3.2747,4.2425,10.672,0.916,1450,3,R_knee,0.0,tilt_deg limit_ms
+stance,stress_150_3_R_503,stress,False,6,4.46335978628677,2133,L_sole/R_sole,164.285,-0.121,0.4575,2.8118,10.091,0.93,1270,0,R_knee,4.436786809035891,tilt_deg
+stance,stress_150_3_R_607,stress,False,6,4.18149069020167,11163,L_footbed/R_sole,166.31,-6.258,-2.3111,3.2945,10.301,0.907,1395,1,R_knee,0.0,tilt_deg limit_ms
+stance,cap85_150_3_R_201,cap,False,6,4.23217309350858,2133,L_sole/R_sole,166.058,-7.449,-3.2747,4.2425,10.672,0.916,1450,3,R_knee,0.0,tilt_deg limit_ms
+stance,trimmed_combined_83_holdout_0,aligned,False,32,4.38903271026461,2136,L_sole/R_sole,845.025,11.818,0.2336,1.0443,4.871,1.193,,0,R_knee,10.128574403583121,y_mm
+stance,trimmed_combined_83_holdout_2,aligned,False,32,4.385551194501096,12960,L_sole/R_footbed,838.657,11.625,0.2631,2.5985,4.609,1.422,,0,L_hip_roll,10.370920663954413,y_mm
+stance,new_stress_150_2_L_701,stress,False,6,4.322748773326442,2132,L_sole/R_sole,155.78,2.84,0.5994,2.2258,10.06,0.889,1415,0,L_knee,5.737826020046458,tilt_deg
+stance,new_stress_150_2_L_809,stress,False,5,4.406383334939576,7336,L_footbed/R_sole,155.982,0.153,0.3254,2.6741,10.244,0.917,1295,0,L_knee,2.3177267801838264,tilt_deg step
+stance,new_stress_150_3_R_1009,stress,False,6,4.090517332956205,2136,L_sole/R_sole,165.809,-3.27,-1.3006,2.477,10.291,0.931,1450,0,R_knee,1.461708531168584,tilt_deg
+stance,new_stress_150_3_R_701,stress,False,5,4.322748773326442,2132,L_sole/R_sole,168.155,-2.222,-0.6478,2.4124,10.686,0.899,1370,0,R_knee,1.4596857576960633,tilt_deg step
+stance,new_stress_150_3_R_809,stress,False,5,3.696022310012151,11169,L_footbed/R_sole,165.58,-3.625,-1.5229,2.5448,10.416,0.936,1450,0,R_knee,0.41083202167887967,tilt_deg step
+stance,new_stress_150_3_R_907,stress,False,6,4.349030277200365,11162,L_footbed/R_sole,166.796,-7.329,-2.5179,3.5187,10.367,0.922,1410,0,R_knee,1.659430446896415,tilt_deg
+stance,test_stress_150_3_R_1123,stress,False,6,4.925482382475306,10924,L_sole/R_sole,160.756,2.057,0.4884,3.0311,10.268,0.903,1295,0,R_knee,4.167653883317167,tilt_deg
+stance,test_stress_150_2_L_1123,stress,False,5,4.898361980961398,7325,L_sole/R_sole,155.788,-0.477,0.3069,2.7219,10.257,0.905,1295,0,L_knee,3.13542146822777,tilt_deg step
+stance,test_stress_150_3_R_1237,stress,False,6,3.906375291833993,11157,L_footbed/R_sole,166.348,-5.689,-2.5233,3.5626,10.466,0.917,1420,7,R_knee,0.0,tilt_deg limit_ms
+stance,test_stress_150_2_L_1237,stress,False,6,4.230530543013571,9432,L_sole/R_footbed,157.156,2.802,1.0121,2.4868,10.286,0.935,1435,1,L_knee,0.0,tilt_deg limit_ms
+stance,test_stress_150_3_R_1483,stress,False,5,4.50998540839843,2132,L_sole/R_sole,168.689,-4.34,-0.6784,2.2614,10.703,0.911,1370,0,R_knee,3.2045318069546704,tilt_deg step
+stance,test_stress_150_2_L_1483,stress,False,6,4.50998540839843,2132,L_sole/R_sole,157.141,-0.104,0.3092,2.4044,10.173,0.926,1295,0,L_knee,3.323451943911611,tilt_deg
+balanced,saw_95_40,surface,False,32,3.646559815590335,40345,L_footbed/R_sole,796.125,-3.983,0.091,5.4021,5.372,0.882,,0,L_ankle_pitch,6.835617015683047,peak_yaw_deg
+balanced,trimmed_combined_83_holdout_2,aligned,False,32,3.9888113603804434,18807,L_footbed/R_sole,817.081,10.98,0.2249,1.9906,4.989,0.987,,0,L_hip_roll,9.831522924996726,y_mm
+balanced,new_stress_150_3_R_809,stress,False,5,4.269321583389153,10894,L_sole/R_sole,164.05,0.351,0.1066,0.6407,9.023,0.884,1170,0,R_hip_roll,14.369195984830984,step
+candidate,trimmed_combined_47_holdout_0,aligned,False,32,3.7883415015665833,36638,L_footbed/R_sole,830.937,3.198,-0.1904,5.5945,4.725,0.887,,0,R_hip_roll,10.101415307653458,peak_yaw_deg
+candidate,trimmed_combined_83_holdout_0,aligned,False,32,3.789019876308827,2137,L_sole/R_sole,843.005,11.028,0.1631,1.2769,4.706,0.892,,0,L_hip_roll,9.811856761866583,y_mm
+candidate,trimmed_combined_83_holdout_2,aligned,False,32,3.789019876308827,2137,L_sole/R_sole,836.715,11.405,0.1071,2.0467,4.44,1.261,,0,L_hip_roll,10.82512868669808,y_mm
+candidate,new_stress_150_3_R_809,stress,False,5,3.7731199885463886,2134,L_sole/R_sole,163.941,0.662,0.0738,0.5645,9.04,0.898,1175,0,R_hip_roll,12.480562454046007,step
+midpoint,trimmed_combined_83_holdout_0,aligned,False,32,3.948701204889377,33124,L_footbed/R_sole,837.277,11.959,0.136,2.9893,4.706,1.188,,0,R_hip_roll,10.572271997840547,y_mm
+midpoint,trimmed_combined_83_holdout_2,aligned,False,32,3.843400188903662,32821,L_sole/R_sole,826.104,10.485,0.1256,1.4748,4.506,1.872,,0,L_hip_roll,8.496794295727389,y_mm
+midpoint,new_stress_150_3_R_809,stress,False,5,4.145889718971977,10894,L_sole/R_sole,164.04,0.06,0.0965,0.5706,8.961,0.889,1165,0,R_hip_roll,13.624813550723951,step

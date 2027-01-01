@@ -1,0 +1,8 @@
+source stress_390_2_L_307 True 6 310 -5.075 0.7511 3.648 3.038 3.038 0
+hip1 stress_390_2_L_307 True 6 310 -5.24 0.8063 3.447 5.375 5.375 20
+lift1 new_stress_150_3_R_809 True 6 100 -0.148 0.5622 4.157 13.625 15.762 0
+hip1 stress_390_3_R_401 True 6 320 1.744 0.4449 3.358 5.908 5.908 20
+source new_stress_150_3_R_809 False 5 95 0.06 0.5706 4.146 13.625 15.744 0
+hip1 test_stress_390_2_L_1367 True 6 310 -4.914 0.8137 3.585 6.107 6.107 20
+half trimmed_combined_83_holdout_2 True 32 210 2.762 2.1552 4.03 9.674 9.674 0
+half trimmed_combined_83_holdout_0 True 32 215 2.377 3.2867 4.068 4.833 10.678 0

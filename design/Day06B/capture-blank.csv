@@ -1,0 +1,2 @@
+cycle,lane,id,write_start_us,write_end_us,write_valid,tx_start_us,tx_end_us,rx_start_us,rx_end_us,compute_end_us,request_hex,reply_hex,imu_fresh,foot_fresh,fault
+,,,,,,,,,,,,,,,

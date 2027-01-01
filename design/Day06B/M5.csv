@@ -1,0 +1,5 @@
+trial,critical_ms,lower_mm,total_loss_ceiling_mm,left_inward_mm,right_inward_mm,left_flex_mm,right_flex_mm,pair_uncertainty_mm,motion_error_mm,unit,lot,fixture,calibration,raw_evidence,reference_pose,reviewer
+0,31126,0.625519255079038,-0.37448074492096195,,,,,,,,,,,,,
+balanced,31131,3.9323639192773974,2.9323639192773974,,,,,,,,,,,,,
+candidate,31131,3.4008252837944624,2.4008252837944624,,,,,,,,,,,,,
+midpoint,31131,3.7489267080699045,2.7489267080699045,,,,,,,,,,,,,

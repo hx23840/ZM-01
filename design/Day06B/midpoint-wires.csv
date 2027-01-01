@@ -1,0 +1,11 @@
+width_mm,section,branch,OD_mm,samples,segment0,part,gap_mm,censored,worst,first_overlap,overlaps,max_path_mm,at_length,budget_mm,study_mm,residual_mm
+66,T02,L_torso_to_hip,3,8660,3,computer,0.5,False,t5,,0,192.56038,t36495,255,230,25
+66,T02,L_hip_axes,3,8660,0,L_M1_plug_b,0.55,False,t5,,0,114.34408,t35030,155,145,10
+66,T02,L_thigh,3,8660,0,L_M2_plug_a,0.384247,False,t5,,0,79.86126,t1235,115,105,10
+66,T02,L_knee,3,8660,0,L_M3_plug_b,0.55,False,t5,,0,119.19478,t37395,165,150,15
+66,T02,L_ankle,3,8660,0,L_M4_plug_a,0.55,False,t5,,0,102.55482,t41165,140,130,10
+66,T02,R_torso_to_hip,3,8660,3,computer,0.5,False,t5,,0,197.86132,t40235,255,235,20
+66,T02,R_hip_axes,3,8660,0,R_M1_plug_b,0.55,False,t5,,0,114.34413,t33245,155,145,10
+66,T02,R_thigh,3,8660,2,R_M3_plug_a,0.384247,False,t5,,0,79.86126,t39920,115,105,10
+66,T02,R_knee,3,8660,0,R_M3_plug_b,0.55,False,t5,,0,119.19478,t39175,165,150,15
+66,T02,R_ankle,3,8660,0,R_M4_plug_a,0.55,False,t5,,0,104.52725,t36510,140,130,10

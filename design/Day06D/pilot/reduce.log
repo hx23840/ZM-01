@@ -1,0 +1,4 @@
+reduce force_Swing_2_B True 5.06145 R_knee 5.06145 3.9718 -2.066 0.9978 0 134 0
+reduce force_Swing_3_B True 7.04529 L_knee 7.04529 3.9718 -0.825 1.0519 0 134 0
+reduce2 force_Swing_3_B True 7.04529 L_knee 7.04529 3.9718 -0.778 1.0519 0 134 0
+reduce2 force_Swing_2_B True 5.06145 R_knee 5.06145 3.9718 -1.935 0.9978 0 134 0

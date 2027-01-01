@@ -2,6 +2,12 @@
 
 I'm building a desktop robot with AI, starting with the part that touches the ground. My goal is a robot that can take steps, roll across a workbench and launch a small, independent drone. I want to share the drawings, tests and failed prints along the way.
 
+## Day 6 · The shoes came within a millimeter
+
+[Day 6 engineering log](design/Day06.md) · [中文评审](design/Day06D/README.md) · [Matched runs](design/Day06D/matched.csv) · [Replay archives](https://github.com/hx23840/ZM-01/releases/tag/day6)
+
+Moving the feet apart alone cost 34 walking tests. Coordinating foot placement and weight transfer, then correcting recovery and joint feedback, brought all 124 simulations back within the walking limits. The right knee clears our 5% torque reserve screen by just 0.0615 percentage points. Hardware validation is pending.
+
 ## Day 5 · What a 1 ms gap revealed
 
 [Review](experiments/W15/README.md) · [中文评审](experiments/W15/README.zh.md) · [Video](experiments/W15/Day05.mp4) · [Reproduce](experiments/W15/RUN.md)

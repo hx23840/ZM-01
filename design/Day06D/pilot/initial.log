@@ -1,0 +1,5 @@
+initial force_Swing_2_B True 4.68982 R_knee 4.68982 3.9718 -1.975 1.0406 0 134 0
+initial force_Swing_3_B True 6.59518 L_knee 6.59518 3.9718 -0.703 1.1482 0 134 0
+initial saw_120_45 True 6.55917 R_ankle_pitch 6.55917 3.8205 -6.676 3.8617 0 0 14
+initial saw_95_40 True 6.34272 L_ankle_pitch 9.02393 3.7725 -2.631 3.5925 0 0 28
+initial four True 11.93836 R_hip_roll 16.31341 3.7186 -3.77 4.7151 0 0 8

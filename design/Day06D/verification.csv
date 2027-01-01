@@ -1,0 +1,24 @@
+check,actual,evidence
+124 matched inputs and frozen 6D policy,124,SIMULATION
+original walking gates,124,SIMULATION
+sub-5 pairs,0,SIMULATION
+R_knee_min_pct,5.061451389275232,SIMULATION
+R_ankle_pitch_min_pct,6.55917262166501,SIMULATION
+steps including 50+6,1372,SIMULATION
+physics samples,2966615,SIMULATION
+gap_mm,3.3398414712681963,SIMULATION
+R_hip_pct,5.375377283569409,SIMULATION
+L_hip_pct,5.9081475630508455,SIMULATION
+old_step4_ms,100,SIMULATION
+new_step4_ms,100,SIMULATION
+same-tick events,40,SIMULATION
+unique traces,31,SIMULATION
+leg joint samples independently checked,29666150,SIMULATION
+signed coverage,100,SIMULATION
+T02 identical to 6B,43300,SIMULATION
+T02 linear bound mm,3.7489267080699045,SIMULATION
+unchanged case outcomes,119,SIMULATION
+matched pilot cases,5,SIMULATION
+retained prior cells,100,SIMULATION
+knee_paired_ticks,241,SIMULATION
+ankle_paired_ticks,241,SIMULATION

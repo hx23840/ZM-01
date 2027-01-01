@@ -1,0 +1,17 @@
+width_mm,bolt,x_mm,y_mm,original_y_mm,offset_to_nearest_hole_mm,radial_fit_mm,head_fit_mm,decision
+66,L_hip_fork_a_bolt0,25.5,27.5,27.5,0.0,0.2,0.3,NOMINAL
+66,L_hip_fork_a_bolt1,25.5,38.5,38.5,0.0,0.2,0.3,NOMINAL
+66,L_hip_fork_b_bolt0,-25.5,27.5,27.5,0.0,0.2,0.3,NOMINAL
+66,L_hip_fork_b_bolt1,-25.5,38.5,38.5,0.0,0.2,0.3,NOMINAL
+66,R_hip_fork_a_bolt0,25.5,-38.5,-38.5,0.0,0.2,0.3,NOMINAL
+66,R_hip_fork_a_bolt1,25.5,-27.5,-27.5,0.0,0.2,0.3,NOMINAL
+66,R_hip_fork_b_bolt0,-25.5,-38.5,-38.5,0.0,0.2,0.3,NOMINAL
+66,R_hip_fork_b_bolt1,-25.5,-27.5,-27.5,0.0,0.2,0.3,NOMINAL
+80,L_hip_fork_a_bolt0,25.5,34.5,27.5,4.0,-3.8,-3.7,RELOCATE
+80,L_hip_fork_a_bolt1,25.5,45.5,38.5,7.0,-6.8,-6.7,RELOCATE
+80,L_hip_fork_b_bolt0,-25.5,34.5,27.5,4.0,-3.8,-3.7,RELOCATE
+80,L_hip_fork_b_bolt1,-25.5,45.5,38.5,7.0,-6.8,-6.7,RELOCATE
+80,R_hip_fork_a_bolt0,25.5,-45.5,-38.5,7.0,-6.8,-6.7,RELOCATE
+80,R_hip_fork_a_bolt1,25.5,-34.5,-27.5,4.0,-3.8,-3.7,RELOCATE
+80,R_hip_fork_b_bolt0,-25.5,-45.5,-38.5,7.0,-6.8,-6.7,RELOCATE
+80,R_hip_fork_b_bolt1,-25.5,-34.5,-27.5,4.0,-3.8,-3.7,RELOCATE

@@ -1,0 +1,22 @@
+﻿标识 ID,依据 Source,验收方法 Acceptance,结果 Finding,证据 Evidence,接收方与用途 Consumer and use,结论 Status
+P03.T02.a,SDS §2,"预站 Stand 30 s, t>0.2 s each foot >1 N, tilt <5°","13.22 / 13.27 N min, 0.6904° max",T02.csv,步态初态 Gait initialization,SIM PASS
+P03.T02.b,SDS §2,"支撑 Support >5 N, swing <0.5 N, clearance >3 mm together ≥100 ms per step",410/390/390/385/390/385 ms,T02-steps.csv,摆脚轨迹 Swing trajectory,SIM PASS
+P03.T02.c,SDS §2,"每步前进 Advance >10 mm, support drift ≤3 mm","30.554 mm min, 0.160 mm max",T02-steps.csv,落点与防滑 Placement and slip,SIM PASS
+P03.T02.d,SDS §2,"交替 Alternate 6, each foot >1 N at end, final 1 s X and Y span <1 mm","LRLRLR, 12.925 N min, 0.0759 / 0.0481 mm",T02.csv,停止状态 Stop controller,SIM PASS
+P03.T02.e,SDS §2,"倾角 Tilt <10°, no invalid commands, abort if tilt >30° or base <160 mm","1.690°, 0 invalid, no abort, 0 ms saturation",T02.json,回归基线 Regression reference,SIM PASS
+G1.Q02,"Plan §1–2, SDS Q02","真实轴位与支架校核 Fit real axes, ears and rear supports, compare 66/80 mm clearance and sweep","0/30 mounts, 0/29 disc checks, 4 rear proxies 6 vs 5 mm","interfaces.csv + W13/results/{case,disc}_review.csv",机构选尺寸 Mechanical sizing,BLOCKED
+G1.I02,SDS I02 + W13/W15,核对型号 Match physical revision and measurements to each axis,"SDS leg C018 → W15 leg C001, upper C018",interfaces.csv,驱动证据分型号 Separate test data by model,OPEN
+G1.Q03.a,W15 release + 24 additional runs,"覆盖每轴峰值、整段均方根与速度 Cover peak, run RMS and speed by axis","15 axes, 124 runs, 10 derating cases separate (9 passed)",axes-124.csv + W15/results/loss.csv,台架覆盖范围 Bench coverage,SIM ONLY
+G1.Q03.b,W14/W15 internal screen,侧推余量 Lateral reserve ≥5% for screened joints,R_knee 4.6051% at 390 ms seed 1237,below-5pct.csv,复核右膝 Knee review,BELOW SCREEN
+G1.Q03.c,SDS Q03 + W14 BENCH,"实测下界 Measured lower bounds after uncertainty, peak ≥ demand/0.95 and continuous > run RMS, trace, thermal, supply and delay checks","0/26 rows, knee through 3.00961 rad/s",bench-targets.csv + input-26.csv,选型前复核 Drive review,BLOCKED
+G1.I04,SDS I04 + W13,"同负载比较 Compare 50/200 Hz with measured round trip, IMU timing and worst cycle","4.35 ms read-only ideal, no measured full cycle",W13/INTERFACES.md,控制周期与反馈 Timing and feedback,OPEN
+G2.Q05,SDS Q05,"实测上体质量及惯量 Replace estimates, repeat T02/T07",2.769075 kg model only,bodies.csv,上体和电池布局 Upper body and battery,OPEN
+G2.LOAD,Plan G2 engineering input,同版反力及材料允许值 Version-matched reaction loads and material allowables,W12 historical loads only,W12/results/limited/loads.csv,结构核算 Structural sizing,OPEN
+G2.I06,SDS I06,"同步测量 Supply transients, temperature and supported loss-of-power tests",无实测 No hardware traces,W14/BENCH.md,电源规格 Power rating,OPEN
+P08.T07.a,SDS T07/I01,"失联 Link loss, no fresh gait, measure stop, no auto-resume, manual confirmation",无同版完整证据 No complete W15 record,SDS §7,停机与恢复 Stop and recovery,OPEN
+P08.T07.b,SDS T07,"接触异常 Contact fault, measure stop, no auto-resume, manual confirmation",无同版完整证据 No complete W15 record,SDS §7,停机与恢复 Stop and recovery,OPEN
+P08.T07.c,SDS T07,"边界未知 Unknown boundary, measure stop, no auto-resume, manual confirmation",无同版完整证据 No complete W15 record,SDS §7,停机与恢复 Stop and recovery,OPEN
+P08.T07.d,SDS T07,"过温 Overtemperature, measure stop, no auto-resume, manual confirmation",无同版完整证据 No complete W15 record,SDS §7,停机与恢复 Stop and recovery,OPEN
+P08.T07.e,SDS T07/I01,"复位 Reset, reject stale commands, measure stop, no auto-resume, manual confirmation",无同版完整证据 No complete W15 record,SDS §7,停机与恢复 Stop and recovery,OPEN
+G3.P03/P08,"Plan G3, SDS §2/7","配重双腿及真实上体 Physical T02/T07, no support load",未实测 No physical results,SDS §2/7,实机步行 Alpha walking,OPEN
+P10.T09,"SDS T09, Plan DVT","独立复现 W01 independent run, external kit assembly before release","W01 rerun documented, W15 local repeat identical, no external assembly",repeat.py + SDS §7,外部复现 Kit verification,PARTIAL

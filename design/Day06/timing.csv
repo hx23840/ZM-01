@@ -1,0 +1,5 @@
+axes,period_us,Hz,assumption,baud,frame_bits,write_us,request_us,success_reply_us,read_floor_us,wire_floor_us,best_slack_us,unallocated_per_reply_us,turn_wait_assumed_us_each,misses,assumed_timeout_us_each,retries_in_period,assumed_guard_us,scenario_us,scenario_slack_us,turnaround_max_us,wait_max_us,IMU_max_us,compute_max_us,possible_parallel,worst_cycle_us,worst_slack_us,servo_response_us,decision
+10,5000,200,wire only,1000000,10,880,800,2100,2900,3780,1220,122.0,0,0,1000,0,0,3780,1220,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,SPI IMU vs UART uncredited,UNKNOWN,UNKNOWN,UNKNOWN,MEASURE
+10,20000,50,wire only,1000000,10,880,800,2100,2900,3780,16220,1622.0,0,0,1000,0,0,3780,16220,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,SPI IMU vs UART uncredited,UNKNOWN,UNKNOWN,UNKNOWN,MEASURE
+15,5000,200,wire only,1000000,10,1280,1200,3150,4350,5630,-630,-42.0,0,0,1000,0,0,5630,-630,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,SPI IMU vs UART uncredited,UNKNOWN,UNKNOWN,UNKNOWN,REJECT_SCHEDULE
+15,20000,50,wire only,1000000,10,1280,1200,3150,4350,5630,14370,958.0,0,0,1000,0,0,5630,14370,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,SPI IMU vs UART uncredited,UNKNOWN,UNKNOWN,UNKNOWN,MEASURE

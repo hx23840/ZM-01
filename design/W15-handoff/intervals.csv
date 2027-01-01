@@ -1,0 +1,14 @@
+axis,speed_high_rad_s,lower_rad_s,lower_closed,through_rad_s,directions,torque_signs
+R_hip_roll,1,0,True,0.87051,both,+ and -
+R_hip_pitch,1,0,True,1,both,+ and -
+R_hip_pitch,2,1,False,2,both,+ and -
+R_hip_pitch,3,2,False,2.44564,both,+ and -
+R_knee,1,0,True,1,both,+ and -
+R_knee,2,1,False,2,both,+ and -
+R_knee,3,2,False,3,both,+ and -
+R_knee,4,3,False,3.00961,both,+ and -
+R_ankle_pitch,1,0,True,1,both,+ and -
+R_ankle_pitch,2,1,False,2,both,+ and -
+R_ankle_pitch,3,2,False,2.89088,both,+ and -
+R_shoulder,1,0,True,1,both,+ and -
+R_shoulder,2,1,False,1.75589,both,+ and -

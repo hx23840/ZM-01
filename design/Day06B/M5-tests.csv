@@ -1,0 +1,13 @@
+trial,test,result
+0,example,HOLD
+0,unknown,INVALID
+0,excess,HOLD
+balanced,example,DIMENSION_REVIEW_ONLY
+balanced,unknown,INVALID
+balanced,excess,HOLD
+candidate,example,DIMENSION_REVIEW_ONLY
+candidate,unknown,INVALID
+candidate,excess,HOLD
+midpoint,example,DIMENSION_REVIEW_ONLY
+midpoint,unknown,INVALID
+midpoint,excess,HOLD

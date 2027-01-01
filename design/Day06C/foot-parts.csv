@@ -1,0 +1,11 @@
+link,parts,count,lo_mm,hi_mm
+L_ankle_roll,L_sole,1,-40.0 -28.0 -64.0,72.0 28.0 -56.0
+L_ankle_roll,L_footbed,1,-40.0 -28.0 -56.0,72.0 28.0 -44.0
+L_ankle_roll,L_toe,1,21.0 -27.5 -44.0,71.0 27.5 -22.0
+L_ankle_roll,L_heel,1,-39.5 -25.0 -44.0,-22.5 25.0 -23.0
+L_ankle_roll,L_M5 L_foot_rear_keeper L_M5_M2_b L_M5_plug_b L_M5_M2_a L_M5_plug_a L_foot_cradle L_heel_stud_b L_heel_stud_a L_toe_stud_b L_toe_stud_a L_foot_cradle_stud_b L_foot_cradle_stud_a,13,-32.89915 -16.399788 -60.3,60.9 16.399788 10.11
+R_ankle_roll,R_sole,1,-40.0 -28.0 -64.0,72.0 28.0 -56.0
+R_ankle_roll,R_footbed,1,-40.0 -28.0 -56.0,72.0 28.0 -44.0
+R_ankle_roll,R_toe,1,21.0 -27.5 -44.0,71.0 27.5 -22.0
+R_ankle_roll,R_heel,1,-39.5 -25.0 -44.0,-22.5 25.0 -23.0
+R_ankle_roll,R_M5 R_foot_rear_keeper R_M5_M2_b R_M5_plug_b R_M5_M2_a R_M5_plug_a R_foot_cradle R_heel_stud_b R_heel_stud_a R_toe_stud_b R_toe_stud_a R_foot_cradle_stud_b R_foot_cradle_stud_a,13,-32.89915 -16.399788 -60.3,60.9 16.399788 10.11

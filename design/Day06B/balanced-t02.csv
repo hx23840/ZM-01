@@ -1,0 +1,2 @@
+trial,kg,gap_mm,at_ms,mesh_mm,mesh_ms,parts,queries,stance_tilt_deg,stance_min_N,air_ms,slip_mm,tilt_deg,x_mm,drift_mm,limit_ms,T02,gap_screen
+balanced,2.769074928519745,4.307537340847529,31132,4.310065397046474,31132,L_sole/R_sole,3,0.6827219442097769,13.221282602176053,385,0.174,1.696,172.929,0.09479876219648986,0,PASS,PASS

@@ -1,0 +1,16 @@
+joint,parent,parent_offset_xyz_mm,axis_local,range_deg,model,support,screws,physical_fit
+L_hip_roll,base,0.0 33.0 0.0,1 0 0,-18 18,ST-3250-C001,L_roll_cradle,L_M1_M2_a L_M1_M2_b,MISSING
+R_hip_roll,base,0.0 -33.0 0.0,1 0 0,-18 18,ST-3250-C001,R_roll_cradle,R_M1_M2_a R_M1_M2_b,MISSING
+L_shoulder,base,0.0 106.0 137.0,0 1 0,-50 45,ST-3215-C018,L_arm_cradle,L_shoulder_M2_a L_shoulder_M2_b,MISSING
+R_shoulder,base,0.0 -106.0 137.0,0 1 0,-50 45,ST-3215-C018,R_arm_cradle,R_shoulder_M2_a R_shoulder_M2_b,MISSING
+neck,base,0.0 0.0 170.0,0 0 1,-45 45,ST-3215-C018,neck_mount,neck_M2_a neck_M2_b,MISSING
+L_hip_pitch,L_hip_roll,0.0 0.0 -38.0,0 1 0,-60 20,ST-3250-C001,L_thigh_cradle,L_M2_M2_a L_M2_M2_b,MISSING
+L_knee,L_hip_pitch,0.0 0.0 -100.0,0 1 0,0 90,ST-3250-C001,L_thigh_cradle,L_M3_M2_a L_M3_M2_b,MISSING
+L_ankle_pitch,L_knee,0.0 0.0 -100.0,0 1 0,-38 28,ST-3250-C001,L_shin_cradle,L_M4_M2_a L_M4_M2_b,MISSING
+L_ankle_roll,L_ankle_pitch,0.0 0.0 -38.0,1 0 0,-15 15,ST-3250-C001,L_foot_cradle,L_M5_M2_a L_M5_M2_b,MISSING
+R_hip_pitch,R_hip_roll,0.0 0.0 -38.0,0 1 0,-60 20,ST-3250-C001,R_thigh_cradle,R_M2_M2_a R_M2_M2_b,MISSING
+R_knee,R_hip_pitch,0.0 0.0 -100.0,0 1 0,0 90,ST-3250-C001,R_thigh_cradle,R_M3_M2_a R_M3_M2_b,MISSING
+R_ankle_pitch,R_knee,0.0 0.0 -100.0,0 1 0,-38 28,ST-3250-C001,R_shin_cradle,R_M4_M2_a R_M4_M2_b,MISSING
+R_ankle_roll,R_ankle_pitch,0.0 0.0 -38.0,1 0 0,-15 15,ST-3250-C001,R_foot_cradle,R_M5_M2_a R_M5_M2_b,MISSING
+L_elbow,L_shoulder,0.0 0.0 -90.0,0 1 0,-85 0,ST-3215-C018,L_arm_cradle,L_elbow_M2_a L_elbow_M2_b,MISSING
+R_elbow,R_shoulder,0.0 0.0 -90.0,0 1 0,-85 0,ST-3215-C018,R_arm_cradle,R_elbow_M2_a R_elbow_M2_b,MISSING

@@ -1,0 +1,15 @@
+check,actual,evidence
+124 unchanged inputs and controls,124,SIMULATION
+original walking gates,124,SIMULATION
+pre-existing low reserve only,2,SIMULATION
+gap_mm,3.3398414712681963,SIMULATION
+R_hip_pct,5.375377283569409,SIMULATION
+L_hip_pct,5.9081475630508455,SIMULATION
+old_step4_ms,95,SIMULATION
+new_step4_ms,100,SIMULATION
+same-tick events,40,SIMULATION
+unique traces,31,SIMULATION
+signed coverage,100,SIMULATION
+T02 identical to 6B,43300,SIMULATION
+T02 linear bound mm,3.7489267080699045,SIMULATION
+trim pilot matches replay,8,SIMULATION

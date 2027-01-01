@@ -1,0 +1,19 @@
+check,observed,status
+unchanged_day06,all original manifest hashes,CHECKED_OFFLINE
+local_markdown_targets,resolved,CHECKED_OFFLINE
+balanced_geometry,"327 proxy pairs, 10 routes, min cable 0.384247 mm",CHECKED_OFFLINE
+candidate_geometry,"327 proxy pairs, 10 routes, min cable 0.384247 mm",CHECKED_OFFLINE
+midpoint_geometry,"327 proxy pairs, 10 routes, min cable 0.384247 mm",CHECKED_OFFLINE
+T02,"8 trials, raw 1 ms, 5 ms gates, 4 interval checks",CHECKED_OFFLINE
+results0_comparisons,"124 cases, 0 failed walking, 124 below 3 mm",CHECKED_OFFLINE
+results_comparisons,"124 cases, 5 failed walking, 23 below 3 mm",CHECKED_OFFLINE
+stance_comparisons,"124 cases, 34 failed walking, 0 below 3 mm",CHECKED_OFFLINE
+balanced_comparisons,"124 cases, 3 failed walking, 0 below 3 mm",CHECKED_OFFLINE
+candidate_comparisons,"124 cases, 4 failed walking, 0 below 3 mm",CHECKED_OFFLINE
+midpoint_comparisons,"124 cases, 3 failed walking, 0 below 3 mm",CHECKED_OFFLINE
+profiles.csv,"40 events, 33 distinct traces",CHECKED_OFFLINE
+candidate-profiles.csv,"40 events, 31 distinct traces",CHECKED_OFFLINE
+midpoint-profiles.csv,"40 events, 32 distinct traces",CHECKED_OFFLINE
+bench_inputs,"100 signed cells, no physical evidence",CHECKED_OFFLINE
+bus,"15/15 loss positions, inhibit at h=200 us. No electrical measurements",CHECKED_OFFLINE
+metrology_inputs,"unmeasured, not released",CHECKED_OFFLINE

@@ -1,0 +1,8 @@
+case,joint,reserve_pct,walk,peak_Nm,clip_ms
+stress_390_3_R_23,L_hip_roll,4.784002452877224,True,1.42323,0
+stress_390_3_R_307,L_hip_roll,4.893955482784175,True,1.483686,0
+stress_390_3_R_401,L_hip_roll,3.9236613015973067,True,1.476351,0
+stress_390_2_L_289,R_hip_roll,0.3865982602181435,True,1.488659,0
+stress_390_2_L_307,R_hip_roll,3.3349379107489856,True,1.472521,0
+stress_390_2_L_607,R_hip_roll,4.4265721086457335,True,1.432023,0
+test_stress_390_2_L_1367,R_hip_roll,2.6325300825829494,True,1.481448,0

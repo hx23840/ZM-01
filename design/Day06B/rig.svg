@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="870" viewBox="0 0 1440 870"><rect width="1440" height="870" fill="#f7f8f4"/>
+<text x="56" y="52" font-size="19" font-weight="700" text-anchor="start" font-family="Arial,Hiragino Sans GB,sans-serif" fill="#007569">ZM-01     /     G1     •     I02 + Q03     /     ST-3250-C001</text>
+<text x="56" y="115" font-size="42" font-weight="700" text-anchor="start" font-family="Arial,Hiragino Sans GB,sans-serif" fill="#163344">单轴台架要测输出轴上的扭矩</text>
+<text x="56" y="157" font-size="22" font-weight="400" text-anchor="start" font-family="Arial,Hiragino Sans GB,sans-serif" fill="#526a78">Single-axis measurement concept   /   Not a fabrication drawing</text>
+<polyline points="78.00,328.00 1360.00,328.00" stroke="#526a78" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="8 8" fill="none"/>
+<rect x="110" y="322" width="1200" height="12" rx="3" fill="#163344"/>
+<rect x="107" y="274" width="178" height="108" rx="3" fill="#163344"/>
+<text x="196.0" y="318" font-size="23" font-weight="700" text-anchor="middle" font-family="Arial,Hiragino Sans GB,sans-serif" fill="white">试件</text>
+<text x="196.0" y="350" font-size="18" font-weight="400" text-anchor="middle" font-family="Arial,Hiragino Sans GB,sans-serif" fill="white">C001</text>
+<rect x="120" y="382" width="152" height="18" rx="3" fill="#cbd5d4"/>
+<rect x="321" y="274" width="105" height="108" rx="3" fill="#526a78"/>
+<text x="373.5" y="318" font-size="23" font-weight="700" text-anchor="middle" font-family="Arial,Hiragino Sans GB,sans-serif" fill="white">联轴器</text>
+<text x="373.5" y="350" font-size="18" font-weight="400" text-anchor="middle" font-family="Arial,Hiragino Sans GB,sans-serif" fill="white">Coupling</text>
+<rect x="463" y="274" width="202" height="108" rx="3" fill="#007569"/>
+<text x="564.0" y="318" font-size="23" font-weight="700" text-anchor="middle" font-family="Arial,Hiragino Sans GB,sans-serif" fill="white">双向扭矩计</text>
+<text x="564.0" y="350" font-size="18" font-weight="400" text-anchor="middle" font-family="Arial,Hiragino Sans GB,sans-serif" fill="white">Torque sensor</text>
+<rect x="476" y="382" width="176" height="18" rx="3" fill="#cbd5d4"/>
+<rect x="708" y="274" width="145" height="108" rx="3" fill="#007569"/>
+<text x="780.5" y="318" font-size="23" font-weight="700" text-anchor="middle" font-family="Arial,Hiragino Sans GB,sans-serif" fill="white">编码器</text>
+<text x="780.5" y="350" font-size="18" font-weight="400" text-anchor="middle" font-family="Arial,Hiragino Sans GB,sans-serif" fill="white">Encoder</text>
+<rect x="721" y="382" width="119" height="18" rx="3" fill="#cbd5d4"/>
+<rect x="896" y="274" width="112" height="108" rx="3" fill="#526a78"/>
+<text x="952.0" y="318" font-size="23" font-weight="700" text-anchor="middle" font-family="Arial,Hiragino Sans GB,sans-serif" fill="white">支承</text>
+<text x="952.0" y="350" font-size="18" font-weight="400" text-anchor="middle" font-family="Arial,Hiragino Sans GB,sans-serif" fill="white">Bearing</text>
+<rect x="909" y="382" width="86" height="18" rx="3" fill="#cbd5d4"/>
+<rect x="1052" y="274" width="264" height="108" rx="3" fill="#163344"/>
+<text x="1184.0" y="318" font-size="23" font-weight="700" text-anchor="middle" font-family="Arial,Hiragino Sans GB,sans-serif" fill="white">加载机</text>
+<text x="1184.0" y="350" font-size="18" font-weight="400" text-anchor="middle" font-family="Arial,Hiragino Sans GB,sans-serif" fill="white">Dynamometer</text>
+<rect x="1065" y="382" width="238" height="18" rx="3" fill="#cbd5d4"/>
+<rect x="88" y="400" width="1251" height="9" rx="3" fill="#163344"/>
+<text x="196.0" y="230" font-size="20" font-weight="600" text-anchor="middle" font-family="Arial,Hiragino Sans GB,sans-serif" fill="#163344">端电压 · 电流 · 温度</text>
+<polyline points="196.00,241.00 196.00,266.00" stroke="#526a78" stroke-width="2" stroke-linejoin="round" stroke-dasharray="" fill="none"/>
+<text x="658.0" y="230" font-size="20" font-weight="600" text-anchor="middle" font-family="Arial,Hiragino Sans GB,sans-serif" fill="#163344">轴扭矩 · 角度 · 转速</text>
+<polyline points="658.00,241.00 658.00,266.00" stroke="#526a78" stroke-width="2" stroke-linejoin="round" stroke-dasharray="" fill="none"/>
+<text x="1184.0" y="230" font-size="20" font-weight="600" text-anchor="middle" font-family="Arial,Hiragino Sans GB,sans-serif" fill="#163344">双向制动 · 回灌吸收</text>
+<polyline points="1184.00,241.00 1184.00,266.00" stroke="#526a78" stroke-width="2" stroke-linejoin="round" stroke-dasharray="" fill="none"/>
+<polyline points="196.00,410.00 196.00,468.00" stroke="#007569" stroke-width="2" stroke-linejoin="round" stroke-dasharray="" fill="none"/>
+<circle cx="196" cy="468" r="6" fill="#007569" stroke="white" stroke-width="2"/>
+<polyline points="564.00,410.00 564.00,468.00" stroke="#007569" stroke-width="2" stroke-linejoin="round" stroke-dasharray="" fill="none"/>
+<circle cx="564" cy="468" r="6" fill="#007569" stroke="white" stroke-width="2"/>
+<polyline points="780.00,410.00 780.00,468.00" stroke="#007569" stroke-width="2" stroke-linejoin="round" stroke-dasharray="" fill="none"/>
+<circle cx="780" cy="468" r="6" fill="#007569" stroke="white" stroke-width="2"/>
+<polyline points="196.00,468.00 780.00,468.00" stroke="#007569" stroke-width="2" stroke-linejoin="round" stroke-dasharray="" fill="none"/>
+<rect x="90" y="488" width="790" height="100" rx="3" fill="#d9ece6"/>
+<text x="115" y="528" font-size="25" font-weight="700" text-anchor="start" font-family="Arial,Hiragino Sans GB,sans-serif" fill="#007569">共同触发  /  Shared clock</text>
+<text x="115" y="565" font-size="20" font-weight="400" text-anchor="start" font-family="Arial,Hiragino Sans GB,sans-serif" fill="#163344">≥ 2 kHz 原始数据     →     1 kHz 同步对照     •     保留原始总线帧</text>
+<rect x="906" y="488" width="432" height="100" rx="3" fill="#f6e4dc"/>
+<text x="931" y="528" font-size="23" font-weight="700" text-anchor="start" font-family="Arial,Hiragino Sans GB,sans-serif" fill="#ba4522">双端失能  /  Dual disable</text>
+<text x="931" y="565" font-size="20" font-weight="400" text-anchor="start" font-family="Arial,Hiragino Sans GB,sans-serif" fill="#163344">硬件急停 · 防护罩 · 机械限位</text>
+<rect x="56" y="624" width="1328" height="1" rx="3" fill="#cbd5d4"/>
+<text x="56" y="677" font-size="25" font-weight="700" text-anchor="start" font-family="Arial,Hiragino Sans GB,sans-serif" fill="#163344">右膝的两个同步仿真工况  /  Two synchronized W15 simulation points</text>
+<text x="60" y="724" font-size="19" font-weight="400" text-anchor="start" font-family="Arial,Hiragino Sans GB,sans-serif" fill="#526a78">峰值时刻   •   Peak torque</text>
+<text x="60" y="771" font-size="30" font-weight="700" text-anchor="start" font-family="Arial,Hiragino Sans GB,sans-serif" fill="#007569">+0.068 rad/s     −1.476 N·m</text>
+<text x="742" y="724" font-size="19" font-weight="400" text-anchor="start" font-family="Arial,Hiragino Sans GB,sans-serif" fill="#526a78">高速时刻   •   Top speed</text>
+<text x="742" y="771" font-size="30" font-weight="700" text-anchor="start" font-family="Arial,Hiragino Sans GB,sans-serif" fill="#007569">−3.010 rad/s     −0.277 N·m</text>
+<text x="57" y="831" font-size="19" font-weight="400" text-anchor="start" font-family="Arial,Hiragino Sans GB,sans-serif" fill="#526a78">概念示意，未上电。实测前需完成防护与量程评审。   /   Unpowered. Review fixture ratings and safeguards first.</text>
+</svg>

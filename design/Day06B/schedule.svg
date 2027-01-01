@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="846" viewBox="0 0 1440 846"><rect width="1440" height="846" fill="#f7f8f4"/>
+<text x="60" y="55" font-size="19" font-weight="700" text-anchor="start" font-family="Arial,Hiragino Sans GB,sans-serif" fill="#007569">ZM-01     /     I04     •     ESP32-S3     /     1 Mbps    8N1</text>
+<text x="60" y="117" font-size="43" font-weight="700" text-anchor="start" font-family="Arial,Hiragino Sans GB,sans-serif" fill="#163344">三路并行，最晚一次丢包还有多少时间？</text>
+<text x="60" y="159" font-size="24" font-weight="400" text-anchor="start" font-family="Arial,Hiragino Sans GB,sans-serif" fill="#526a78">Three independent links   /   Worst-position timeout   /   Model only</text>
+<rect x="61" y="200" width="18" height="18" rx="3" fill="#163344"/>
+<text x="87" y="216" font-size="19" font-weight="400" text-anchor="start" font-family="Arial,Hiragino Sans GB,sans-serif" fill="#163344">同步写  Write</text>
+<rect x="312" y="200" width="18" height="18" rx="3" fill="#3456ae"/>
+<text x="338" y="216" font-size="19" font-weight="400" text-anchor="start" font-family="Arial,Hiragino Sans GB,sans-serif" fill="#163344">请求  Read</text>
+<rect x="531" y="200" width="18" height="18" rx="3" fill="#cbd5d4"/>
+<text x="557" y="216" font-size="19" font-weight="400" text-anchor="start" font-family="Arial,Hiragino Sans GB,sans-serif" fill="#163344">等待  Wait</text>
+<rect x="738" y="200" width="18" height="18" rx="3" fill="#007569"/>
+<text x="764" y="216" font-size="19" font-weight="400" text-anchor="start" font-family="Arial,Hiragino Sans GB,sans-serif" fill="#163344">回复  Reply</text>
+<rect x="957" y="200" width="18" height="18" rx="3" fill="#ba4522"/>
+<text x="983" y="216" font-size="19" font-weight="400" text-anchor="start" font-family="Arial,Hiragino Sans GB,sans-serif" fill="#163344">超时  Timeout</text>
+<rect x="1194" y="200" width="18" height="18" rx="3" fill="#c29953"/>
+<text x="1220" y="216" font-size="19" font-weight="400" text-anchor="start" font-family="Arial,Hiragino Sans GB,sans-serif" fill="#163344">共享  Guard</text>
+<polyline points="277.00,271.00 277.00,659.00" stroke="#cbd5d4" stroke-width="1" stroke-linejoin="round" stroke-dasharray="" fill="none"/>
+<text x="277.0" y="260" font-size="19" font-weight="400" text-anchor="middle" font-family="Arial,Hiragino Sans GB,sans-serif" fill="#526a78">0 ms</text>
+<polyline points="492.00,271.00 492.00,659.00" stroke="#cbd5d4" stroke-width="1" stroke-linejoin="round" stroke-dasharray="" fill="none"/>
+<text x="492.0" y="260" font-size="19" font-weight="400" text-anchor="middle" font-family="Arial,Hiragino Sans GB,sans-serif" fill="#526a78">1 ms</text>
+<polyline points="707.00,271.00 707.00,659.00" stroke="#cbd5d4" stroke-width="1" stroke-linejoin="round" stroke-dasharray="" fill="none"/>
+<text x="707.0" y="260" font-size="19" font-weight="400" text-anchor="middle" font-family="Arial,Hiragino Sans GB,sans-serif" fill="#526a78">2 ms</text>
+<polyline points="922.00,271.00 922.00,659.00" stroke="#cbd5d4" stroke-width="1" stroke-linejoin="round" stroke-dasharray="" fill="none"/>
+<text x="922.0" y="260" font-size="19" font-weight="400" text-anchor="middle" font-family="Arial,Hiragino Sans GB,sans-serif" fill="#526a78">3 ms</text>
+<polyline points="1137.00,271.00 1137.00,659.00" stroke="#cbd5d4" stroke-width="1" stroke-linejoin="round" stroke-dasharray="" fill="none"/>
+<text x="1137.0" y="260" font-size="19" font-weight="400" text-anchor="middle" font-family="Arial,Hiragino Sans GB,sans-serif" fill="#526a78">4 ms</text>
+<polyline points="1352.00,271.00 1352.00,659.00" stroke="#cbd5d4" stroke-width="1" stroke-linejoin="round" stroke-dasharray="" fill="none"/>
+<text x="1352.0" y="260" font-size="19" font-weight="400" text-anchor="middle" font-family="Arial,Hiragino Sans GB,sans-serif" fill="#526a78">5 ms</text>
+<text x="60" y="312" font-size="23" font-weight="700" text-anchor="start" font-family="Arial,Hiragino Sans GB,sans-serif" fill="#163344">UART1</text>
+<text x="60" y="342" font-size="18" font-weight="400" text-anchor="start" font-family="Arial,Hiragino Sans GB,sans-serif" fill="#526a78">左腿   Left</text>
+<rect x="277.0" y="296" width="102.2" height="43" rx="3" fill="#163344"/>
+<rect x="380.2" y="296" width="16.2" height="43" rx="3" fill="#3456ae"/>
+<rect x="397.4" y="296" width="42.0" height="43" rx="3" fill="#cbd5d4"/>
+<rect x="440.4" y="296" width="44.15" height="43" rx="3" fill="#007569"/>
+<rect x="485.54999999999995" y="296" width="16.2" height="43" rx="3" fill="#3456ae"/>
+<rect x="502.75" y="296" width="42.0" height="43" rx="3" fill="#cbd5d4"/>
+<rect x="545.75" y="296" width="44.15" height="43" rx="3" fill="#007569"/>
+<rect x="590.9" y="296" width="16.2" height="43" rx="3" fill="#3456ae"/>
+<rect x="608.1" y="296" width="42.0" height="43" rx="3" fill="#cbd5d4"/>
+<rect x="651.0999999999999" y="296" width="44.15" height="43" rx="3" fill="#007569"/>
+<rect x="696.25" y="296" width="16.2" height="43" rx="3" fill="#3456ae"/>
+<rect x="713.45" y="296" width="42.0" height="43" rx="3" fill="#cbd5d4"/>
+<rect x="756.45" y="296" width="44.15" height="43" rx="3" fill="#007569"/>
+<rect x="801.6" y="296" width="16.2" height="43" rx="3" fill="#3456ae"/>
+<rect x="818.8" y="296" width="42.0" height="43" rx="3" fill="#cbd5d4"/>
+<rect x="861.8" y="296" width="44.15" height="43" rx="3" fill="#007569"/>
+<text x="916.95" y="326" font-size="21" font-weight="700" text-anchor="start" font-family="Arial,Hiragino Sans GB,sans-serif" fill="#163344">2.93</text>
+<text x="60" y="405" font-size="23" font-weight="700" text-anchor="start" font-family="Arial,Hiragino Sans GB,sans-serif" fill="#163344">UART2</text>
+<text x="60" y="435" font-size="18" font-weight="400" text-anchor="start" font-family="Arial,Hiragino Sans GB,sans-serif" fill="#526a78">右腿   Right</text>
+<rect x="277.0" y="389" width="102.2" height="43" rx="3" fill="#163344"/>
+<rect x="380.2" y="389" width="16.2" height="43" rx="3" fill="#3456ae"/>
+<rect x="397.4" y="389" width="42.0" height="43" rx="3" fill="#cbd5d4"/>
+<rect x="440.4" y="389" width="44.15" height="43" rx="3" fill="#007569"/>
+<rect x="485.54999999999995" y="389" width="16.2" height="43" rx="3" fill="#3456ae"/>
+<rect x="502.75" y="389" width="42.0" height="43" rx="3" fill="#cbd5d4"/>
+<rect x="545.75" y="389" width="44.15" height="43" rx="3" fill="#007569"/>
+<rect x="590.9" y="389" width="16.2" height="43" rx="3" fill="#3456ae"/>
+<rect x="608.1" y="389" width="42.0" height="43" rx="3" fill="#cbd5d4"/>
+<rect x="651.0999999999999" y="389" width="44.15" height="43" rx="3" fill="#007569"/>
+<rect x="696.25" y="389" width="16.2" height="43" rx="3" fill="#3456ae"/>
+<rect x="713.45" y="389" width="42.0" height="43" rx="3" fill="#cbd5d4"/>
+<rect x="756.45" y="389" width="44.15" height="43" rx="3" fill="#007569"/>
+<rect x="801.6" y="389" width="16.2" height="43" rx="3" fill="#3456ae"/>
+<rect x="818.8" y="389" width="214.0" height="43" rx="3" fill="#ba4522"/>
+<text x="1043.8" y="419" font-size="21" font-weight="700" text-anchor="start" font-family="Arial,Hiragino Sans GB,sans-serif" fill="#163344">3.52</text>
+<text x="60" y="498" font-size="23" font-weight="700" text-anchor="start" font-family="Arial,Hiragino Sans GB,sans-serif" fill="#163344">UART0</text>
+<text x="60" y="528" font-size="18" font-weight="400" text-anchor="start" font-family="Arial,Hiragino Sans GB,sans-serif" fill="#526a78">上体   Upper</text>
+<rect x="277.0" y="482" width="102.2" height="43" rx="3" fill="#163344"/>
+<rect x="380.2" y="482" width="16.2" height="43" rx="3" fill="#3456ae"/>
+<rect x="397.4" y="482" width="42.0" height="43" rx="3" fill="#cbd5d4"/>
+<rect x="440.4" y="482" width="44.15" height="43" rx="3" fill="#007569"/>
+<rect x="485.54999999999995" y="482" width="16.2" height="43" rx="3" fill="#3456ae"/>
+<rect x="502.75" y="482" width="42.0" height="43" rx="3" fill="#cbd5d4"/>
+<rect x="545.75" y="482" width="44.15" height="43" rx="3" fill="#007569"/>
+<rect x="590.9" y="482" width="16.2" height="43" rx="3" fill="#3456ae"/>
+<rect x="608.1" y="482" width="42.0" height="43" rx="3" fill="#cbd5d4"/>
+<rect x="651.0999999999999" y="482" width="44.15" height="43" rx="3" fill="#007569"/>
+<rect x="696.25" y="482" width="16.2" height="43" rx="3" fill="#3456ae"/>
+<rect x="713.45" y="482" width="42.0" height="43" rx="3" fill="#cbd5d4"/>
+<rect x="756.45" y="482" width="44.15" height="43" rx="3" fill="#007569"/>
+<rect x="801.6" y="482" width="16.2" height="43" rx="3" fill="#3456ae"/>
+<rect x="818.8" y="482" width="42.0" height="43" rx="3" fill="#cbd5d4"/>
+<rect x="861.8" y="482" width="44.15" height="43" rx="3" fill="#007569"/>
+<text x="916.95" y="512" font-size="21" font-weight="700" text-anchor="start" font-family="Arial,Hiragino Sans GB,sans-serif" fill="#163344">2.93</text>
+<text x="60" y="591" font-size="23" font-weight="700" text-anchor="start" font-family="Arial,Hiragino Sans GB,sans-serif" fill="#163344">合并   Barrier</text>
+<text x="60" y="621" font-size="18" font-weight="400" text-anchor="start" font-family="Arial,Hiragino Sans GB,sans-serif" fill="#526a78">禁止更新   Inhibit</text>
+<rect x="277" y="575" width="756.8" height="43" rx="3" fill="#dde4e5"/>
+<rect x="1033.8" y="575" width="107.5" height="43" rx="3" fill="#c29953"/>
+<text x="302" y="604" font-size="20" font-weight="400" text-anchor="start" font-family="Arial,Hiragino Sans GB,sans-serif" fill="#163344">等待最慢一路  /  Latest lane</text>
+<text x="1087.55" y="604" font-size="20" font-weight="700" text-anchor="middle" font-family="Arial,Hiragino Sans GB,sans-serif" fill="white">0.50</text>
+<text x="1246.65" y="604" font-size="23" font-weight="700" text-anchor="middle" font-family="Arial,Hiragino Sans GB,sans-serif" fill="#007569">0.98 ms</text>
+<polyline points="1141.30,552.00 1141.30,662.00" stroke="#ba4522" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5" fill="none"/>
+<text x="60" y="704" font-size="31" font-weight="700" text-anchor="start" font-family="Arial,Hiragino Sans GB,sans-serif" fill="#ba4522">4.02 ms   /   5.00 ms</text>
+<text x="472" y="703" font-size="23" font-weight="400" text-anchor="start" font-family="Arial,Hiragino Sans GB,sans-serif" fill="#163344">三路共用 500 µs 处理预算，换向和等待按每次 200 µs。</text>
+<text x="60" y="761" font-size="22" font-weight="400" text-anchor="start" font-family="Arial,Hiragino Sans GB,sans-serif" fill="#163344">本拍已发送的指令无法撤回。禁止后续更新，恢复须人工确认。尚无实板抓包。</text>
+<text x="60" y="800" font-size="20" font-weight="400" text-anchor="start" font-family="Arial,Hiragino Sans GB,sans-serif" fill="#526a78">Prior commands may persist. Inhibit new updates and require manual rearm. No hardware captures.</text>
+</svg>
