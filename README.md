@@ -4,7 +4,7 @@ I'm building a desktop robot with AI, starting with the part that touches the gr
 
 ## Day 6 · The shoes came within a millimeter
 
-[Day 6 engineering log](design/Day06.md) · [中文评审](design/Day06D/README.md) · [Matched runs](design/Day06D/matched.csv) · [Replay archives](https://github.com/hx23840/ZM-01/releases/tag/day6)
+[Day 6 engineering log](design/Day06.md) · [Video](design/Day06D/Walk.mp4) · [中文评审](design/Day06D/README.md) · [Matched runs](design/Day06D/matched.csv) · [Replay archives](https://github.com/hx23840/ZM-01/releases/tag/day6)
 
 Moving the feet apart alone cost 34 walking tests. Coordinating foot placement and weight transfer, then correcting recovery and joint feedback, brought all 124 simulations back within the walking limits. The right knee clears our 5% torque reserve screen by just 0.0615 percentage points. Hardware validation is pending.
 

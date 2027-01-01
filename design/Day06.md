@@ -8,6 +8,12 @@ I kept the 66 mm hips, paired a 1.625 mm outward shift per foot with an equal in
 
 The Day 5 right knee case (side push, 1237) improved from 4.61% to 18.75% simulated torque reserve. A different rearward push now sets the floor at **5.0615%**. My internal screen is 5%. Physical torque, timing and assembly tolerances remain unverified. G1 remains open.
 
+[Watch the 44 s silent replay with English captions · 英文字幕仿真回放](Day06D/Walk.mp4)
+
+![Flat-ground sole meshes and gap bounds](Day06D/Flat.png)
+
+The foot views show the recorded angles at 31.130 s in the pelvis frame. The mesh distances shown are each run’s minima. The curves below show the corresponding lower bounds from the shoe envelopes. / 同帧画面为 31.130 秒的固定骨盆视角。两个鞋底网格距离为各自整段最低值，下方曲线为包络间隙下界。
+
 ## Evidence in order / 按阶段阅读
 
 | Stage | English | 中文 | Data |
